@@ -1698,6 +1698,8 @@ categories:
             description: "Markdown reader that renders when you press Space"
           - url: https://github.com/magicelk235/Spyglass
             description: "Real Quick Look previews for Google Workspace files on macOS"
+          - url: https://github.com/gfazioli/floppeek
+            description: "Quick Look for Amiga disk images, IFF pictures and 8SVX sounds"
       - name: System Utilities
         repos:
           - url: https://github.com/tamia6/AppDuo
