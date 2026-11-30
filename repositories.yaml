@@ -472,6 +472,8 @@ categories:
     subcategories:
       - name: File Managers
         repos:
+          - url: https://github.com/benny-cz/FileCat
+            description: "Multi-panel file manager (macOS 26+ on Apple silicon, preview)."
           - url: https://github.com/raguay/ModalFileManager
             description: Vim-style modal file manager for macOS
       - name: File Sharing
