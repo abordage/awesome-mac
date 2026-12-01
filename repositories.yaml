@@ -527,6 +527,8 @@ categories:
             description: "View and edit config files such as .zshrc and .gitconfig"
           - url: https://github.com/Lcharvol/MacSift
             description: "Transparent macOS disk cleaner - groups files by app, moves to Trash"
+          - url: https://github.com/AlexSergey/fresher
+            description: "Disk cleaner for developers, a danger level on every category"
           - url: https://github.com/cristipufu/strata-files
             description: "Keyboard-first file manager and Finder alternative"
           - url: https://github.com/ivg-design/SidebarFavorites
