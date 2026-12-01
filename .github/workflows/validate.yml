@@ -20,6 +20,8 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    outputs:
+      report: ${{ steps.length.outputs.report }}
     steps:
       - name: Checkout base revision
         uses: actions/checkout@v7
@@ -86,6 +88,7 @@ jobs:
           schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
 
       - name: Check description length
+        id: length
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
@@ -96,4 +99,131 @@ jobs:
             cat ci-input/skip-length
             exit 0
           fi
-          python3 .github/scripts/check_description_length.py ci-input/head.yaml --base ci-input/base.yaml
+          set +e
+          python3 .github/scripts/check_description_length.py ci-input/head.yaml --base ci-input/base.yaml --report ci-input/length-report.json
+          code=$?
+          set -e
+          printf '%s\n' "$code" > ci-input/length-exit-code
+          if [ -f ci-input/length-report.json ]; then
+            delimiter="$(od -An -N16 -tx1 /dev/urandom | tr -d ' \n')"
+            {
+              echo "report<<${delimiter}"
+              cat ci-input/length-report.json
+              echo "${delimiter}"
+            } >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Report description length result
+        run: |
+          set -eu
+          if [ ! -f ci-input/length-exit-code ]; then
+            exit 0
+          fi
+          code=$(tr -cd '0-9' < ci-input/length-exit-code)
+          exit "$code"
+
+  comment:
+    name: Post description length comment
+    needs: validate
+    if: >-
+      always() &&
+      github.event_name == 'pull_request_target' &&
+      needs.validate.result != 'cancelled' &&
+      needs.validate.outputs.report != ''
+    runs-on: ubuntu-latest
+    permissions:
+      pull-requests: write
+    steps:
+      - name: Post or delete the description comment
+        uses: actions/github-script@v9
+        env:
+          LENGTH_REPORT: ${{ needs.validate.outputs.report }}
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const pr = context.payload.pull_request.number;
+            const marker = '<!-- description-length -->';
+            const raw = process.env.LENGTH_REPORT || '';
+            if (!raw.trim()) {
+              return;
+            }
+
+            let report;
+            try {
+              report = JSON.parse(raw);
+            } catch (error) {
+              core.setFailed('Description length report is not valid JSON');
+              return;
+            }
+
+            const { data: comments } = await github.rest.issues.listComments({
+              owner,
+              repo,
+              issue_number: pr,
+              per_page: 100,
+            });
+            const existing = comments.find(c => c.body && c.body.includes(marker));
+            const failures = Array.isArray(report.failures) ? report.failures : [];
+
+            if (report.status !== 'failed' || failures.length === 0) {
+              if (existing) {
+                await github.rest.issues.deleteComment({ owner, repo, comment_id: existing.id });
+              }
+              return;
+            }
+
+            const lines = [];
+            let notGithub = 0;
+            for (const failure of failures) {
+              const problems = Array.isArray(failure.problems) ? failure.problems : [];
+              const name = String(failure.repo || '').replace(/[`\r\n]/g, '').slice(0, 200);
+              if (problems.includes('not-github') && !name) {
+                notGithub += 1;
+                continue;
+              }
+              const label = name ? `\`${name}\`` : 'An entry';
+              if (problems.includes('not-found')) {
+                lines.push(`- ${label} was not found on GitHub, so the star count is unknown`);
+              }
+              if (problems.includes('hieroglyphs')) {
+                lines.push(`- ${label} contains Han, Hiragana, Katakana, Hangul, Arabic, Hebrew, Thai, or Devanagari`);
+              }
+              if (problems.includes('over')) {
+                const overBy = Number(failure.over_by);
+                const max = Number(failure.max);
+                if (Number.isInteger(overBy) && overBy > 0 && Number.isInteger(max)) {
+                  lines.push(`- ${label} is ${overBy} bytes over its limit of ${max}`);
+                } else {
+                  lines.push(`- ${label} is over the description length limit`);
+                }
+              }
+              if (problems.includes('not-github') && name) {
+                lines.push(`- ${label} is not a GitHub repository URL`);
+              }
+            }
+            if (notGithub === 1) {
+              lines.push('- 1 changed entry is not a GitHub repository URL');
+            } else if (notGithub > 1) {
+              lines.push(`- ${notGithub} changed entries are not GitHub repository URLs`);
+            }
+            if (lines.length === 0) {
+              core.setFailed('Description length report has no printable failures');
+              return;
+            }
+
+            const body = [
+              marker,
+              '## PR Validation Failed',
+              '',
+              'These changed descriptions were rejected. The visible README line limit is 95 bytes.',
+              '',
+              ...lines,
+              '',
+              `Please read the [Contributing Guidelines](https://github.com/${owner}/${repo}/blob/main/.github/CONTRIBUTING.md) and update your PR accordingly.`,
+            ].join('\n');
+
+            if (existing) {
+              await github.rest.issues.updateComment({ owner, repo, comment_id: existing.id, body });
+            } else {
+              await github.rest.issues.createComment({ owner, repo, issue_number: pr, body });
+            }

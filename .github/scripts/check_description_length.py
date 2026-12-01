@@ -262,7 +262,19 @@ def report(repo_url: str, lines: list[str], failed: bool) -> None:
         print(f"::error::{repo_url}: {message}")
 
 
-def check(path: str, base_path: str, token: str) -> int:
+def write_report(path: str | None, failures: list[dict[str, Any]]) -> None:
+    if not path:
+        return
+    payload = {
+        "status": "failed" if failures else "ok",
+        "failures": failures,
+    }
+    with open(path, "w", encoding="utf-8") as handle:
+        json.dump(payload, handle, ensure_ascii=False, separators=(",", ":"))
+        handle.write("\n")
+
+
+def check(path: str, base_path: str, token: str, report_path: str | None = None) -> int:
     head = load_yaml(path)
     base = load_yaml(base_path)
     selected = changed_repos(head, base)
@@ -272,6 +284,7 @@ def check(path: str, base_path: str, token: str) -> int:
     print("Lengths are UTF-8 bytes. Stars use a thousands separator.")
     print(f"Changed descriptions: {len(selected)}")
     if not selected:
+        write_report(report_path, [])
         return 0
 
     pairs: list[tuple[str, str]] = []
@@ -283,17 +296,23 @@ def check(path: str, base_path: str, token: str) -> int:
     metadata = fetch_metadata(pairs, token) if pairs else {}
 
     failures = 0
+    reported: list[dict[str, Any]] = []
     for repo in selected:
         url = str(repo.get("url") or "")
         parsed = parse_url(url)
         description = str(repo.get("description") or "")
         if parsed is None:
             failures += 1
+            reported.append({"problems": ["not-github"]})
             report(url, ["URL is not a GitHub repository"], True)
             continue
         meta = metadata.get(parsed)
         if meta is None:
             failures += 1
+            reported.append({
+                "repo": f"{parsed[0]}/{parsed[1]}",
+                "problems": ["not-found"],
+            })
             report(url, ["GitHub repository was not found, star count is unknown"], True)
             continue
         canonical, stars = meta
@@ -307,21 +326,28 @@ def check(path: str, base_path: str, token: str) -> int:
             f"max description: {limit}",
             f"description: {actual}",
         ]
-        failed = False
+        problems: list[str] = []
         if HIEROGLYPHS_RE.search(description):
-            failed = True
+            problems.append("hieroglyphs")
             lines.append(
                 "rejected: Han, Hiragana, Katakana, Hangul, Arabic, Hebrew, Thai, or Devanagari"
             )
         if actual > limit:
-            failed = True
+            problems.append("over")
             lines.append(f"over by: {actual - limit}")
-        if not failed:
+        if not problems:
             lines.append("fits")
         else:
             failures += 1
-        report(url, lines, failed)
+            entry: dict[str, Any] = {"repo": canonical, "problems": problems}
+            if "over" in problems:
+                entry["max"] = limit
+                entry["actual"] = actual
+                entry["over_by"] = actual - limit
+            reported.append(entry)
+        report(url, lines, bool(problems))
 
+    write_report(report_path, reported)
     print(f"Checked {len(selected)}, failed {failures}.")
     return 1 if failures else 0
 
@@ -330,6 +356,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("head", nargs="?", help="repositories.yaml to check")
     parser.add_argument("--base", help="previous repositories.yaml")
+    parser.add_argument("--report", help="write a JSON result for the pull request comment")
     parser.add_argument("--self-test", action="store_true", help="check the length formula and exit")
     args = parser.parse_args()
 
@@ -343,7 +370,7 @@ def main() -> None:
         raise SystemExit("usage: check_description_length.py HEAD --base BASE")
 
     token = os.environ.get("GITHUB_TOKEN", "")
-    sys.exit(check(args.head, args.base, token))
+    sys.exit(check(args.head, args.base, token, args.report))
 
 
 if __name__ == "__main__":

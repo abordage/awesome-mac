@@ -37,8 +37,13 @@ jobs:
 
             const filenames = files.map(f => f.filename);
             const errors = [];
+            const lengthMarker = '<!-- description-length -->';
             if (!filenames.includes(requiredFile)) {
               errors.push(`\`${requiredFile}\` must be modified`);
+              const lengthComment = comments.find(c => c.body && c.body.includes(lengthMarker));
+              if (lengthComment) {
+                await github.rest.issues.deleteComment({ owner, repo, comment_id: lengthComment.id });
+              }
             }
             if (filenames.includes(forbiddenFile)) {
               errors.push(`\`${forbiddenFile}\` must **not** be modified — it is auto-generated`);
