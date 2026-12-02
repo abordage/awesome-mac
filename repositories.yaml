@@ -292,6 +292,8 @@ categories:
             description: "A new kind of IDE for agentic engineering"
           - url: https://github.com/fus3r/lemma
             description: "An IDE for reading mathematics: a free, open-source PDF reader for the Mac"
+          - url: https://github.com/cresohq/cresoedit
+            description: "Native macOS code editor with Git, terminal, and coding-agent chat."
       - name: Databases
         repos:
           - url: https://github.com/bdash-app/bdash
