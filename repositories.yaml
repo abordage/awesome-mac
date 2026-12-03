@@ -1640,6 +1640,8 @@ categories:
             description: "Hide, list and open macOS 27 menu bar items - a Hidden Bar"
           - url: https://github.com/NikOneZ1/cinenotch
             description: "Docks Safari and Chrome Picture in Picture into the MacBook notch."
+          - url: https://github.com/DenisVisualStudio/SpaceGlance
+            description: "Free space of every disk in the menu bar and desktop widgets"
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
