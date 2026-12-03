@@ -70,6 +70,8 @@ categories:
             description: "Turn videos into storyboard images with smart frame selection"
           - url: https://github.com/deeplabua/deepshrink
             description: "Compress video or audio to a size limit in one command"
+          - url: https://github.com/halinskiy/Corder
+            description: "Meeting recorder with no bot: mic and system audio, local Whisper"
   - name: Communication
     subcategories:
 
