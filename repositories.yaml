@@ -1641,7 +1641,7 @@ categories:
           - url: https://github.com/NikOneZ1/cinenotch
             description: "Docks Safari and Chrome Picture in Picture into the MacBook notch."
           - url: https://github.com/DenisVisualStudio/SpaceGlance
-            description: "Free space of every disk in the menu bar and desktop widgets"
+            description: "Free space of every disk in menu bar and desktop widgets"
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
