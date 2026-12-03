@@ -1081,7 +1081,7 @@ categories:
             description: View Apple Reminders in menu bar
           - url: https://github.com/FelixKratz/SketchyBar
           - url: https://github.com/jazzyalex/stargazer-bar
-            description: Track one public GitHub repo's stars and release downloads from the menu bar.
+            description: "Tracks GitHub stars and release downloads in the menu bar."
           - url: https://github.com/swiftbar/SwiftBar
           - url: https://github.com/Yvsleyen00941/Tape
             description: "Stock ticker in the empty corner beside the Dock"
@@ -1639,7 +1639,7 @@ categories:
           - url: https://github.com/roypadina/SmartHiddenBar
             description: "Hide, list and open macOS 27 menu bar items - a Hidden Bar"
           - url: https://github.com/NikOneZ1/cinenotch
-            description: "Docks Safari and Chrome Picture in Picture into the MacBook notch so the video isn't over your work."
+            description: "Docks Safari and Chrome Picture in Picture into the MacBook notch."
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
@@ -2441,7 +2441,7 @@ categories:
       - url: https://github.com/xcv58/ShortcutCycle
         description: "Cycle apps by group, instantly"
       - url: https://github.com/zshnb/open-contexts
-        description: "Switch individual windows on macOS with search, a persistent app bar, and saved window groups."
+        description: "Switches macOS windows with search, an app bar, and saved groups."
       - url: https://github.com/Yvsleyen00941/Veil
         description: "Freezes the whole screen except the one or two apps in use"
 
