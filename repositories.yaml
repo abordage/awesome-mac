@@ -45,6 +45,12 @@ categories:
             description: "Offline music player for mac"
       - name: Production
         repos:
+          - url: https://github.com/hehehai/AudioSmith
+            description: "Local-first macOS studio for TTS, voice cloning, audiobooks, dubbing, and transcription (https://actnow.dev/audiosmith)"
+          - url: https://github.com/hehehai/VoxtMini
+            description: "Local-first macOS voice dictation, translation, and rewrite in any app (https://actnow.dev/voxtmini)"
+          - url: https://github.com/hehehai/Auralink
+            description: "BYOK macOS voice input, translation, and rewrite in any app (https://actnow.dev/auralink)"
           - url: https://github.com/vincehi/pulp
       - name: Utilities
         repos:
