@@ -164,6 +164,10 @@ jobs:
             });
             const existing = comments.find(c => c.body && c.body.includes(marker));
             const failures = Array.isArray(report.failures) ? report.failures : [];
+            const hasOver = failures.some((failure) => {
+              const problems = Array.isArray(failure.problems) ? failure.problems : [];
+              return problems.includes('over');
+            });
 
             if (report.status !== 'failed' || failures.length === 0) {
               if (existing) {
@@ -188,11 +192,15 @@ jobs:
               if (problems.includes('hieroglyphs')) {
                 lines.push(`- ${label} contains Han, Hiragana, Katakana, Hangul, Arabic, Hebrew, Thai, or Devanagari`);
               }
+              if (problems.includes('link')) {
+                lines.push(`- ${label} contains a link in the description`);
+              }
               if (problems.includes('over')) {
                 const overBy = Number(failure.over_by);
                 const max = Number(failure.max);
                 if (Number.isInteger(overBy) && overBy > 0 && Number.isInteger(max)) {
-                  lines.push(`- ${label} is ${overBy} bytes over its limit of ${max}`);
+                  const unit = overBy === 1 ? 'character' : 'characters';
+                  lines.push(`- ${label} is ${overBy} ${unit} over its limit of ${max}`);
                 } else {
                   lines.push(`- ${label} is over the description length limit`);
                 }
@@ -211,11 +219,14 @@ jobs:
               return;
             }
 
+            const summary = hasOver
+              ? 'These changed descriptions were rejected. The visible README line limit is 95 characters.'
+              : 'These changed descriptions were rejected.';
             const body = [
               marker,
               '## PR Validation Failed',
               '',
-              'These changed descriptions were rejected. The visible README line limit is 95 bytes.',
+              summary,
               '',
               ...lines,
               '',

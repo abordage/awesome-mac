@@ -7,9 +7,14 @@ Category line, with the URL hidden:
 
 visible = 7 + len(link text) + len(description) + len(formatted stars)
 
-The limit is 95. A length of 95 fits; 96 does not. Lengths are UTF-8 bytes,
-matching Go's len() in the README generator. Link text is the yaml name, or
-the canonical owner/repo from GitHub. Stars use a thousands separator.
+The limit is 95 characters. A length of 95 fits; 96 does not. A character is
+one Unicode code point, so the fixed 7 matches "- ", " — ", and " ☆". Link
+text is the yaml name, or the canonical owner/repo from GitHub. Stars use a
+thousands separator.
+
+A description must not contain a link. A link is a URL with a scheme
+(http://, https://, mailto:, and the like), a www. address, or a Markdown
+link.
 
 The top and rising blocks prefix every item with "1. " instead of "- ".
 That rendered line is one character longer. This check follows the category
@@ -45,6 +50,10 @@ HIEROGLYPHS_RE = re.compile(
     "\u0900-\u097f"
     "]"
 )
+URL_IN_TEXT_RE = re.compile(
+    r"(?i)(?<![A-Za-z0-9])(?:[a-z][a-z0-9+.-]*://|mailto:|www\.)\S+"
+)
+MARKDOWN_LINK_RE = re.compile(r"\[[^\]\n]+\]\([^)\n]+\)")
 
 
 def format_stars(stars: int) -> str:
@@ -60,16 +69,20 @@ def format_stars(stars: int) -> str:
     return ",".join(reversed(parts))
 
 
-def nbytes(text: str) -> int:
-    return len(text.encode("utf-8"))
+def nchars(text: str) -> int:
+    return len(text)
+
+
+def contains_link(text: str) -> bool:
+    return URL_IN_TEXT_RE.search(text) is not None or MARKDOWN_LINK_RE.search(text) is not None
 
 
 def visible_length(link_text: str, description: str, stars_text: str) -> int:
-    return OVERHEAD + nbytes(link_text) + nbytes(description) + nbytes(stars_text)
+    return OVERHEAD + nchars(link_text) + nchars(description) + nchars(stars_text)
 
 
 def max_description(link_text: str, stars_text: str) -> int:
-    return LIMIT - OVERHEAD - nbytes(link_text) - nbytes(stars_text)
+    return LIMIT - OVERHEAD - nchars(link_text) - nchars(stars_text)
 
 
 def self_test() -> None:
@@ -84,10 +97,26 @@ def self_test() -> None:
         "Competitor Google ads from the Google Ads Transparency Center: "
         "new, running and stopped, with first and last shown dates"
     )
-    assert nbytes(link) == 42
-    assert nbytes(description) == 120
+    assert nchars(link) == 42
+    assert nchars(description) == 120
+    assert nchars("café") == 4
+    assert nchars("↔") == 1
     assert visible_length(link, description, "0") == 170
+    assert visible_length("ab", "↔", "0") == 11
     assert max_description(link, "0") == 45
+    assert contains_link("https://actnow.dev")
+    assert contains_link("Local-first studio (https://actnow.dev/audiosmith)")
+    assert contains_link("see HTTP://example.com/a")
+    assert not contains_link("the http:// protocol")
+    assert contains_link("see www.example.com")
+    assert contains_link("write to mailto:hi@example.com")
+    assert contains_link("read [the docs](https://example.com)")
+    assert contains_link("read [the site](example.com/docs)")
+    assert not contains_link("HTTP client for macOS")
+    assert not contains_link("Native player for Mac (macOS)")
+    assert not contains_link("Insane(ly slow but wicked good) PNG")
+    assert not contains_link("version 1.2.3")
+    assert not contains_link("")
 
     etsy = "GeminiGeorge22/etsy-sales-mcp"
     etsy_description = (
@@ -278,10 +307,11 @@ def check(path: str, base_path: str, token: str, report_path: str | None = None)
     head = load_yaml(path)
     base = load_yaml(base_path)
     selected = changed_repos(head, base)
-    print("Visible README line limit: 95")
+    print("Visible README line limit: 95 characters")
     print("visible = 7 + len(link text) + len(description) + len(formatted stars)")
     print("max description = 88 - len(link text) - len(formatted stars)")
-    print("Lengths are UTF-8 bytes. Stars use a thousands separator.")
+    print("Lengths are characters. Stars use a thousands separator.")
+    print("Descriptions must not contain links.")
     print(f"Changed descriptions: {len(selected)}")
     if not selected:
         write_report(report_path, [])
@@ -319,10 +349,10 @@ def check(path: str, base_path: str, token: str, report_path: str | None = None)
         text = link_text(repo, canonical)
         stars_text = format_stars(stars)
         limit = max_description(text, stars_text)
-        actual = nbytes(description)
+        actual = nchars(description)
         lines = [
-            f"link text: {text} ({nbytes(text)})",
-            f"stars: {stars} -> {stars_text!r} ({nbytes(stars_text)})",
+            f"link text: {text} ({nchars(text)})",
+            f"stars: {stars} -> {stars_text!r} ({nchars(stars_text)})",
             f"max description: {limit}",
             f"description: {actual}",
         ]
@@ -332,6 +362,9 @@ def check(path: str, base_path: str, token: str, report_path: str | None = None)
             lines.append(
                 "rejected: Han, Hiragana, Katakana, Hangul, Arabic, Hebrew, Thai, or Devanagari"
             )
+        if contains_link(description):
+            problems.append("link")
+            lines.append("rejected: description contains a link")
         if actual > limit:
             problems.append("over")
             lines.append(f"over by: {actual - limit}")

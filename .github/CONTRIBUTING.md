@@ -110,9 +110,10 @@ categories:
 
 - Keep descriptions brief and informative
 - Focus on what the repository does, not marketing language
+- Do not include URLs or Markdown links
 - Use sentence case
 - End with a period if it's a complete sentence
-- Max length is calculated per repository: 95 - 7 - link text - formatted star count. The 7 is the list marker, the dash, and the star. Link text is `owner/repo`, or `name` when set. Stars are the current count with a thousands separator (`1,000`). CI prints this maximum for every changed description and comments on the pull request when a changed description is rejected.
+- Max length is calculated in characters per repository: 95 - 7 - link text - formatted star count. The 7 is the list marker, the dash, and the star. Link text is `owner/repo`, or `name` when set. Stars are the current count with a thousands separator (`1,000`). CI prints this maximum for every changed description and comments on the pull request when a changed description is rejected.
 
 ## What Happens Next?
 
