@@ -470,6 +470,8 @@ categories:
             description: "A macOS app for the container CLI"
           - url: https://github.com/getgantry/gantry
             description: "Manage local and remote Docker from a native Mac app"
+          - url: https://github.com/rayanparsa/vz
+            description: "Declarative VM and network labs from one YAML file"
   - name: File Management
     subcategories:
       - name: File Managers
