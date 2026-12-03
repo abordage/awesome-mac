@@ -2440,6 +2440,8 @@ categories:
         description: "Cycle apps by group, instantly"
       - url: https://github.com/zshnb/open-contexts
         description: "Switch individual windows on macOS with search, a persistent app bar, and saved window groups."
+      - url: https://github.com/Yvsleyen00941/Veil
+        description: "Freezes the whole screen except the one or two apps in use"
 
   - name: Browsers
     repos:
