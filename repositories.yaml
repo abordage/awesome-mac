@@ -106,6 +106,8 @@ categories:
             description: "Adium is an open source and free instant messaging application for macOS"
           - url: https://github.com/SidhuK/WardenApp
             description: "Warden - A Fully Native AI Chat App For macOS"
+          - url: https://github.com/off-grid-ai/OGAD
+            description: "Off Grid AI Desktop: local chat, images, file search and voice"
           - url: https://github.com/tigase/beagle-im
             description: "XMPP client for macOS based on TigaseSwift XMPP library"
           - url: https://github.com/glaurent/MessagesHistoryBrowser
