@@ -138,6 +138,8 @@ categories:
             description: "Export Apple Freeform selections to editable Excalidraw files"
       - name: Image Tools
         repos:
+          - url: https://github.com/clipseeklab/clipseek
+            description: "Search local photos and short videos by text or image."
           - url: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui
             description: Run Stable Diffusion on M1 Mac
           - url: https://github.com/MochiDiffusion/MochiDiffusion
