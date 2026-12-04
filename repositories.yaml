@@ -105,7 +105,7 @@ categories:
           - url: https://github.com/SidhuK/WardenApp
             description: "Warden - A Fully Native AI Chat App For macOS"
           - url: https://github.com/off-grid-ai/OGAD
-            description: "Off Grid AI Desktop: private on-device AI for chat, image generation, file search and voice"
+            description: "Off Grid AI Desktop: local chat, images, file search and voice"
           - url: https://github.com/tigase/beagle-im
             description: "XMPP client for macOS based on TigaseSwift XMPP library"
           - url: https://github.com/glaurent/MessagesHistoryBrowser
