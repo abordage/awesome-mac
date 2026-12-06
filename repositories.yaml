@@ -675,11 +675,13 @@ categories:
         repos:
           - url: https://github.com/shadowsocks/ShadowsocksX-NG
           - url: https://github.com/Tunnelblick/Tunnelblick
+            description: "OpenVPN client for macOS"
       - name: Remote Access
         repos:
           - url: https://github.com/lx2026/RelayBar
             description: Native macOS menu bar app for SSH tunnels and remote file previews
           - url: https://github.com/Saffsanity/sill
+            description: "Shows a Mac window live on iPhone or iPad"
   - name: Productivity
     subcategories:
 
@@ -1070,6 +1072,7 @@ categories:
             description: "Snow piles up on your windows, and a little red plow clears it"
           - url: https://github.com/felixhageloh/uebersicht
           - url: https://github.com/mczachurski/wallpapper
+            description: "Builds dynamic wallpapers for macOS"
           - url: https://github.com/quicksilver/Quicksilver
       - name: Menu Bar
         repos:
@@ -1657,7 +1660,9 @@ categories:
             description: "Free space of every disk in menu bar and desktop widgets"
           - url: https://github.com/TheBoredTeam/boring.notch
           - url: https://github.com/yujitach/MenuMeters
+            description: "CPU, memory, disk, and network meters in the menu bar"
           - url: https://github.com/Toxblh/MTMR
+            description: "Custom Touch Bar layout for MacBook Pro"
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
@@ -1727,6 +1732,7 @@ categories:
           - url: https://github.com/gfazioli/floppeek
             description: "Quick Look for Amiga disk images, IFF pictures and 8SVX sounds"
           - url: https://github.com/Marginal/QuickLookVideo
+            description: "Quick Look previews for video files in Finder"
       - name: System Utilities
         repos:
           - url: https://github.com/tamia6/AppDuo
@@ -2394,6 +2400,7 @@ categories:
           - url: https://github.com/WhiteMinds/window-cycle
             description: "Native macOS current-app window switcher for Cmd+grave window"
           - url: https://github.com/tw93/Mole
+            description: "Cleans junk from a Mac or PC"
   - name: Terminal
     subcategories:
       - name: Emulators
