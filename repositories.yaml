@@ -9,6 +9,7 @@ categories:
           - url: https://github.com/ixiehao/MP4Flow
             description: "Native FFmpeg front end for converting, trimming, and merging video"
           - url: https://github.com/SublerApp/Subler
+            description: "MP4 editor for subtitles, audio, chapters, and QuickTime tracks"
       - name: Players
         repos:
           - url: https://github.com/losnoco/cog
@@ -74,6 +75,7 @@ categories:
           - url: https://github.com/halinskiy/Corder
             description: "Meeting recorder with no bot: mic and system audio, local Whisper"
           - url: https://github.com/vincentneo/LosslessSwitcher
+            description: "Switches sample rate for Apple Music Lossless playback"
   - name: Communication
     subcategories:
 
@@ -268,7 +270,9 @@ categories:
           - url: https://github.com/nasadunadu/screen-capture-macos
             description: "Native Swift macOS screenshot & sticky-aware scrolling"
           - url: https://github.com/KartikLabhshetwar/better-shot
+            description: "Takes screenshots, records the screen, and edits video"
           - url: https://github.com/michaelshimeles/rec-rs
+            description: "Records the screen and camera"
   - name: Developer Tools
     subcategories:
       - name: API Tools
@@ -325,7 +329,9 @@ categories:
           - url: https://github.com/berry-apps/berrydb-desktop
             description: "Mac database client for Postgres, MySQL, SQLite, and Redis"
           - url: https://github.com/alpcanaydin/tusk
+            description: "Keyboard-driven database client for macOS"
           - url: https://github.com/emanuele-em/cove
+            description: "Database client for macOS, with one Swift plugin per engine"
       - name: Developer Utilities
         repos:
           - url: https://github.com/benord-labs/frink
@@ -486,7 +492,9 @@ categories:
           - url: https://github.com/rayanparsa/vz
             description: "Declarative VM and network labs from one YAML file"
           - url: https://github.com/framna-dk/tartelet
+            description: "Runs GitHub Actions jobs in ephemeral virtual machines"
           - url: https://github.com/Augani/dory
+            description: "Runs Docker, Kubernetes, and Linux virtual machines on Apple Silicon"
   - name: File Management
     subcategories:
       - name: File Managers
@@ -634,6 +642,7 @@ categories:
       - url: https://github.com/Luminoid/Tethersnap
         description: "Export photos and videos from game consoles, cameras, and drives"
       - url: https://github.com/azmasm/hermit
+        description: "Turns Switch game dumps into native Apple Silicon apps"
       - url: https://github.com/AppleBlox/appleblox
   - name: Networking
     subcategories:
@@ -795,6 +804,7 @@ categories:
           - url: https://github.com/reathloo/smartClip
             description: "Encrypted local clipboard history with sensitive-data protection."
           - url: https://github.com/One-Clip/OneClip
+            description: "Clipboard history for macOS, with screenshots and local sync"
       - name: Translation
         repos:
           - url: https://github.com/tisfeng/Easydict
@@ -904,6 +914,7 @@ categories:
           - url: https://github.com/timurverevkin/Vasa
             description: "Infinite canvas for notes, images, links, and audio"
           - url: https://github.com/davidhoo/MarkdownReader
+            description: "Reads Markdown with a file tree and a rendered preview"
       - name: Research
         repos:
           - url: https://github.com/vishaltelangre/bindPDF
@@ -935,6 +946,7 @@ categories:
           - url: https://github.com/dalirnet/mactokio
             description: "Your smartphone authenticator app, now on your Mac"
           - url: https://github.com/sinhong2011/triwarden
+            description: "Password manager for Vaultwarden and Bitwarden"
       - name: System Security
         repos:
           - url: https://github.com/objective-see/BlockBlock
@@ -1056,6 +1068,7 @@ categories:
           - url: https://github.com/sane-apps/SaneSales
             description: "On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe"
           - url: https://github.com/doug-leith/appFirewall
+            description: "Shows and blocks network connections for each Mac app"
   - name: System Tools
     subcategories:
       - name: Desktop & System
@@ -1091,6 +1104,7 @@ categories:
             description: "Builds dynamic wallpapers for macOS"
           - url: https://github.com/quicksilver/Quicksilver
           - url: https://github.com/MMFoundation/WallpaperMachine
+            description: "Plays Wallpaper Engine scenes and video on the desktop"
       - name: Menu Bar
         repos:
           - url: https://github.com/Yvsleyen00941/Cockpit
@@ -1716,7 +1730,9 @@ categories:
             description: "A native macOS GUI for Homebrew - manage packages, casks, and services"
           - url: https://github.com/Homebrew/BrewUI
           - url: https://github.com/wickenico/WailBrew
+            description: "Installs and updates Homebrew packages, casks, and services"
           - url: https://github.com/msitarzewski/brew-browser
+            description: "Graphical interface for Homebrew packages and casks"
           - url: https://github.com/munki/munki
           - url: https://github.com/Installomator/Installomator
       - name: QuickLook Plugins
@@ -2425,14 +2441,21 @@ categories:
           - url: https://github.com/tw93/Mole
             description: "Cleans junk from a Mac or PC"
           - url: https://github.com/rime/squirrel
+            description: "Rime input method for macOS"
           - url: https://github.com/azooKey/azooKey-Desktop
+            description: "Japanese input method for macOS"
           - url: https://github.com/openvanilla/openvanilla
           - url: https://github.com/mtgto/macSKK
           - url: https://github.com/kiding/SokIM
+            description: "Korean and English input method for macOS"
           - url: https://github.com/navilera/NavilIMEforMac
+            description: "Hangul input method for macOS"
           - url: https://github.com/jasonwong1991/WonderBox
+            description: "Cleans disk space and controls fans and sleep"
           - url: https://github.com/macadmins/outset
+            description: "Runs packages and scripts at boot, login, or on demand"
           - url: https://github.com/leaperone/smctl
+            description: "Sets fan curves, charge limits, and power policy"
   - name: Terminal
     subcategories:
       - name: Emulators
@@ -2504,6 +2527,7 @@ categories:
       - url: https://github.com/Yvsleyen00941/Veil
         description: "Freezes the whole screen except the one or two apps in use"
       - url: https://github.com/OmniNull/OmniWM
+        description: "Tiling window manager for Apple Silicon Macs"
       - url: https://github.com/acsandmann/rift
       - url: https://github.com/karinushka/paneru
 
@@ -2533,4 +2557,5 @@ categories:
         description: "Open-source native macOS browser with sidebar tabs, Spaces, Split View"
       - url: https://github.com/ZigaoWang/zigzag
       - url: https://github.com/antiwork/chromeless
+        description: "Borderless browser for screenshots and fullscreen video"
       - url: https://github.com/athasdev/browser
