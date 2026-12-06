@@ -115,6 +115,33 @@ categories:
 - End with a period if it's a complete sentence
 - Max length is calculated in characters per repository: 95 - 7 - link text - formatted star count. The 7 is the list marker, the dash, and the star. Link text is `owner/repo`, or `name` when set. Stars are the current count with a thousands separator (`1,000`). CI prints this maximum for every changed description and comments on the pull request when a changed description is rejected.
 
+## Commit messages
+
+Use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
+
+```
+type: summary
+```
+
+The summary is an imperative phrase in lowercase, without a final period. One change per commit. Name a repository as `owner/repo`. If the summary does not say why, add a blank line and one sentence.
+
+| Type | Use for |
+| --- | --- |
+| `feat` | Add a repository or a category |
+| `fix` | Correct a description or YAML, or remove a dead or duplicate entry |
+| `refactor` | Move or rename, without adding a project |
+| `ci` | Change checks or workflows |
+
+```
+feat: add owner/repo to Category
+fix: shorten owner/repo description to the line limit
+refactor: move owner/repo to Category
+```
+
+When several repositories move, keep the summary short and list them in the body.
+
+The daily README regeneration is committed as `chore: update README`.
+
 ## What Happens Next?
 
 1. Your pull request will be reviewed
