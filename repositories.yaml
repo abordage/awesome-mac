@@ -8,6 +8,7 @@ categories:
         repos:
           - url: https://github.com/ixiehao/MP4Flow
             description: "Native FFmpeg front end for converting, trimming, and merging video"
+          - url: https://github.com/SublerApp/Subler
       - name: Players
         repos:
           - url: https://github.com/losnoco/cog
@@ -72,6 +73,7 @@ categories:
             description: "Compress video or audio to a size limit in one command"
           - url: https://github.com/halinskiy/Corder
             description: "Meeting recorder with no bot: mic and system audio, local Whisper"
+          - url: https://github.com/vincentneo/LosslessSwitcher
   - name: Communication
     subcategories:
 
@@ -128,6 +130,7 @@ categories:
             description: "Ask AI anything from Space in any Mac app, then let it go. Apple"
           - url: https://github.com/qiwei66/sesame
             description: "Ask for files and answers that Claude Code and Codex produced"
+          - url: https://github.com/SakuraCordApp/SakuraCord
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
@@ -264,6 +267,8 @@ categories:
             description: "Screenshots by Ciro Cesar Maciel: an open screenshot and screen"
           - url: https://github.com/nasadunadu/screen-capture-macos
             description: "Native Swift macOS screenshot & sticky-aware scrolling"
+          - url: https://github.com/KartikLabhshetwar/better-shot
+          - url: https://github.com/michaelshimeles/rec-rs
   - name: Developer Tools
     subcategories:
       - name: API Tools
@@ -319,6 +324,8 @@ categories:
             description: "Your Jira and Confluence, mirrored into one local SQLite file - macOS"
           - url: https://github.com/berry-apps/berrydb-desktop
             description: "Mac database client for Postgres, MySQL, SQLite, and Redis"
+          - url: https://github.com/alpcanaydin/tusk
+          - url: https://github.com/emanuele-em/cove
       - name: Developer Utilities
         repos:
           - url: https://github.com/benord-labs/frink
@@ -478,6 +485,8 @@ categories:
             description: "Manage local and remote Docker from a native Mac app"
           - url: https://github.com/rayanparsa/vz
             description: "Declarative VM and network labs from one YAML file"
+          - url: https://github.com/framna-dk/tartelet
+          - url: https://github.com/Augani/dory
   - name: File Management
     subcategories:
       - name: File Managers
@@ -486,6 +495,7 @@ categories:
             description: "Multi-panel file manager (macOS 26+ on Apple silicon, preview)."
           - url: https://github.com/raguay/ModalFileManager
             description: Vim-style modal file manager for macOS
+          - url: https://github.com/mikekazakov/nimble-commander
       - name: File Sharing
         repos:
           - url: https://github.com/grishka/NearDrop
@@ -623,6 +633,8 @@ categories:
         description: "A macOS island strategy game built with SwiftUI"
       - url: https://github.com/Luminoid/Tethersnap
         description: "Export photos and videos from game consoles, cameras, and drives"
+      - url: https://github.com/azmasm/hermit
+      - url: https://github.com/AppleBlox/appleblox
   - name: Networking
     subcategories:
       - name: Download Tools
@@ -782,6 +794,7 @@ categories:
             description: "Private, native clipboard manager for macOS 10.13+. Encrypted"
           - url: https://github.com/reathloo/smartClip
             description: "Encrypted local clipboard history with sensitive-data protection."
+          - url: https://github.com/One-Clip/OneClip
       - name: Translation
         repos:
           - url: https://github.com/tisfeng/Easydict
@@ -890,6 +903,7 @@ categories:
             description: "AI meeting notes on your Mac, with no bot and no cloud"
           - url: https://github.com/timurverevkin/Vasa
             description: "Infinite canvas for notes, images, links, and audio"
+          - url: https://github.com/davidhoo/MarkdownReader
       - name: Research
         repos:
           - url: https://github.com/vishaltelangre/bindPDF
@@ -920,6 +934,7 @@ categories:
             description: "Native SSH client for macOS, with jump hosts and SFTP"
           - url: https://github.com/dalirnet/mactokio
             description: "Your smartphone authenticator app, now on your Mac"
+          - url: https://github.com/sinhong2011/triwarden
       - name: System Security
         repos:
           - url: https://github.com/objective-see/BlockBlock
@@ -1040,6 +1055,7 @@ categories:
             description: "Lock your Mac keyboard & mouse, keep the screen visible"
           - url: https://github.com/sane-apps/SaneSales
             description: "On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe"
+          - url: https://github.com/doug-leith/appFirewall
   - name: System Tools
     subcategories:
       - name: Desktop & System
@@ -1074,6 +1090,7 @@ categories:
           - url: https://github.com/mczachurski/wallpapper
             description: "Builds dynamic wallpapers for macOS"
           - url: https://github.com/quicksilver/Quicksilver
+          - url: https://github.com/MMFoundation/WallpaperMachine
       - name: Menu Bar
         repos:
           - url: https://github.com/Yvsleyen00941/Cockpit
@@ -1697,6 +1714,11 @@ categories:
             description: "Keeps macOS apps up to date through each app's own release"
           - url: https://github.com/tuhage/Cellar
             description: "A native macOS GUI for Homebrew - manage packages, casks, and services"
+          - url: https://github.com/Homebrew/BrewUI
+          - url: https://github.com/wickenico/WailBrew
+          - url: https://github.com/msitarzewski/brew-browser
+          - url: https://github.com/munki/munki
+          - url: https://github.com/Installomator/Installomator
       - name: QuickLook Plugins
         repos:
           - url: https://github.com/sbarex/QLMarkdown
@@ -1733,6 +1755,7 @@ categories:
             description: "Quick Look for Amiga disk images, IFF pictures and 8SVX sounds"
           - url: https://github.com/Marginal/QuickLookVideo
             description: "Quick Look previews for video files in Finder"
+          - url: https://github.com/ealeksandrov/ProvisionQL
       - name: System Utilities
         repos:
           - url: https://github.com/tamia6/AppDuo
@@ -2401,6 +2424,15 @@ categories:
             description: "Native macOS current-app window switcher for Cmd+grave window"
           - url: https://github.com/tw93/Mole
             description: "Cleans junk from a Mac or PC"
+          - url: https://github.com/rime/squirrel
+          - url: https://github.com/azooKey/azooKey-Desktop
+          - url: https://github.com/openvanilla/openvanilla
+          - url: https://github.com/mtgto/macSKK
+          - url: https://github.com/kiding/SokIM
+          - url: https://github.com/navilera/NavilIMEforMac
+          - url: https://github.com/jasonwong1991/WonderBox
+          - url: https://github.com/macadmins/outset
+          - url: https://github.com/leaperone/smctl
   - name: Terminal
     subcategories:
       - name: Emulators
@@ -2471,6 +2503,9 @@ categories:
         description: "Switches macOS windows with search, an app bar, and saved groups."
       - url: https://github.com/Yvsleyen00941/Veil
         description: "Freezes the whole screen except the one or two apps in use"
+      - url: https://github.com/OmniNull/OmniWM
+      - url: https://github.com/acsandmann/rift
+      - url: https://github.com/karinushka/paneru
 
   - name: Browsers
     repos:
@@ -2496,3 +2531,6 @@ categories:
         description: "Spatial audio for any headphones on Mac: 7.1 surround with head"
       - url: https://github.com/notnaki/vane
         description: "Open-source native macOS browser with sidebar tabs, Spaces, Split View"
+      - url: https://github.com/ZigaoWang/zigzag
+      - url: https://github.com/antiwork/chromeless
+      - url: https://github.com/athasdev/browser
