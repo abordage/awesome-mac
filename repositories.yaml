@@ -1105,6 +1105,8 @@ categories:
           - url: https://github.com/quicksilver/Quicksilver
           - url: https://github.com/MMFoundation/WallpaperMachine
             description: "Plays Wallpaper Engine scenes and video on the desktop"
+          - url: https://github.com/smresponsibilities/diypets
+            description: "Desktop pet with a built-in MCP server for coding agents."
       - name: Menu Bar
         repos:
           - url: https://github.com/Yvsleyen00941/Cockpit
