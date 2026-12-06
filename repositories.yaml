@@ -1663,8 +1663,6 @@ categories:
             description: "CPU, memory, disk, and network meters in the menu bar"
           - url: https://github.com/Toxblh/MTMR
             description: "Custom Touch Bar layout for MacBook Pro"
-          - url: https://github.com/whereisdw/lid-check
-            description: "Zero-dependency MIT Python CLI correlating macOS pmset sleep/DarkWake logs with local AI coding agent sessions."
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
@@ -2405,6 +2403,8 @@ categories:
             description: "Cleans junk from a Mac or PC"
   - name: Terminal
     subcategories:
+          - url: https://github.com/whereisdw/lid-check
+            description: "Zero-dependency MIT Python CLI correlating macOS pmset sleep/DarkWake logs with local AI coding agent sessions."
       - name: Emulators
         repos:
           - url: https://github.com/gnachman/iTerm2
