@@ -623,6 +623,8 @@ categories:
           - url: https://github.com/deeplabua/deepocr
             description: "Make scanned PDFs and images searchable: adds an invisible text layer"
           - url: https://github.com/jbtule/cdto
+          - url: https://github.com/DenisVisualStudio/Finder-Grouping-Assistant
+            description: "Apply your grouping and sorting to every Finder window automatically"
   - name: Gaming
     repos:
       - url: https://github.com/OpenEmu/OpenEmu
