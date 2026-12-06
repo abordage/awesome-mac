@@ -489,6 +489,7 @@ categories:
       - name: File Sharing
         repos:
           - url: https://github.com/grishka/NearDrop
+          - url: https://github.com/ganeshrvel/openmtp
       - name: File Utilities
         repos:
           - url: https://github.com/PDF-Archiver/PDF-Archiver
@@ -603,6 +604,7 @@ categories:
             description: "Upload files to Cloudflare R2 from a Mac app"
           - url: https://github.com/deeplabua/deepocr
             description: "Make scanned PDFs and images searchable: adds an invisible text layer"
+          - url: https://github.com/jbtule/cdto
   - name: Gaming
     repos:
       - url: https://github.com/OpenEmu/OpenEmu
@@ -672,10 +674,12 @@ categories:
       - name: Proxy & VPN
         repos:
           - url: https://github.com/shadowsocks/ShadowsocksX-NG
+          - url: https://github.com/Tunnelblick/Tunnelblick
       - name: Remote Access
         repos:
           - url: https://github.com/lx2026/RelayBar
             description: Native macOS menu bar app for SSH tunnels and remote file previews
+          - url: https://github.com/Saffsanity/sill
   - name: Productivity
     subcategories:
 
@@ -1064,6 +1068,9 @@ categories:
             description: macOS shell with a dock, launcher, dashboard and controls
           - url: https://github.com/Yvsleyen00941/Frostline
             description: "Snow piles up on your windows, and a little red plow clears it"
+          - url: https://github.com/felixhageloh/uebersicht
+          - url: https://github.com/mczachurski/wallpapper
+          - url: https://github.com/quicksilver/Quicksilver
       - name: Menu Bar
         repos:
           - url: https://github.com/Yvsleyen00941/Cockpit
@@ -1648,6 +1655,9 @@ categories:
             description: "Docks Safari and Chrome Picture in Picture into the MacBook notch."
           - url: https://github.com/DenisVisualStudio/SpaceGlance
             description: "Free space of every disk in menu bar and desktop widgets"
+          - url: https://github.com/TheBoredTeam/boring.notch
+          - url: https://github.com/yujitach/MenuMeters
+          - url: https://github.com/Toxblh/MTMR
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
@@ -1716,6 +1726,7 @@ categories:
             description: "Real Quick Look previews for Google Workspace files on macOS"
           - url: https://github.com/gfazioli/floppeek
             description: "Quick Look for Amiga disk images, IFF pictures and 8SVX sounds"
+          - url: https://github.com/Marginal/QuickLookVideo
       - name: System Utilities
         repos:
           - url: https://github.com/tamia6/AppDuo
@@ -2382,6 +2393,7 @@ categories:
             description: "On-device dictation and meeting transcription for macOS. Hold a key"
           - url: https://github.com/WhiteMinds/window-cycle
             description: "Native macOS current-app window switcher for Cmd+grave window"
+          - url: https://github.com/tw93/Mole
   - name: Terminal
     subcategories:
       - name: Emulators
