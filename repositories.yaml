@@ -70,6 +70,8 @@ categories:
             description: "Dictates into the focused app, on the device"
           - url: https://github.com/scaccogatto/nastro
             description: "Records a call from the mic and system audio, then transcribes it"
+          - url: https://github.com/sonor-studio/Sonor
+            description: "Turns speech into text on the device"
           - url: https://github.com/writingmate/aidictation
             description: Native voice-to-text with offline and cloud cleanup
           - url: https://github.com/GeiserX/akou
@@ -219,6 +221,8 @@ categories:
             description: "Menu-bar file converter for macOS 26+. Drag a file, a wheel"
       - name: Screen Capture
         repos:
+          - url: https://github.com/lukebuild/LuxShot
+            description: "Captures the screen and reads the text, from the menu bar"
           - url: https://github.com/wulkano/kap
           - url: https://github.com/vishaltelangre/Kyapchar
           - url: https://github.com/lihaoyun6/QuickRecorder
@@ -323,6 +327,8 @@ categories:
             description: "Database client for macOS, with one Swift plugin per engine"
       - name: Developer Utilities
         repos:
+          - url: https://github.com/automazeio/vibeproxy
+            description: "Routes coding tools through a Claude or ChatGPT subscription"
           - url: https://github.com/awizemann/scarf
             description: "Multi-window Mac and iOS client for the Hermes agent"
           - url: https://github.com/bahattinkoc/ipaverse
@@ -567,6 +573,8 @@ categories:
             description: "Hosts file manager for macOS"
           - url: https://github.com/sarensw/MacPacker
             description: "Previews nested archives and extracts single files"
+          - url: https://github.com/shenxianpeng/keelhaven
+            description: "Encrypts folders and backs them up to storage you own"
           - url: https://github.com/sozercan/OpenInCode
             description: "Opens the current Finder folder in Visual Studio Code"
           - url: https://github.com/shaojiankui/ProfilesManager
@@ -627,6 +635,8 @@ categories:
             description: "Native macOS GUI for the Unison File Synchronizer (Swift +"
           - url: https://github.com/stealthdev-labs/disksage
             description: "Mac disk cleaner that shows what is safe to delete"
+          - url: https://github.com/wflixu/RClick
+            description: "Adds custom actions to the Finder context menu"
           - url: https://github.com/xw-meow/mie-iconner
             description: "A cozy macOS app that turns folder icons into stickers - browse"
           - url: https://github.com/maxthegray/Perch
@@ -741,6 +751,8 @@ categories:
             description: "Vibrates the trackpad when a Touch Bar key is tapped"
           - url: https://github.com/rashn/RuSwitcher
             description: "Fixes a wrong keyboard layout, including over Screen Sharing"
+          - url: https://github.com/sindresorhus/Actions
+            description: "Adds extra actions to the Shortcuts app"
           - url: https://github.com/zenangst/KeyboardCowboy
             description: "Builds keyboard shortcuts that drive other apps"
           - url: https://github.com/linearmouse/linearmouse
@@ -764,6 +776,8 @@ categories:
             description: "Keeps clipboard history and saved snippets"
           - url: https://github.com/samirpatil2000/Buffer
             description: "Searches clipboard history from a hotkey"
+          - url: https://github.com/sane-apps/SaneClip
+            description: "Local clipboard history, snippets, and smart paste"
           - url: https://github.com/TermiT/Flycut
           - url: https://github.com/p0deje/Maccy
           - url: https://github.com/mattDavo/Yippy
@@ -1019,22 +1033,14 @@ categories:
             description: "Runs security checks, fixes what it can, and writes a report"
           - url: https://github.com/Lorenzo-Coslado/macos-faceid
             description: "Unlocks sudo with your face, on the device"
-          - url: https://github.com/lukebuild/LuxShot
-            description: "Captures the screen and reads the text, from the menu bar"
           - url: https://github.com/rodionovd/task_vaccine
             description: "Yet another code injection library for macOS"
           - url: https://github.com/craigjbass/clearancekit
             description: "Blocks file access for chosen processes"
           - url: https://github.com/openscanner/XGuardian
             description: "Security Scanner for OSX"
-          - url: https://github.com/sonor-studio/Sonor
-            description: "Turns speech into text on the device"
-          - url: https://github.com/sane-apps/SaneClip
-            description: "Local clipboard history, snippets, and smart paste"
           - url: https://github.com/olivierzol/fob
             description: "Keeps SSH keys in the Secure Enclave and opens them with a touch"
-          - url: https://github.com/shenxianpeng/keelhaven
-            description: "Encrypts folders and backs them up to storage you own"
           - url: https://github.com/wzz6423/zisla
             description: "macOS workspace for files, media, and local AI activity"
           - url: https://github.com/supergodak/tameo
@@ -1083,10 +1089,6 @@ categories:
             description: "Covers the screen while coding agents keep running"
           - url: https://github.com/Swift-open-source/UltraTabSaver
           - url: https://github.com/gkpln3/CapsLockNoDelay
-          - url: https://github.com/wflixu/RClick
-            description: "Adds custom actions to the Finder context menu"
-          - url: https://github.com/sindresorhus/Actions
-            description: "Adds extra actions to the Shortcuts app"
           - url: https://github.com/alin23/Lunar
             description: "Controls monitor brightness, volume, and input"
           - url: https://github.com/matthewrball/abendrot
@@ -1094,8 +1096,6 @@ categories:
           - url: https://github.com/thompsonate/Shifty
           - url: https://github.com/mopfaff/Safelight
             description: "Schedule red color filter, DDC brightness, and Light/Dark mode."
-          - url: https://github.com/glinford/dns-easy-switcher
-            description: "Switches DNS providers from the menu bar"
           - url: https://github.com/johnste/finicky
             description: "Opens each link in the browser a rule picks"
           - url: https://github.com/Silvertree2010/ApolloShell
@@ -1118,6 +1118,8 @@ categories:
         repos:
           - url: https://github.com/chattymin/PokeTokenBar
             description: "Menu bar tracker that turns AI token spend into Pokemon"
+          - url: https://github.com/glinford/dns-easy-switcher
+            description: "Switches DNS providers from the menu bar"
           - url: https://github.com/jamieweavis/streaker
             description: "Tracks the GitHub contribution streak from the menu bar"
           - url: https://github.com/misswell/MacPilot
@@ -1189,8 +1191,6 @@ categories:
             description: "Shows Claude usage limits in the menu bar"
           - url: https://github.com/jomonkj/claude-accounts
             description: "Menu bar app to switch the Claude desktop app between accounts"
-          - url: https://github.com/automazeio/vibeproxy
-            description: "Routes coding tools through a Claude or ChatGPT subscription"
           - url: https://github.com/vinzdg/codenotch
             description: "Pins Claude Code, Cursor, and Codex limits to the screen edge"
           - url: https://github.com/wxtsky/CodeIsland
@@ -1203,8 +1203,6 @@ categories:
             description: "Shows GitHub CI, issues, and pull requests in the menu bar"
           - url: https://github.com/archagon/sensible-side-buttons
             description: "A macOS menu bar app that enables system-wide"
-          - url: https://github.com/Jarvis322/macos-sysdata
-            description: "Shows what System Data contains and can delete each item"
           - url: https://github.com/Planetable/Planet
             description: "Build and host decentralized blogs and websites on your Mac"
           - url: https://github.com/alyssaxuu/later
@@ -1819,6 +1817,8 @@ categories:
             description: "Downloads a macOS installer, then erases or upgrades"
           - url: https://github.com/iliyami/MacSai
             description: "Cleans the Mac and scans it for malware"
+          - url: https://github.com/Jarvis322/macos-sysdata
+            description: "Shows what System Data contains and can delete each item"
           - url: https://github.com/jithin-sabu/purge-app
             description: "Moves caches and leftover junk to the Trash"
           - url: https://github.com/Lcharvol/MacSift
