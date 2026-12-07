@@ -127,11 +127,11 @@ categories:
           - url: https://github.com/glaurent/MessagesHistoryBrowser
             description: "Browses and searches the Messages history"
           - url: https://github.com/gbrasil720/sorcerer
-            description: "Simulate communities of AI agents around a \"what if ?\" question"
+            description: "Simulates a community of AI agents around a what-if question"
           - url: https://github.com/Meldiron/meraline
-            description: "Ask AI anything from Space in any Mac app, then let it go. Apple"
+            description: "Asks a model from any app and keeps the chat in memory"
           - url: https://github.com/qiwei66/sesame
-            description: "Ask for files and answers that Claude Code and Codex produced"
+            description: "Finds files and answers that Claude Code and Codex made"
           - url: https://github.com/SakuraCordApp/SakuraCord
             description: "Native Discord client"
   - name: Design & Graphics
@@ -170,21 +170,21 @@ categories:
           - url: https://github.com/chrissimpkins/Crunch
             description: "Insane(ly slow but wicked good) PNG image optimization"
           - url: https://github.com/chocoford/ExcalidrawZ
-            description: "Excalidraw app for mac. Powered by pure SwiftUI"
+            description: "Unofficial native Excalidraw client"
           - url: https://github.com/ProfileCreator/ProfileCreator
-            description: "macOS app to create standard or customized"
+            description: "Creates standard and custom configuration profiles"
           - url: https://github.com/autopkg/autopkg
-            description: "Automating packaging and software distribution on macOS"
+            description: "Automates packaging and software distribution"
           - url: https://github.com/okooo5km/HiPixel
-            description: "HiPixel is a native macOS application for AI-powered image"
+            description: "Upscales images with local AI models"
           - url: https://github.com/Macjutsu/super
-            description: "S.U.P.E.R.M.A.N. optimizes the macOS software update experience"
+            description: "Prompts for macOS updates and can enforce a deadline"
           - url: https://github.com/raphaelhanneken/iconizer
             description: "Create Xcode asset catalogs swift and painless. Generate"
           - url: https://github.com/swiftDialog/swiftDialog
-            description: "Create user-notifications on macOS with swiftDialog"
+            description: "Shows custom dialogs and collects user input"
           - url: https://github.com/lindegroup/autopkgr
-            description: "Free Mac app to install and configure AutoPkg"
+            description: "Installs and configures AutoPkg"
           - url: https://github.com/robaho/seashore
             description: "easy to use mac osx image editing application for the rest of us"
           - url: https://github.com/hjuutilainen/sus-inspector
@@ -192,35 +192,35 @@ categories:
           - url: https://github.com/pdcgomes/redlamp
             description: "Native RAW photo editor for Mac, iPad, and iPhone"
           - url: https://github.com/SecondSonConsulting/Baseline
-            description: "An MDM agnostic zero touch solution for macOS"
+            description: "Installs packages and scripts with no MDM required"
           - url: https://github.com/macadmins/escrow-buddy
             description: "A macOS authorization plugin that helps MDM administrators"
           - url: https://github.com/cristibaluta/Imagin-Raw
-            description: "A lightweight but powerful alternative to Adobe Bridge for Mac"
+            description: "Browses, rates, and organizes RAW photos"
           - url: https://github.com/yuhua-chen/LayerX
             description: "An intuitive app to display transparent images on screen"
           - url: https://github.com/SAP/script-to-package-tool-for-macos
-            description: "Script2Pkg is an application for creating"
+            description: "Builds installer packages from scripts"
           - url: https://github.com/kageroumado/rilmazafone
-            description: "A macOS GUI app for designing and building custom DMG disk"
+            description: "Designs and builds custom disk images"
           - url: https://github.com/raphaelhanneken/icnscomposer
             description: "Create retina icons for macOS"
           - url: https://github.com/henrywang/Berthly
-            description: "Build images, run machines, and read logs for Apple containers"
+            description: "Builds images, runs machines, and reads logs for Apple containers"
           - url: https://github.com/edinabazi/Kompakt
-            description: "A kompakt macOS app to compress images and videos instantly"
+            description: "Compresses images and videos"
           - url: https://github.com/Ender-Wang/Swifka
-            description: "A native macOS Kafka monitor. Read-only by design"
+            description: "Read-only Kafka monitor"
           - url: https://github.com/elliotttate/SpatialSlideshow
-            description: "Native macOS spatial slideshows using installed Apple"
+            description: "Spatial photo slideshows that use Apple's Reframe models"
           - url: https://github.com/Xpycode/CropBatch
-            description: "A macOS application to crop images in batch"
+            description: "Crops images in batches"
           - url: https://github.com/gwenn-ha-dev/Siliconed
             description: "Local image generation and editing on Apple silicon"
           - url: https://github.com/viktorkpkn/ImageCanvas
             description: "Native macOS board for arranging local images on a canvas"
           - url: https://github.com/yueseqaz/SakuraWallpaper
-            description: "A lightweight macOS video wallpaper app (open-source)/ macOS"
+            description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/murlexander/louppe-media-culler
             description: "Free, open-source photo viewer and sorter for Mac"
           - url: https://github.com/anneheartrecord/dsh-desk-pet
@@ -231,6 +231,7 @@ categories:
         repos:
           - url: https://github.com/wulkano/kap
           - url: https://github.com/keycastr/keycastr
+            description: "Shows keystrokes and clicks on the screen"
           - url: https://github.com/vishaltelangre/Kyapchar
           - url: https://github.com/lihaoyun6/QuickRecorder
             description: Lightweight macOS screen recorder
@@ -239,33 +240,33 @@ categories:
           - url: https://github.com/ahkohd/Notate.app
             description: Annotate frozen screen states and animation frames
           - url: https://github.com/duongductrong/Snapzy
-            description: "An open-source native macOS screenshot and screen recording"
+            description: "Takes screenshots and records the screen"
           - url: https://github.com/fayazara/Screendrop
-            description: "A beautiful screenshot + screen recording + Loom alternative"
+            description: "Takes screenshots and recordings you host yourself"
           - url: https://github.com/jsattler/BetterCapture
-            description: "The macOS screen recorder for the rest of us - always free"
+            description: "Records the screen"
           - url: https://github.com/lzhgus/Capso
             description: "Free native screenshot and screen recorder for macOS"
           - url: https://github.com/mileswd/mac2imgur
             description: "A simple Mac app designed to make uploading images and screenshots"
           - url: https://github.com/Brkgng/ScrollSnap
-            description: "A macOS app for capturing and stitching scrolling screenshots"
+            description: "Stitches scrolling screenshots"
           - url: https://github.com/syi0808/screenize
-            description: "(Development of Screenize is currently paused) Open-source macOS"
+            description: "Records the screen with auto-zoom; development is paused"
           - url: https://github.com/maxchuquimia/quickdraw
-            description: "A macOS app for drawing over the screen - great for quick"
+            description: "Draws on the screen for a screenshot or a presentation"
           - url: https://github.com/jkuri/Reframed
-            description: "Screen recording on macOS, from capture to delivery, no detours"
+            description: "Records the screen and exports the video"
           - url: https://github.com/OMARVII/Shotnix
             description: "Free, open-source screenshot tool, screen recorder, and video editor"
           - url: https://github.com/metedata/Remarc
-            description: "Point at the screen and an agent resolves the comment"
+            description: "Sends on-screen comments to a coding agent"
           - url: https://github.com/instance01/mac-screenshot-tracker
             description: "Screenshot Tracker for Mac - Rewatch what you've"
           - url: https://github.com/m0ztop/Screenshoss
-            description: "Screenshot organiser app for Mac"
+            description: "Organizes screenshots"
           - url: https://github.com/salemhilal/ScreenHint
-            description: "A screenshotting tool for thinking clearly"
+            description: "Pins a screenshot on the screen as a floating hint"
           - url: https://github.com/ciro-maciel/screenshots
             description: "Screenshots by Ciro Cesar Maciel: an open screenshot and screen"
           - url: https://github.com/nasadunadu/screen-capture-macos
@@ -283,17 +284,20 @@ categories:
       - name: App Frameworks
         repos:
           - url: https://github.com/sindresorhus/create-dmg
+            description: "Builds a disk image for a Mac app"
       - name: Code Editors
         repos:
           - url: https://github.com/AuroraEditor/AuroraEditor
           - url: https://github.com/CodeEditApp/CodeEdit
             description: Native macOS code editor, free and open
           - url: https://github.com/coteditor/CotEditor
+            description: "Plain text editor"
           - url: https://github.com/haystackeditor/haystack-editor
             description: Canvas-based code editor for visual navigation
           - url: https://github.com/macvim-dev/macvim
           - url: https://github.com/subethaedit/SubEthaEdit
           - url: https://github.com/qvacua/vimr
+            description: "Neovim GUI written in Swift"
           - url: https://github.com/textmate/textmate
             description: "TextMate is a graphical text editor for macOS 10.12 or later"
           - url: https://github.com/brunophilipe/Noto
@@ -305,9 +309,9 @@ categories:
           - url: https://github.com/mikker/Fst
             description: "A fast, minimal native macOS text editor"
           - url: https://github.com/fwdai/fletch
-            description: "A new kind of IDE for agentic engineering"
+            description: "Runs coding agents in isolated copies of the repo"
           - url: https://github.com/fus3r/lemma
-            description: "An IDE for reading mathematics: a free, open-source PDF reader for the Mac"
+            description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/cresohq/cresoedit
             description: "Native macOS code editor with Git, terminal, and coding-agent chat."
       - name: Databases
