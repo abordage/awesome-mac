@@ -92,6 +92,8 @@ categories:
         description: "Chat client for your own model, server, or OpenRouter"
       - url: https://github.com/johnbean393/Sidekick
         description: "Chat with a local model that can read files on your Mac"
+      - url: https://github.com/Meldiron/meraline
+        description: "Asks a model from any app and keeps the chat in memory"
       - url: https://github.com/off-grid-ai/OGAD
         description: "Runs local models for chat, images, voice, and files"
       - url: https://github.com/SidhuK/WardenApp
@@ -126,18 +128,14 @@ categories:
             description: "XMPP client for macOS based on TigaseSwift XMPP library"
           - url: https://github.com/glaurent/MessagesHistoryBrowser
             description: "Browses and searches the Messages history"
-          - url: https://github.com/gbrasil720/sorcerer
-            description: "Simulates a community of AI agents around a what-if question"
-          - url: https://github.com/Meldiron/meraline
-            description: "Asks a model from any app and keeps the chat in memory"
-          - url: https://github.com/qiwei66/sesame
-            description: "Finds files and answers that Claude Code and Codex made"
           - url: https://github.com/SakuraCordApp/SakuraCord
             description: "Native Discord client"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
         repos:
+          - url: https://github.com/chocoford/ExcalidrawZ
+            description: "Unofficial native Excalidraw client"
           - url: https://github.com/dsward2/macSVG
           - url: https://github.com/duyquoc/ScreenToLayers
           - url: https://github.com/abynim/UserFlows
@@ -169,48 +167,26 @@ categories:
             description: "Native image viewer for folders, EXIF, and multipage PDFs"
           - url: https://github.com/chrissimpkins/Crunch
             description: "Insane(ly slow but wicked good) PNG image optimization"
-          - url: https://github.com/chocoford/ExcalidrawZ
-            description: "Unofficial native Excalidraw client"
-          - url: https://github.com/ProfileCreator/ProfileCreator
-            description: "Creates standard and custom configuration profiles"
-          - url: https://github.com/autopkg/autopkg
-            description: "Automates packaging and software distribution"
           - url: https://github.com/okooo5km/HiPixel
             description: "Upscales images with local AI models"
-          - url: https://github.com/Macjutsu/super
-            description: "Prompts for macOS updates and can enforce a deadline"
           - url: https://github.com/raphaelhanneken/iconizer
             description: "Create Xcode asset catalogs swift and painless. Generate"
-          - url: https://github.com/swiftDialog/swiftDialog
-            description: "Shows custom dialogs and collects user input"
-          - url: https://github.com/lindegroup/autopkgr
-            description: "Installs and configures AutoPkg"
           - url: https://github.com/robaho/seashore
             description: "easy to use mac osx image editing application for the rest of us"
           - url: https://github.com/hjuutilainen/sus-inspector
             description: "Inspect Apple software update service"
           - url: https://github.com/pdcgomes/redlamp
             description: "Native RAW photo editor for Mac, iPad, and iPhone"
-          - url: https://github.com/SecondSonConsulting/Baseline
-            description: "Installs packages and scripts with no MDM required"
           - url: https://github.com/macadmins/escrow-buddy
             description: "A macOS authorization plugin that helps MDM administrators"
           - url: https://github.com/cristibaluta/Imagin-Raw
             description: "Browses, rates, and organizes RAW photos"
           - url: https://github.com/yuhua-chen/LayerX
             description: "An intuitive app to display transparent images on screen"
-          - url: https://github.com/SAP/script-to-package-tool-for-macos
-            description: "Builds installer packages from scripts"
-          - url: https://github.com/kageroumado/rilmazafone
-            description: "Designs and builds custom disk images"
           - url: https://github.com/raphaelhanneken/icnscomposer
             description: "Create retina icons for macOS"
-          - url: https://github.com/henrywang/Berthly
-            description: "Builds images, runs machines, and reads logs for Apple containers"
           - url: https://github.com/edinabazi/Kompakt
             description: "Compresses images and videos"
-          - url: https://github.com/Ender-Wang/Swifka
-            description: "Read-only Kafka monitor"
           - url: https://github.com/elliotttate/SpatialSlideshow
             description: "Spatial photo slideshows that use Apple's Reframe models"
           - url: https://github.com/Xpycode/CropBatch
@@ -219,8 +195,6 @@ categories:
             description: "Local image generation and editing on Apple silicon"
           - url: https://github.com/viktorkpkn/ImageCanvas
             description: "Native macOS board for arranging local images on a canvas"
-          - url: https://github.com/yueseqaz/SakuraWallpaper
-            description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/murlexander/louppe-media-culler
             description: "Free, open-source photo viewer and sorter for Mac"
           - url: https://github.com/anneheartrecord/dsh-desk-pet
@@ -230,8 +204,6 @@ categories:
       - name: Screen Capture
         repos:
           - url: https://github.com/wulkano/kap
-          - url: https://github.com/keycastr/keycastr
-            description: "Shows keystrokes and clicks on the screen"
           - url: https://github.com/vishaltelangre/Kyapchar
           - url: https://github.com/lihaoyun6/QuickRecorder
             description: Lightweight macOS screen recorder
@@ -259,8 +231,6 @@ categories:
             description: "Records the screen and exports the video"
           - url: https://github.com/OMARVII/Shotnix
             description: "Free, open-source screenshot tool, screen recorder, and video editor"
-          - url: https://github.com/metedata/Remarc
-            description: "Sends on-screen comments to a coding agent"
           - url: https://github.com/instance01/mac-screenshot-tracker
             description: "Screenshot Tracker for Mac - Rewatch what you've"
           - url: https://github.com/m0ztop/Screenshoss
@@ -281,10 +251,6 @@ categories:
         repos:
           - url: https://github.com/RockxyApp/Rockxy
             description: Native macOS HTTP debugging proxy
-      - name: App Frameworks
-        repos:
-          - url: https://github.com/sindresorhus/create-dmg
-            description: "Builds a disk image for a Mac app"
       - name: Code Editors
         repos:
           - url: https://github.com/AuroraEditor/AuroraEditor
@@ -310,8 +276,6 @@ categories:
             description: "A fast, minimal native macOS text editor"
           - url: https://github.com/fwdai/fletch
             description: "Runs coding agents in isolated copies of the repo"
-          - url: https://github.com/fus3r/lemma
-            description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/cresohq/cresoedit
             description: "Native macOS code editor with Git, terminal, and coding-agent chat."
       - name: Databases
@@ -343,8 +307,16 @@ categories:
             description: "Multi-window Mac and iOS client for the Hermes agent"
           - url: https://github.com/benord-labs/frink
             description: Desktop app for parallel agents and triggered multi-step workflows
+          - url: https://github.com/Ender-Wang/Swifka
+            description: "Read-only Kafka monitor"
+          - url: https://github.com/gbrasil720/sorcerer
+            description: "Simulates a community of AI agents around a what-if question"
           - url: https://github.com/hAcKlyc/MyAgents
             description: "Desktop workspace for AI agents, runtimes, and scheduled tasks"
+          - url: https://github.com/kageroumado/rilmazafone
+            description: "Designs and builds custom disk images"
+          - url: https://github.com/metedata/Remarc
+            description: "Sends on-screen comments to a coding agent"
           - url: https://github.com/nuanu-ai/agent-payment-node
             description: x402 payments for Apple Silicon agents, owner approves
           - url: https://github.com/Ducksss/codex-profiles
@@ -355,6 +327,10 @@ categories:
           - url: https://github.com/hschmidt/EnvPane
           - url: https://github.com/onmyway133/FinderGo
           - url: https://github.com/HexFiend/HexFiend
+          - url: https://github.com/qiwei66/sesame
+            description: "Finds files and answers that Claude Code and Codex made"
+          - url: https://github.com/sindresorhus/create-dmg
+            description: "Builds a disk image for a Mac app"
           - url: https://github.com/specialunderwear/Hosts.prefpane
           - url: https://github.com/kaunteya/MacSystemColors
           - url: https://github.com/sindresorhus/Pasteboard-Viewer
@@ -480,6 +456,8 @@ categories:
             description: "A native macOS workspace for coding agents - every git worktree a row"
       - name: Virtualization
         repos:
+          - url: https://github.com/henrywang/Berthly
+            description: "Builds images, runs machines, and reads logs for Apple containers"
           - url: https://github.com/lima-vm/lima
           - url: https://github.com/utmapp/UTM
           - url: https://github.com/insidegui/VirtualBuddy
@@ -842,6 +820,8 @@ categories:
     subcategories:
       - name: Ebooks
         repos:
+          - url: https://github.com/fus3r/lemma
+            description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/NSGod/ichm
           - url: https://github.com/MaddTheSane/Simple-Comic
           - url: https://github.com/tuxu/nbviewer-app
@@ -1088,6 +1068,8 @@ categories:
     subcategories:
       - name: Desktop & System
         repos:
+          - url: https://github.com/keycastr/keycastr
+            description: "Shows keystrokes and clicks on the screen"
           - url: https://github.com/pedrommcarrasco/Brooklyn
             description: Apple-inspired screensaver
           - url: https://github.com/rlxone/Equinox
@@ -1112,6 +1094,8 @@ categories:
           - url: https://github.com/johnste/finicky
           - url: https://github.com/Silvertree2010/ApolloShell
             description: macOS shell with a dock, launcher, dashboard and controls
+          - url: https://github.com/yueseqaz/SakuraWallpaper
+            description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/Yvsleyen00941/Frostline
             description: "Snow piles up on your windows, and a little red plow clears it"
           - url: https://github.com/felixhageloh/uebersicht
@@ -1793,8 +1777,22 @@ categories:
           - url: https://github.com/ealeksandrov/ProvisionQL
       - name: System Utilities
         repos:
+          - url: https://github.com/autopkg/autopkg
+            description: "Automates packaging and software distribution"
+          - url: https://github.com/lindegroup/autopkgr
+            description: "Installs and configures AutoPkg"
+          - url: https://github.com/Macjutsu/super
+            description: "Prompts for macOS updates and can enforce a deadline"
           - url: https://github.com/munki/macadmin-scripts
             description: "Mac admin scripts, some of them for Munki"
+          - url: https://github.com/ProfileCreator/ProfileCreator
+            description: "Creates standard and custom configuration profiles"
+          - url: https://github.com/SAP/script-to-package-tool-for-macos
+            description: "Builds installer packages from scripts"
+          - url: https://github.com/SecondSonConsulting/Baseline
+            description: "Installs packages and scripts with no MDM required"
+          - url: https://github.com/swiftDialog/swiftDialog
+            description: "Shows custom dialogs and collects user input"
           - url: https://github.com/tamia6/AppDuo
             description: Clones a macOS app with its own name, icon and data directory
           - url: https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring
