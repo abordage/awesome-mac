@@ -34,8 +34,6 @@ categories:
             description: "Native YouTube and YouTube Music app"
           - url: https://github.com/kushalpandya/Petrichor
             description: "Offline music player"
-          - url: https://github.com/Yvsleyen00941/Needle
-            description: "Shows the album cover and title beside the Dock"
           - url: https://github.com/missuo/kumone
             description: "Native music player that uses no third-party server"
           - url: https://github.com/niltsh/MPlayerX
@@ -66,6 +64,8 @@ categories:
             description: "Organizes audio samples from a folder"
       - name: Utilities
         repos:
+          - url: https://github.com/a692570/bolo
+            description: "Dictates into any app through your Telnyx key"
           - url: https://github.com/Aayush9029/petal
             description: "Transcribes audio on the device"
           - url: https://github.com/andreypudov/core-eq
@@ -90,6 +90,8 @@ categories:
             description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/denzam/SystemEQ-for-Mac
             description: "System-wide equalizer for macOS, with AutoEQ profiles"
+          - url: https://github.com/dortanes/openspatial
+            description: "Plays 7.1 through any headphones, and follows your head"
           - url: https://github.com/DragonKingIO/Cadenza-voice
             description: "Dictates on the device, or through a cloud you pick"
           - url: https://github.com/evoleinik/fnkey
@@ -138,12 +140,20 @@ categories:
             description: "Records a meeting and labels the speakers, on the device"
           - url: https://github.com/shimoverse/openvoiceflow
             description: "Dictates at the cursor and can rewrite the words"
+          - url: https://github.com/Shuail135/CamiTune
+            description: "Equalizes all audio and sets the volume of each app"
           - url: https://github.com/snap-sites/SoundMax
             description: "Applies a 10-band equalizer to all system audio"
           - url: https://github.com/sonor-studio/Sonor
             description: "Turns speech into text on the device"
+          - url: https://github.com/teconomix/local-transcriber
+            description: "Records a meeting on the Mac and names who spoke"
+          - url: https://github.com/tobymarks/inlaut
+            description: "Dictates German and English on the Mac, with no rewrite"
           - url: https://github.com/TypeWhisper/typewhisper-mac
             description: "Dictates locally or in the cloud, then edits the text"
+          - url: https://github.com/vitaly-kashtalyan/vocula
+            description: "Holds a key to dictate, and the words stay on the Mac"
           - url: https://github.com/VladUZH/qwen-scribe
             description: "Transcribes a file or dictates, on the device, with Qwen"
           - url: https://github.com/wozniakpawel/PairPods
@@ -200,6 +210,8 @@ categories:
         description: "Runs local models for chat, images, voice, and files"
       - url: https://github.com/osaurus-ai/osaurus
         description: "Runs local or cloud agents and keeps their memory on the Mac"
+      - url: https://github.com/Round-Tower/M1K3
+        description: "Runs chat, voice, and a knowledge graph on the Mac"
       - url: https://github.com/SaarthurR/atticus-mac
         description: "Moves windows and reads the screen from a voice shortcut"
       - url: https://github.com/shiquda/SpotAsk
@@ -217,6 +229,8 @@ categories:
             description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
       - name: Collaboration
         repos:
+          - url: https://github.com/FinchGram/FinchGram
+            description: "Chats on Telegram, and is not an official client"
           - url: https://github.com/mierau/hotline
             description: "Chats, posts news, and shares files on a Hotline server"
           - url: https://github.com/sindresorhus/caprine
@@ -505,6 +519,8 @@ categories:
             description: "Designs and builds custom disk images"
           - url: https://github.com/kean/Pulse
             description: "Records an app's logs and URLSession traffic on Apple platforms"
+          - url: https://github.com/KeepCoolCH/DockAMP
+            description: "Mac app and web UI for Apache, PHP, and database containers"
           - url: https://github.com/LaurieWired/Malimite
             description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/lexrus/RegExPlus
@@ -579,6 +595,8 @@ categories:
             description: "Xcode extension for Copilot, Codeium, and ChatGPT"
           - url: https://github.com/stoyan-stoyanov/wavefunction
             description: "Desktop coding agent for local models or your own keys"
+          - url: https://github.com/sudoHG/AskKey
+            description: "Encrypted API keys for coding agents, with approval on each use"
           - url: https://github.com/suobset/hexa
             description: "Converts hex, decimal, octal, and binary in the menu bar"
           - url: https://github.com/sveinbjornt/Platypus
@@ -940,8 +958,6 @@ categories:
             description: "Free, open-source Mac menu-bar Duck that keeps your Mac awake - local"
           - url: https://github.com/sameerbajaj/MacYT
             description: "Native macOS SwiftUI GUI and wrapper for yt-dlp and FFmpeg"
-          - url: https://github.com/KeepCoolCH/DockAMP
-            description: "Mac app and web UI for Apache, PHP, and database containers"
       - name: Network Analysis
         repos:
           - url: https://github.com/seifip/kilobat-cli
@@ -987,8 +1003,6 @@ categories:
             description: "Browses GitHub Project boards, up to 30 cards a column"
           - url: https://github.com/bitwize-ai/Logue
             description: "Keeps documents, tasks, and meeting notes on the Mac"
-          - url: https://github.com/UmarSiddiqui/heymate
-            description: "Talks you through the screen, and can draw the answer"
           - url: https://github.com/thamaraiselvam/TaskNxt
             description: "A free, native menu-bar-only to-do app for macOS - Now, Nxt, Ltr"
           - url: https://github.com/WINBIGFOX/TimeScribe
@@ -1056,6 +1070,8 @@ categories:
           - url: https://github.com/naotaka/ClipMenu
           - url: https://github.com/Clipy/Clipy
             description: "Keeps clipboard history and saved snippets"
+          - url: https://github.com/saihgupr/SmartClipboard
+            description: "Searches the clipboard by meaning and pastes several items"
           - url: https://github.com/samirpatil2000/Buffer
             description: "Searches clipboard history from a hotkey"
           - url: https://github.com/sane-apps/SaneClip
@@ -1143,6 +1159,8 @@ categories:
     subcategories:
       - name: Ebooks
         repos:
+          - url: https://github.com/chengffei/leaf
+            description: "Opens a book in its own window, with no library"
           - url: https://github.com/fus3r/lemma
             description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/NSGod/ichm
@@ -1162,6 +1180,8 @@ categories:
             description: "Reads EPUB, PDF, DOCX, and web pages one word at a time"
       - name: Note-taking
         repos:
+          - url: https://github.com/Anubhavdxt/scrap
+            description: "Keeps a few Markdown pads in the menu bar"
           - url: https://github.com/bastian-js/dropnote
             description: "Keeps notes and todos in the menu bar"
           - url: https://github.com/ezzy1630/Downright
@@ -1247,12 +1267,10 @@ categories:
             description: "Reads RSS, Atom, and JSON feeds"
   - name: Security
     subcategories:
-      - name: Encryption
+      - name: Password Managers
         repos:
           - url: https://github.com/ownkeep-app/ownkeep
             description: "Keeps passwords, IDs, and notes in an offline vault"
-      - name: Password Managers
-        repos:
           - url: https://github.com/stanczykwyatt/copy-2fa
             description: "Copies 2FA codes from Mail, Messages, and its own authenticator"
           - url: https://github.com/strongbox-password-safe/Strongbox
@@ -1335,8 +1353,6 @@ categories:
             description: "Security Scanner for OSX"
           - url: https://github.com/olivierzol/fob
             description: "Keeps SSH keys in the Secure Enclave and opens them with a touch"
-          - url: https://github.com/wzz6423/zisla
-            description: "Opens a panel at the top for media, files, and AI work"
           - url: https://github.com/supergodak/tameo
             description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
           - url: https://github.com/htsecurity/sbtfix
@@ -1365,6 +1381,8 @@ categories:
             description: "Launches applications"
           - url: https://github.com/AlexPerathoner/SlimHUD
             description: "Replaces the volume, brightness, and keyboard backlight HUDs"
+          - url: https://github.com/alfital2/FlicKey
+            description: "Fixes text typed in the wrong keyboard layout"
           - url: https://github.com/amiantos/lifesaver
             description: "Screensaver of Conway's Game of Life"
           - url: https://github.com/andyzasl/browserly
@@ -1560,6 +1578,8 @@ categories:
             description: "Caps charge and can discharge"
           - url: https://github.com/az-code-lab/ampere
             description: "Pauses charging and shows battery detail from the menu bar"
+          - url: https://github.com/berkinefeavci/healthy-battery
+            description: "Sets a charge limit and shows live power flow"
           - url: https://github.com/bob-zebedy/CodexBar
             description: "Shows Codex quota, token use, and the live task in the menu bar"
           - url: https://github.com/chattymin/PokeTokenBar
@@ -1594,8 +1614,12 @@ categories:
             description: "Puts now playing, battery, weather, and calendar in the notch"
           - url: https://github.com/srimanachanta/Stasis
             description: "Limits the charge and shows battery detail from the menu bar"
+          - url: https://github.com/Stari-am/griasa
+            description: "Pulls promises out of a meeting recorded on the Mac"
           - url: https://github.com/tldev/dorso
             description: "Blurs the screen when the camera or AirPods detect a slouch"
+          - url: https://github.com/wzz6423/zisla
+            description: "Opens a panel at the top for media, files, and AI work"
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Turns an iPad into a control surface for the Mac"
           - url: https://github.com/Mortennn/Dozer
@@ -1621,6 +1645,8 @@ categories:
             description: "Tracks GitHub stars, and what a private repo needs from you"
           - url: https://github.com/swiftbar/SwiftBar
             description: "Runs BitBar scripts and shows them in the menu bar"
+          - url: https://github.com/Yvsleyen00941/Needle
+            description: "Shows the album cover and title beside the Dock"
           - url: https://github.com/Yvsleyen00941/Tape
             description: "Stock ticker in the empty corner beside the Dock"
           - url: https://github.com/ivoronin/TomatoBar
@@ -1909,8 +1935,6 @@ categories:
             description: "Native macOS TOTP authenticator: your two-factor codes in a panel"
           - url: https://github.com/ruspg/markdown-quicklook
             description: "Quick Look preview for Markdown files on macOS + menu bar"
-          - url: https://github.com/saihgupr/SmartClipboard
-            description: "Searches the clipboard by meaning and pastes several items"
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Turns an iPad into a control surface for the Mac"
           - url: https://github.com/alexpolonsky/TypeCue
@@ -1925,8 +1949,6 @@ categories:
             description: "Free, open-source desktop calendar"
           - url: https://github.com/PremPoddar/CaffeinateCat
             description: "Menu bar app that keeps your Mac awake, even with the lid"
-          - url: https://github.com/teconomix/local-transcriber
-            description: "Records a meeting on the Mac and names who spoke"
           - url: https://github.com/bcanozgur/quota-warmer
             description: "macOS menu bar app that tracks your Claude Code and Codex"
           - url: https://github.com/dcoded-dev/songtide
@@ -1945,8 +1967,6 @@ categories:
             description: "Free, open-source alternative to CleanMyMac, in Rust. A menu bar system"
           - url: https://github.com/RadixIV/Mixio
             description: "Per-app and per-tab volume, plus a 10-band equalizer"
-          - url: https://github.com/a692570/bolo
-            description: "Dictates into any app through your Telnyx key"
           - url: https://github.com/askuksov/kombucha
             description: "Limits the charge from the menu bar to spare the battery"
           - url: https://github.com/daveleone/mousip
@@ -1995,20 +2015,14 @@ categories:
             description: "A macOS menu bar app for monitoring local AI model servers"
           - url: https://github.com/TadelUnso/vuvuzela
             description: "FIFA World Cup 2026 desktop widget for macOS"
-          - url: https://github.com/tobymarks/inlaut
-            description: "Dictates German and English on the Mac, with no rewrite"
           - url: https://github.com/tom-bonte/Octo
             description: "Small tools for your Mac, in one menu bar app: trackpad gestures, keep"
           - url: https://github.com/tr0drigues/TactileBar
             description: "Precision Menu Bar Telemetry & 26-Switch Industrial Command Deck"
-          - url: https://github.com/vitaly-kashtalyan/vocula
-            description: "Holds a key to dictate, and the words stay on the Mac"
           - url: https://github.com/0franco/currency-converter-macos
             description: "Live currency conversion in the menu bar"
           - url: https://github.com/ananmouaz/claudometer
             description: "Your Claude usage limits in the macOS menu bar - shown exactly"
-          - url: https://github.com/Anubhavdxt/scrap
-            description: "Keeps a few Markdown pads in the menu bar"
           - url: https://github.com/gokturkgocen/EqLume
             description: "System equalizer that picks a preset from the track genre"
           - url: https://github.com/guokuaile/tally
@@ -2173,6 +2187,8 @@ categories:
             description: Clones a macOS app with its own name, icon and data directory
           - url: https://github.com/ThatGuySam/doesitarm
             description: Apple Silicon app compatibility list
+          - url: https://github.com/UmarSiddiqui/heymate
+            description: "Talks you through the screen, and can draw the answer"
           - url: https://github.com/zenangst/Gray
           - url: https://github.com/Chris911/iStats
           - url: https://github.com/brianmichel/Juice
@@ -2433,8 +2449,6 @@ categories:
             description: "Launch apps and commands from global hotkeys"
           - url: https://github.com/akinalpfdn/MovApp
             description: "Launchpad-style app grid and an uninstaller"
-          - url: https://github.com/alfital2/FlicKey
-            description: "Fixes text typed in the wrong keyboard layout"
           - url: https://github.com/dmartoon/MacBook-Keyboard-Backlight-Limiter
             description: "Simple macOS app that lets you set ambient"
           - url: https://github.com/leeleelee3264/spyhop
@@ -2443,16 +2457,12 @@ categories:
             description: "Turn websites into configurable macOS desktop wallpapers - a live window"
           - url: https://github.com/Ahmadjondev/MacMonitor
             description: "Lightweight macOS menu-bar system monitor - RAM, CPU, network"
-          - url: https://github.com/berkinefeavci/healthy-battery
-            description: "Sets a charge limit and shows live power flow"
           - url: https://github.com/chernistry/RightLayout
             description: "AI keyboard layout fixer for macOS"
           - url: https://github.com/marks-zyz/NoMicSwitch
             description: "Keeps the microphone on the built-in mic when AirPods connect"
           - url: https://github.com/sanvibyfish/OwlWhisper
             description: "Local voice input for macOS - hold a hotkey, speak, release"
-          - url: https://github.com/sudoHG/AskKey
-            description: "Encrypted API keys for coding agents, with approval on each use"
           - url: https://github.com/Zer0codestuff/whisperdrop-2
             description: "Free Mac app for local transcription and dictation"
           - url: https://github.com/andreygaag/quickbrowser
@@ -2463,8 +2473,6 @@ categories:
             description: "macOS English input method that pops up the spellcheck"
           - url: https://github.com/davidullo/magicwall
             description: "Local video wallpapers for macOS - native, lightweight and notarized"
-          - url: https://github.com/FinchGram/FinchGram
-            description: "Chats on Telegram, and is not an official client"
           - url: https://github.com/HumbleBee14/LockIn
             description: "Block distracting sites and apps on a schedule"
           - url: https://github.com/Mason363/Pathstitch
@@ -2485,8 +2493,6 @@ categories:
             description: "Fast, system-wide voice typing for macOS powered by Gemini 3.5"
           - url: https://github.com/SSBun/Shark
             description: "macOS virtual workspace manager organizing project folders with real"
-          - url: https://github.com/Stari-am/griasa
-            description: "Pulls promises out of a meeting recorded on the Mac"
           - url: https://github.com/w20labs/reed
             description: "Free local dictation: hold a shortcut, talk, release"
           - url: https://github.com/danielyedaniel/jevme
@@ -2495,12 +2501,8 @@ categories:
             description: "droplet: An Elegant and Minimalistic Pomodoro App for macOS"
           - url: https://github.com/jayamitkatariya/Freeflow
             description: "Freeflow - voice dictation with the screen context you point"
-          - url: https://github.com/Round-Tower/M1K3
-            description: "Runs chat, voice, and a knowledge graph on the Mac"
           - url: https://github.com/zinc75/JackMate
             description: "Native macOS app for managing the JACK audio server : Start, configure"
-          - url: https://github.com/chengffei/leaf
-            description: "Opens a book in its own window, with no library"
           - url: https://github.com/dendyelo/air-keyboard
             description: "Use a phone browser as a Wi-Fi keyboard and trackpad"
           - url: https://github.com/fratayaydn/nightkeys
@@ -2519,8 +2521,6 @@ categories:
             description: "Native Mac app that turns your Claude Code and Codex history"
           - url: https://github.com/piedol/tamka
             description: "Offline dictation and file transcription for the Mac"
-          - url: https://github.com/Shuail135/CamiTune
-            description: "Equalizes all audio and sets the volume of each app"
           - url: https://github.com/sviatil0/eyebreak
             description: "Open-source macOS menu-bar app for 20-20-20 eye breaks - free"
           - url: https://github.com/TerrifiedBug/yap
@@ -2650,8 +2650,6 @@ categories:
         description: "One window for web apps, with a separate session per account"
       - url: https://github.com/Alexays/Lilo
         description: "Browses with WebKit, Chrome extensions, and a terminal tab"
-      - url: https://github.com/dortanes/openspatial
-        description: "Plays 7.1 through any headphones, and follows your head"
       - url: https://github.com/notnaki/vane
         description: "Browses with sidebar tabs, spaces, and a split view"
       - url: https://github.com/ZigaoWang/zigzag
