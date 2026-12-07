@@ -64,6 +64,8 @@ categories:
             description: "Passes audio between apps with no added latency"
           - url: https://github.com/bitgapp/eqMac
             description: System-wide audio equalizer and mixer
+          - url: https://github.com/maddylaneeee/ShengJi
+            description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/scaccogatto/nastro
             description: "Records a call from the mic and system audio, then transcribes it"
           - url: https://github.com/writingmate/aidictation
@@ -90,6 +92,8 @@ categories:
             description: "Meeting recorder with no bot: mic and system audio, local Whisper"
           - url: https://github.com/vincentneo/LosslessSwitcher
             description: "Switches sample rate for Apple Music Lossless playback"
+          - url: https://github.com/xingbofeng/VoxFlow
+            description: "Dictates on Mac, Windows, and iPhone"
   - name: AI Chat
     repos:
       - url: https://github.com/alexrozanski/LlamaChat
@@ -533,6 +537,10 @@ categories:
             description: "Transfers files to and from an Android device"
       - name: File Utilities
         repos:
+          - url: https://github.com/Brkgng/ZapPDF
+            description: "Merges, splits, and reorders PDF pages"
+          - url: https://github.com/kzaremski/apple-notes-exporter
+            description: "Exports Apple Notes, including iCloud, keeping folders"
           - url: https://github.com/PDF-Archiver/PDF-Archiver
             description: "Tags scanned documents and files them in an archive"
           - url: https://github.com/nohajc/anylinuxfs
@@ -713,6 +721,8 @@ categories:
             description: "Automates the desktop with Lua"
           - url: https://github.com/niw/HapticKey
             description: "Vibrates the trackpad when a Touch Bar key is tapped"
+          - url: https://github.com/rashn/RuSwitcher
+            description: "Fixes a wrong keyboard layout, including over Screen Sharing"
           - url: https://github.com/zenangst/KeyboardCowboy
             description: "Builds keyboard shortcuts that drive other apps"
           - url: https://github.com/linearmouse/linearmouse
@@ -743,8 +753,6 @@ categories:
             description: "Scratchpad that also keeps clipboard history"
           - url: https://github.com/s1ntoneli/Copi
             description: "Clipboard that other apps cannot read"
-          - url: https://github.com/rashn/RuSwitcher
-            description: "Fixes a wrong keyboard layout, including over Screen Sharing"
           - url: https://github.com/lifedever/PasteMemo-app
             description: "Saves what you copy and pastes it into terminals or as files"
           - url: https://github.com/saumsy/Macboard
@@ -757,12 +765,8 @@ categories:
             description: "Clipboard history with local AI edits and screenshots"
           - url: https://github.com/dinoki-ai/tweaks
             description: "Rewrites copied text with a local model"
-          - url: https://github.com/xingbofeng/VoxFlow
-            description: "Dictates on Mac, Windows, and iPhone"
           - url: https://github.com/weiykong/ClipHistory
             description: "Opens text and image clipboard history from one hotkey"
-          - url: https://github.com/misswell/MacPilot
-            description: "Menu bar toolkit for capture, windows, and idle app rules"
           - url: https://github.com/wavever/Clipth
             description: "Clipboard history with OCR, tags, and optional encrypted sync"
           - url: https://github.com/The-PatientZero/yank
@@ -805,8 +809,6 @@ categories:
             description: "Translates a selected area of the screen, on the device"
           - url: https://github.com/umutcetinkaya/live-translator
             description: "Translates live audio and speaks the translation"
-          - url: https://github.com/maddylaneeee/ShengJi
-            description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/linrol/swapr-trans
             description: "Translates the selection in place and can replace it"
           - url: https://github.com/itaober/atst
@@ -826,8 +828,6 @@ categories:
             description: "WWDC.srt is a powerful app for downloading subtitles in (srt) format"
           - url: https://github.com/insidegui/KeyframesPlayer
             description: "Preview Facebook Keyframes animations on macOS"
-          - url: https://github.com/Brkgng/ZapPDF
-            description: "Merges, splits, and reorders PDF pages"
           - url: https://github.com/Yvsleyen00941/Rime
             description: "Minimalist macOS PDF reader with frosted-ice distraction-free focus"
           - url: https://github.com/PatpateePhangern/ZenTime
@@ -847,8 +847,6 @@ categories:
             description: "Takes notes from the keyboard, with no modes"
           - url: https://github.com/Shpigford/clearly
             description: "Edits Markdown with highlighting and a preview"
-          - url: https://github.com/kzaremski/apple-notes-exporter
-            description: "Exports Apple Notes, including iCloud, keeping folders"
           - url: https://github.com/aimen08/noty
             description: "Fans sticky notes out from the screen edge"
           - url: https://github.com/h3pdesign/Neon-Vision-Editor
@@ -1115,6 +1113,8 @@ categories:
             description: "Menu bar tracker that turns AI token spend into Pokemon"
           - url: https://github.com/jamieweavis/streaker
             description: "Tracks the GitHub contribution streak from the menu bar"
+          - url: https://github.com/misswell/MacPilot
+            description: "Menu bar toolkit for capture, windows, and idle app rules"
           - url: https://github.com/shanggqm/codexU
             description: "Shows Codex and Claude Code quota in the menu bar"
           - url: https://github.com/Yvsleyen00941/Cockpit
