@@ -31,6 +31,7 @@ macOS software and tools from the open-source community. This awesome list is au
   - [Image Tools](#design--graphics--image-tools)
   - [Screen Capture](#design--graphics--screen-capture)
 - [Developer Tools](#developer-tools)
+  - [API Tools](#developer-tools--api-tools)
   - [Code Editors](#developer-tools--code-editors)
   - [Databases](#developer-tools--databases)
   - [Developer Utilities](#developer-tools--developer-utilities)
@@ -115,6 +116,9 @@ macOS software and tools from the open-source community. This awesome list is au
 - Native voice-to-text with offline and cloud cleanup [writingmate/aidictation](https://github.com/writingmate/aidictation) ☆`139`
 - System-wide equalizer for macOS, with AutoEQ profiles [denzam/SystemEQ-for-Mac](https://github.com/denzam/SystemEQ-for-Mac) ☆`73`
 - Marker extraction tool for Final Cut Pro [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) ☆`71`
+- Records a call from the mic and system audio, then transcribes it [scaccogatto/nastro](https://github.com/scaccogatto/nastro) ☆`35`
+- Dictates into the focused app and transcribes media [Berliner187/Golosok](https://github.com/Berliner187/Golosok) ☆`32`
+- Dictates at the cursor with an on-device model [conrader/plainsay](https://github.com/conrader/plainsay) ☆`27`
 - Call recorder with on-device transcription and speaker labels [GeiserX/akou](https://github.com/GeiserX/akou) ☆`26`
 ## AI Chat
 
@@ -191,6 +195,11 @@ macOS software and tools from the open-source community. This awesome list is au
 ## Developer Tools
 
 
+<a id="developer-tools--api-tools"></a>
+**API Tools**
+
+- Captures HTTP traffic and lets an agent read it [teologov/ReqRes](https://github.com/teologov/ReqRes) ☆`324`
+
 <a id="developer-tools--code-editors"></a>
 **Code Editors**
 
@@ -219,6 +228,7 @@ macOS software and tools from the open-source community. This awesome list is au
 <a id="developer-tools--developer-utilities"></a>
 **Developer Utilities**
 
+- Tracks token spend across coding agents [getagentseal/codeburn](https://github.com/getagentseal/codeburn) ☆`12,014`
 - Unofficial app for WWDC videos, notes, and the schedule [insidegui/WWDC](https://github.com/insidegui/WWDC) ☆`8,745`
 - Installs and switches Xcode versions [XcodesOrg/XcodesApp](https://github.com/XcodesOrg/XcodesApp) ☆`8,668`
 - Xcode extension for Copilot, Codeium, and ChatGPT [intitni/CopilotForXcode](https://github.com/intitni/CopilotForXcode) ☆`8,199`
@@ -251,6 +261,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Mirrors Jira and Confluence into a local SQLite file [midagedev/gadak](https://github.com/midagedev/gadak) ☆`48`
 - Lets an agent pay in USDC after the owner approves [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`41`
 - Runs Claude Code, Codex, and Antigravity beside a browser [pungme/superagent-desktop](https://github.com/pungme/superagent-desktop) ☆`40`
+- Browses memory files from Claude Code, Codex, and Cursor [nvwalj/ai-memory-reader](https://github.com/nvwalj/ai-memory-reader) ☆`51`
+- Local agent that snapshots files before a risky command [dotcomjack/grux](https://github.com/dotcomjack/grux) ☆`34`
 - Read-only Kafka monitor [Ender-Wang/Swifka](https://github.com/Ender-Wang/Swifka) ☆`46`
 - Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS [taikun114/Mocolamma](https://github.com/taikun114/Mocolamma) ☆`30`
 - ESP32 desk display of AI assistant usage limits [tobymarks/esp32-ai-monitor](https://github.com/tobymarks/esp32-ai-monitor) ☆`27`
@@ -301,6 +313,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Dual-pane file manager for local disks and cloud storage [rana-gmbh/FileFluss](https://github.com/rana-gmbh/FileFluss) ☆`303`
 - File manager with a GPU-rendered view [WizenPainter/shuffle](https://github.com/WizenPainter/shuffle) ☆`213`
 - Vim-style modal file manager for macOS [raguay/ModalFileManager](https://github.com/raguay/ModalFileManager) ☆`172`
+- File manager with tabs, split panes, and a terminal [andronasef/shark](https://github.com/andronasef/shark) ☆`41`
 
 <a id="file-management--file-sharing"></a>
 **File Sharing**
@@ -332,86 +345,71 @@ macOS software and tools from the open-source community. This awesome list is au
 - Views Markdown, JSON, PDF, images, and source together [glimapp/glim](https://github.com/glimapp/glim) ☆`58`
 - Adds ready-made actions to the Finder context menu [sane-apps/SaneClick](https://github.com/sane-apps/SaneClick) ☆`49`
 - Adds a configurable submenu of file actions to Finder [Funnyrz/ClickMate](https://github.com/Funnyrz/ClickMate) ☆`46`
-- 86,420,337 lines - a 10 GB log - open in 80 ms, and 0 bytes of it [MR-TABATA/MrEditor](https://github.com/MR-TABATA/MrEditor) ☆`42`
-- Shark - File Manager: a free, open source Mac file manager with tabs [andronasef/shark](https://github.com/andronasef/shark) ☆`41`
-- Offline file converter: drag a file onto a radial menu [jonathanlotan/Swivel](https://github.com/jonathanlotan/Swivel) ☆`36`
-- The native macOS & iOS app for browsing AI agent memory files [nvwalj/ai-memory-reader](https://github.com/nvwalj/ai-memory-reader) ☆`51`
-- Terminal-native call recorder for macOS: system audio + mic, local [scaccogatto/nastro](https://github.com/scaccogatto/nastro) ☆`35`
-- Free Wispr Flow & Superwhisper alternative. Native macOS voice [Berliner187/Golosok](https://github.com/Berliner187/Golosok) ☆`32`
-- Free, open-source Mac app that finds what Docker, nodemodules [cypgoat/depflush](https://github.com/cypgoat/depflush) ☆`31`
+- Opens huge text files and edits them in place [MR-TABATA/MrEditor](https://github.com/MR-TABATA/MrEditor) ☆`42`
+- Converts, crops, and compresses files from a radial menu [jonathanlotan/Swivel](https://github.com/jonathanlotan/Swivel) ☆`36`
 - Hosts-file manager to block ads and trackers [sane-apps/SaneHosts](https://github.com/sane-apps/SaneHosts) ☆`22`
 ## Gaming
 
-- Retro video game emulation for macOS [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) ☆`17,891`
-- Community fork of PlayCover [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) ☆`12,247`
-- Play your own Switch games on iPhone/iPad - one-click macOS app [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) ☆`9,349`
-- Free real-time strategy game inspired by The Settlers II [widelands/widelands](https://github.com/widelands/widelands) ☆`3,142`
-- Smoother Mac game streaming by boosting AWDL automatically [burakgon/stop-stutter](https://github.com/burakgon/stop-stutter) ☆`330`
-- Conway's Game of Life implemented as an artistic, abstract macOS [amiantos/lifesaver](https://github.com/amiantos/lifesaver) ☆`243`
-- Turns Switch game dumps into native Apple Silicon apps [azmasm/hermit](https://github.com/azmasm/hermit) ☆`198`
-- Lightweight Roblox launcher for MacOS [AppleBlox/appleblox](https://github.com/AppleBlox/appleblox) ☆`201`
-- Free, open-source game launcher toolkit for Apple Silicon Macs. Set up [BCD1210/soju](https://github.com/BCD1210/soju) ☆`94`
+- Plays retro game ROMs [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) ☆`17,891`
+- Runs iOS apps and games on Apple silicon [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) ☆`12,247`
+- Builds your Switch games into iPhone and iPad apps [LNPANDY/NX2Apple](https://github.com/LNPANDY/NX2Apple) ☆`9,349`
+- Real-time strategy game in the style of The Settlers II [widelands/widelands](https://github.com/widelands/widelands) ☆`3,142`
+- Builds your Switch dumps into native Mac apps [azmasm/hermit](https://github.com/azmasm/hermit) ☆`198`
+- Launches Roblox, with Discord status and fast flags [AppleBlox/appleblox](https://github.com/AppleBlox/appleblox) ☆`201`
+- Installs Windows game launchers under Wine and lists the games [BCD1210/soju](https://github.com/BCD1210/soju) ☆`94`
 ## Networking
 
 
 <a id="networking--download-tools"></a>
 **Download Tools**
 
-- Download macOS installers and firmware automatically [ninxsoft/Mist](https://github.com/ninxsoft/Mist) ☆`5,466`
-- MacOS SwiftUI + AppKit mihomo [Sitoi/ClashBar](https://github.com/Sitoi/ClashBar) ☆`1,653`
-- Native Mac app to download and trim video [pixel-point/media-downloader](https://github.com/pixel-point/media-downloader) ☆`1,224`
-- Download a macOS installer, then erase or upgrade in one run [grahampugh/erase-install](https://github.com/grahampugh/erase-install) ☆`966`
-- Mac download manager for links, magnets, and torrents [thsnkhn/harbor](https://github.com/thsnkhn/harbor) ☆`777`
-- Modern Web Debugging Proxy for macOS [teologov/ReqRes](https://github.com/teologov/ReqRes) ☆`324`
-- Native macOS app for yt-dlp, with Spotify support [Astrofrogger/pluck](https://github.com/Astrofrogger/pluck) ☆`153`
-- MacOS menu-bar app for fine-grained VPN routing: bypass the VPN [GeiserX/VPN-Bypass](https://github.com/GeiserX/VPN-Bypass) ☆`141`
-- A native download manager for macOS [TheDynamicPunk/Convoy](https://github.com/TheDynamicPunk/Convoy) ☆`75`
-- MacOS SwiftUI / / ed2k HTTP YouTube PikPak Gopeed [chenmozhe008/shandian-download](https://github.com/chenmozhe008/shandian-download) ☆`66`
-- Yt-dlp downloader: paste a link and get the file [eliorpom-cmd/to-be-downloaded](https://github.com/eliorpom-cmd/to-be-downloaded) ☆`66`
-- Free local AI agent for your Mac, with undo for its shell [dotcomjack/grux](https://github.com/dotcomjack/grux) ☆`34`
-- Native Mac dictation in a 12 MB download [conrader/plainsay](https://github.com/conrader/plainsay) ☆`27`
-- A modern macOS GUI for downloading online videos [jyps1090013-stack/MediaFetch](https://github.com/jyps1090013-stack/MediaFetch) ☆`23`
+- Downloads macOS installers and firmware [ninxsoft/Mist](https://github.com/ninxsoft/Mist) ☆`5,466`
+- Downloads a video and trims it [pixel-point/media-downloader](https://github.com/pixel-point/media-downloader) ☆`1,224`
+- Downloads links, magnets, and torrents [thsnkhn/harbor](https://github.com/thsnkhn/harbor) ☆`777`
+- Downloads with yt-dlp, including Spotify [Astrofrogger/pluck](https://github.com/Astrofrogger/pluck) ☆`153`
+- Downloads files in segments and grabs them from the browser [TheDynamicPunk/Convoy](https://github.com/TheDynamicPunk/Convoy) ☆`75`
+- Downloads videos, cloud files, and magnet links [chenmozhe008/shandian-download](https://github.com/chenmozhe008/shandian-download) ☆`66`
+- Downloads a pasted link with yt-dlp, also from the phone [eliorpom-cmd/to-be-downloaded](https://github.com/eliorpom-cmd/to-be-downloaded) ☆`66`
+- Downloads online videos [jyps1090013-stack/MediaFetch](https://github.com/jyps1090013-stack/MediaFetch) ☆`23`
 
 <a id="networking--proxy--vpn"></a>
 **Proxy & VPN**
 
-- Shadowsocks GUI client for mac OS [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) ☆`32,864`
+- Shadowsocks proxy client [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) ☆`32,864`
 - OpenVPN client for macOS [Tunnelblick/Tunnelblick](https://github.com/Tunnelblick/Tunnelblick) ☆`3,315`
+- Menu bar client for the mihomo proxy [Sitoi/ClashBar](https://github.com/Sitoi/ClashBar) ☆`1,653`
+- Routes chosen domains around a VPN or through it [GeiserX/VPN-Bypass](https://github.com/GeiserX/VPN-Bypass) ☆`141`
 
 <a id="networking--remote-access"></a>
 **Remote Access**
 
 - Shows a Mac window live on iPhone or iPad [Saffsanity/sill](https://github.com/Saffsanity/sill) ☆`5,328`
-- Native macOS menu bar app for SSH tunnels and remote file previews [lx2026/RelayBar](https://github.com/lx2026/RelayBar) ☆`82`
+- Forwards SSH ports and previews remote files from the menu bar [lx2026/RelayBar](https://github.com/lx2026/RelayBar) ☆`82`
 ## Productivity
 
 
 <a id="productivity--task-management"></a>
 **Task Management**
 
-- Free, local tool to track AI coding token usage and cost [getagentseal/codeburn](https://github.com/getagentseal/codeburn) ☆`12,014`
-- MacOS desktop widget for OpenAI Codex usage, quota tracking, token [shanggqm/codexU](https://github.com/shanggqm/codexU) ☆`356`
-- A local-first workspace for documents, tasks and meetings on macOS [bitwize-ai/Logue](https://github.com/bitwize-ai/Logue) ☆`174`
+- Tracks work hours, with no account [WINBIGFOX/TimeScribe](https://github.com/WINBIGFOX/TimeScribe) ☆`947`
+- Keeps documents, tasks, and meeting notes on the Mac [bitwize-ai/Logue](https://github.com/bitwize-ai/Logue) ☆`174`
 - Browses GitHub Project boards, up to 30 cards a column [mtgto/GPM](https://github.com/mtgto/GPM) ☆`20`
 
 <a id="productivity--automation"></a>
 **Automation**
 
-- Smooth scrolling and scroll direction for mouse [Caldis/Mos](https://github.com/Caldis/Mos) ☆`22,080`
-- Staggeringly powerful macOS desktop automation with Lua [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) ☆`16,527`
-- Make any mouse better on macOS [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) ☆`11,330`
-- Simple hotkey daemon for macOS [asmvik/skhd](https://github.com/asmvik/skhd) ☆`8,172`
-- The mouse and trackpad utility for Mac. [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) ☆`7,298`
-- The missing keyboard shortcut utility for macOS [zenangst/KeyboardCowboy](https://github.com/zenangst/KeyboardCowboy) ☆`2,262`
-- Haptic feedback when tapping Touch Bar [niw/HapticKey](https://github.com/niw/HapticKey) ☆`1,667`
-- Flexible time tracking for work hours [WINBIGFOX/TimeScribe](https://github.com/WINBIGFOX/TimeScribe) ☆`947`
-- Smarter, customizable Launchpad for macOS [rewhex/better-launchpad](https://github.com/rewhex/better-launchpad) ☆`21`
+- Smooths mouse-wheel scrolling and sets its direction [Caldis/Mos](https://github.com/Caldis/Mos) ☆`22,080`
+- Automates the desktop with Lua [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) ☆`16,527`
+- Improves buttons and scrolling on a cheap mouse [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) ☆`11,330`
+- Runs hotkeys from a config file [asmvik/skhd](https://github.com/asmvik/skhd) ☆`8,172`
+- Tunes the mouse and the trackpad separately [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) ☆`7,298`
+- Builds keyboard shortcuts that drive other apps [zenangst/KeyboardCowboy](https://github.com/zenangst/KeyboardCowboy) ☆`2,262`
+- Vibrates the trackpad when a Touch Bar key is tapped [niw/HapticKey](https://github.com/niw/HapticKey) ☆`1,667`
 
 <a id="productivity--clipboard"></a>
 **Clipboard**
 
 - Lightweight clipboard manager for macOS [p0deje/Maccy](https://github.com/p0deje/Maccy) ☆`22,593`
-- Native macOS launcher, fast and open source [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) ☆`10,280`
 - Clipboard extension app for macOS. [Clipy/Clipy](https://github.com/Clipy/Clipy) ☆`9,006`
 - Clipboard history for macOS, with screenshots and local sync [One-Clip/OneClip](https://github.com/One-Clip/OneClip) ☆`553`
 - A tiny, fast scratchpad and clipboard manager for Mac [nickustinov/itsypad-macos](https://github.com/nickustinov/itsypad-macos) ☆`452`
@@ -555,6 +553,7 @@ macOS software and tools from the open-source community. This awesome list is au
 **Desktop & System**
 
 - Shows keystrokes and clicks on the screen [keycastr/keycastr](https://github.com/keycastr/keycastr) ☆`15,223`
+- Launches applications [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) ☆`10,280`
 - Intelligent adaptive brightness for your external monitors [alin23/Lunar](https://github.com/alin23/Lunar) ☆`5,747`
 - A macOS app for customizing which browser to start [johnste/finicky](https://github.com/johnste/finicky) ☆`5,343`
 - ˈyːbɐˌzɪçt [felixhageloh/uebersicht](https://github.com/felixhageloh/uebersicht) ☆`5,033`
@@ -567,9 +566,11 @@ macOS software and tools from the open-source community. This awesome list is au
 - Plays Wallpaper Engine scenes and video on the desktop [MMFoundation/WallpaperMachine](https://github.com/MMFoundation/WallpaperMachine) ☆`1,751`
 - Macos finder contextmenu [wflixu/RClick](https://github.com/wflixu/RClick) ☆`1,204`
 - DNS Easy Switcher (for MacOS) [glinford/dns-easy-switcher](https://github.com/glinford/dns-easy-switcher) ☆`366`
+- Screensaver of Conway's Game of Life [amiantos/lifesaver](https://github.com/amiantos/lifesaver) ☆`243`
 - MacOS shell with a dock, launcher, dashboard and controls [Silvertree2010/ApolloShell](https://github.com/Silvertree2010/ApolloShell) ☆`144`
 - Warms built-in and external Mac displays around local sunset. [matthewrball/abendrot](https://github.com/matthewrball/abendrot) ☆`39`
 - Plays a video as the desktop wallpaper [yueseqaz/SakuraWallpaper](https://github.com/yueseqaz/SakuraWallpaper) ☆`16`
+- Searchable, reorderable replacement for Launchpad [rewhex/better-launchpad](https://github.com/rewhex/better-launchpad) ☆`21`
 
 <a id="system-tools--menu-bar"></a>
 **Menu Bar**
@@ -641,6 +642,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Claude Code and Codex quota with burn-rate in the menu bar [aqua5230/usage](https://github.com/aqua5230/usage) ☆`388`
 - CodexIsland - AI usage limits in your MacBook notch [ericjypark/codex-island](https://github.com/ericjypark/codex-island) ☆`369`
 - Track your Claude.ai usage right from your Mac menu bar [Artzainnn/ClaudeUsageBar](https://github.com/Artzainnn/ClaudeUsageBar) ☆`354`
+- Shows Codex and Claude Code quota in the menu bar [shanggqm/codexU](https://github.com/shanggqm/codexU) ☆`356`
 - PiBar for Pi-hole - Manage your Pi-hole(s) from your macOS menu bar! [amiantos/pibar](https://github.com/amiantos/pibar) ☆`344`
 - Privacy-first menu bar manager for macOS [sane-apps/SaneBar](https://github.com/sane-apps/SaneBar) ☆`337`
 - Petal is a native macOS menu bar app for fast, local-first audio [Aayush9029/petal](https://github.com/Aayush9029/petal) ☆`280`
@@ -663,8 +665,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Native macOS Wi-Fi analyzer and network diagnostics [ShiinaLabs/wifi-lens](https://github.com/ShiinaLabs/wifi-lens) ☆`134`
 - Scratchpad in the menu bar that opens with one key [sulemaanhamza/wisp](https://github.com/sulemaanhamza/wisp) ☆`134`
 - Open-source Apple Silicon system monitor for macOS [offyotto/Core-Monitor](https://github.com/offyotto/Core-Monitor) ☆`125`
-- Keep the Mac awake with the lid closed while agents work [noahelhadedy/double-shot](https://github.com/noahelhadedy/double-shot) ☆`116`
 - Live Scores, Designed for Mac [daniyalmaster693/MenuScores](https://github.com/daniyalmaster693/MenuScores) ☆`116`
+- Keep the Mac awake with the lid closed while agents work [noahelhadedy/double-shot](https://github.com/noahelhadedy/double-shot) ☆`116`
 - An mtr-like traceroute utility that lives in your MacOS menubar [tracebar-app/tracebar](https://github.com/tracebar-app/tracebar) ☆`136`
 - Native open-source system monitor for macOS - Apple Silicon, SMC [slawek19926/Vitals](https://github.com/slawek19926/Vitals) ☆`114`
 - Modern macOS screen capture for the menu bar [aimen08/shotx](https://github.com/aimen08/shotx) ☆`129`
@@ -707,13 +709,13 @@ macOS software and tools from the open-source community. This awesome list is au
 - Free menu-bar manager for macOS 26 and 27 [frostbar/frost](https://github.com/frostbar/frost) ☆`44`
 - AI usage limits shown in the Mac notch [stevemcqueenz/claude-notch-tracker](https://github.com/stevemcqueenz/claude-notch-tracker) ☆`42`
 - Replace the Wi-Fi icon with a status you choose [bornexplorer/OnlineIndicator](https://github.com/bornexplorer/OnlineIndicator) ☆`63`
-- Free 10-band system equalizer for macOS [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
 - A native macOS menu bar app that shows your Claude.ai [theDanButuc/Claude-Usage-Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) ☆`56`
+- Free 10-band system equalizer for macOS [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
 - Keeps your Mac awake while your AI agents work. Built-in detection [PerfectoWeb/Belay](https://github.com/PerfectoWeb/Belay) ☆`42`
 - A MacOS Menu Bar utility to display rich network informations [FI-153/QuickNetStats](https://github.com/FI-153/QuickNetStats) ☆`41`
 - Keep your Mac working with the lid closed [Vladimir-Podgornyi/LidAwake](https://github.com/Vladimir-Podgornyi/LidAwake) ☆`39`
-- Watch websites for changes and get a notification [ivg-design/web-watcher](https://github.com/ivg-design/web-watcher) ☆`40`
 - Your personal AI, 100% in your control. Born in the Mac notch - now [cyrus-cai/notchi](https://github.com/cyrus-cai/notchi) ☆`40`
+- Watch websites for changes and get a notification [ivg-design/web-watcher](https://github.com/ivg-design/web-watcher) ☆`40`
 - Paper-grain texture overlay for the Mac screen [Kelvanic/deckle](https://github.com/Kelvanic/deckle) ☆`39`
 - Menu bar CPU, memory, temperature, network, disk, and battery [emgeorrk/pulse](https://github.com/emgeorrk/pulse) ☆`38`
 - The app that "clamps" your precious menu bar [validatedev/Clamper](https://github.com/validatedev/Clamper) ☆`57`
@@ -733,8 +735,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Notch indicator for Claude Code, in the style of Dynamic Island [eyadhammouda/pookify](https://github.com/eyadhammouda/pookify) ☆`40`
 - Drop a file on your Mac's menu bar, get a beautiful share page [dropper-devs/dropper](https://github.com/dropper-devs/dropper) ☆`39`
 - Mac menu-bar app: AirPods posture coaching and head-gesture [jaskirat1616/AirPoise](https://github.com/jaskirat1616/AirPoise) ☆`25`
-- One hotkey to ask any AI on Mac. Open-source menu bar assistant: press [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) ☆`25`
 - Native macOS hosts switcher - flip /etc/hosts profiles from the menu [heronapp/hostflip](https://github.com/heronapp/hostflip) ☆`25`
+- One hotkey to ask any AI on Mac. Open-source menu bar assistant: press [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) ☆`25`
 - Menu-bar utilities: notch, volume, clipboard, and cleanup [BySergiMM/OmniMac](https://github.com/BySergiMM/OmniMac) ☆`25`
 - Blur, tint, and texture for the macOS Tahoe menu bar [alexiosus/WandelBar](https://github.com/alexiosus/WandelBar) ☆`24`
 - Free, open-source full-screen meeting reminder for macOS. Menu [theshiver/slapss-app](https://github.com/theshiver/slapss-app) ☆`22`
@@ -869,6 +871,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Apple Silicon monitor for the ANE, media engine, and bandwidth [kennss/SiliconScope](https://github.com/kennss/SiliconScope) ☆`1,051`
 - The 7-Zip derivative intended for macOS [idawnlight/ShichiZip](https://github.com/idawnlight/ShichiZip) ☆`1,014`
 - Lock apps until you tap an NFC tag or scan a QR code [awaseem/foqos](https://github.com/awaseem/foqos) ☆`970`
+- Downloads a macOS installer, then erases or upgrades [grahampugh/erase-install](https://github.com/grahampugh/erase-install) ☆`966`
 - Local-first macOS app to browse, search, analyze, and resume [jazzyalex/agent-sessions](https://github.com/jazzyalex/agent-sessions) ☆`965`
 - Voice assistant for your Mac that needs no API key [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac) ☆`955`
 - Video wallpapers for macOS, from your own videos or Wallpaper [kageroumado/phosphene](https://github.com/kageroumado/phosphene) ☆`958`
@@ -911,6 +914,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - AI-driven user testing for iOS Simulator, macOS apps, and web apps [awizemann/harness](https://github.com/awizemann/harness) ☆`366`
 - Create personal Mac apps instantly with a prompt. Supports [Jeidoban/Ironsmith](https://github.com/Jeidoban/Ironsmith) ☆`346`
 - Auto-quit unused apps for focus [BigBerny/magicquit](https://github.com/BigBerny/magicquit) ☆`362`
+- Boosts AWDL so game streams stutter less [burakgon/stop-stutter](https://github.com/burakgon/stop-stutter) ☆`330`
 - Yet Another macOS SKK Input Method [mtgto/macSKK](https://github.com/mtgto/macSKK) ☆`323`
 - Supercharge your Mac's Corners [daniyalmaster693/SuperCorners](https://github.com/daniyalmaster693/SuperCorners) ☆`310`
 - ClawdHome securely isolates and manages multiple OpenClaw [ThinkInAIXYZ/clawdhome](https://github.com/ThinkInAIXYZ/clawdhome) ☆`312`
@@ -995,14 +999,15 @@ macOS software and tools from the open-source community. This awesome list is au
 - An Arc-style most-recently-used tab switcher for Google Chrome [lifedever/TabFlick](https://github.com/lifedever/TabFlick) ☆`39`
 - The Launchpad that macOS 26 took away - back, faster, with live window [firstfu/Liftoff](https://github.com/firstfu/Liftoff) ☆`38`
 - A native macOS overlay for AI provider usage and agent activity [DeepanshuMishraa/nootch](https://github.com/DeepanshuMishraa/nootch) ☆`49`
-- MacBook Turn any MacBook (broken screen OK) into a headless server [ox01024/MacHead](https://github.com/ox01024/MacHead) ☆`36`
 - Deterministic macOS input-source switcher: tap a modifier or press [ShunmeiCho/cmd-ime](https://github.com/ShunmeiCho/cmd-ime) ☆`36`
-- Skilly : A voice-first AI tutor that watches your screen [tryskilly/skilly](https://github.com/tryskilly/skilly) ☆`35`
+- MacBook Turn any MacBook (broken screen OK) into a headless server [ox01024/MacHead](https://github.com/ox01024/MacHead) ☆`36`
 - Fast, private push-to-talk dictation for Apple Silicon Macs [rcourtman/presspeech](https://github.com/rcourtman/presspeech) ☆`35`
+- Skilly : A voice-first AI tutor that watches your screen [tryskilly/skilly](https://github.com/tryskilly/skilly) ☆`35`
 - Native Mac shell for the grok command-line tool [rimusz/grok-build-desktop](https://github.com/rimusz/grok-build-desktop) ☆`34`
 - Moves caches and unused files to the Trash [DreamOfXM/diskwise](https://github.com/DreamOfXM/diskwise) ☆`34`
 - MicroSIP-style SIP softphone for macOS on Apple Silicon. Swift, SwiftUI [HSMM/MacroSIP](https://github.com/HSMM/MacroSIP) ☆`32`
 - See what your Mac is doing and keep its battery healthy with a charge [Blinks44/monny](https://github.com/Blinks44/monny) ☆`31`
+- Finds leftover Docker data, node_modules, and old IDE files [cypgoat/depflush](https://github.com/cypgoat/depflush) ☆`31`
 - Free, open-source Mac dictation built for accessibility. Press [ryleighnewman/YapToText](https://github.com/ryleighnewman/YapToText) ☆`30`
 - VisorPro is an advanced, lightweight macOS utility that replaces [sonor-studio/VisorPro](https://github.com/sonor-studio/VisorPro) ☆`29`
 - A lightweight macOS menu bar switch for external monitors [Punshnut/macos-dimly](https://github.com/Punshnut/macos-dimly) ☆`29`
@@ -1024,8 +1029,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - A open source transcription App for Mac using Gemini 3.5 [larshurrelb/quicktalk-app](https://github.com/larshurrelb/quicktalk-app) ☆`21`
 - Use your iPhone as a USB camera for Mac video calls and OBS. Two [Kanevry/tethercam](https://github.com/Kanevry/tethercam) ☆`20`
 - A Modern Launchpad Replacement for Mac [defcc/kidox.app](https://github.com/defcc/kidox.app) ☆`34`
-- Scriptable local dictation that uses the text on your screen to fix [znat/parrotflow](https://github.com/znat/parrotflow) ☆`17`
 - Free live 4K wallpapers, including Apple Aerials [jedbrnth-eng/lucid-live-wallpaper](https://github.com/jedbrnth-eng/lucid-live-wallpaper) ☆`18`
+- Scriptable local dictation that uses the text on your screen to fix [znat/parrotflow](https://github.com/znat/parrotflow) ☆`17`
 - Camera-card backups to several drives, verified with SHA-256 [BitmatchApp/Bitmatch](https://github.com/BitmatchApp/Bitmatch) ☆`17`
 - Capture whatever your Mac is playing as a lossless WAV [melissa-pereira-deel/home-rec](https://github.com/melissa-pereira-deel/home-rec) ☆`17`
 - Magic Mouse UX fixes for macOS - stop the page scrolling every time [Malik1942/CalmMouse](https://github.com/Malik1942/CalmMouse) ☆`17`
@@ -1113,7 +1118,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Runs virtual machines on Mac and iOS [utmapp/UTM](https://github.com/utmapp/UTM) ☆`37,193`
 1. Control external display brightness [MonitorControl/MonitorControl](https://github.com/MonitorControl/MonitorControl) ☆`34,939`
 1. HiDPI scaling and display control [waydabber/BetterDisplay](https://github.com/waydabber/BetterDisplay) ☆`34,853`
-1. Shadowsocks GUI client for mac OS [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) ☆`32,864`
+1. Shadowsocks proxy client [shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG) ☆`32,864`
 1. Window management with shortcuts and snap [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) ☆`30,412`
 1. Powerful menu bar manager for macOS [jordanbaird/Ice](https://github.com/jordanbaird/Ice) ☆`30,168`
 1. A tiling window manager for macOS based on binary space partitioning [asmvik/yabai](https://github.com/asmvik/yabai) ☆`29,888`
@@ -1123,17 +1128,17 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Native macOS code editor, free and open [CodeEditApp/CodeEdit](https://github.com/CodeEditApp/CodeEdit) ☆`23,145`
 1. Lightweight clipboard manager for macOS [p0deje/Maccy](https://github.com/p0deje/Maccy) ☆`22,593`
 1. Runs Linux virtual machines, mainly for containers [lima-vm/lima](https://github.com/lima-vm/lima) ☆`22,580`
-1. Smooth scrolling and scroll direction for mouse [Caldis/Mos](https://github.com/Caldis/Mos) ☆`22,080`
+1. Smooths mouse-wheel scrolling and sets its direction [Caldis/Mos](https://github.com/Caldis/Mos) ☆`22,080`
 1. Apple TV Aerial Screensaver for Mac [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) ☆`21,334`
 1. Passes audio between apps with no added latency [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) ☆`20,168`
 1. Per-app volume and auto-pause music [kyleneideck/BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) ☆`19,415`
 1. The Photoshop alternative for Mac [robbietilton/Compositor](https://github.com/robbietilton/Compositor) ☆`19,045`
 1. List of useful Quick Look plugins for developers [sindresorhus/quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) ☆`18,825`
 1. Terminal emulator for macOS with many features [gnachman/iTerm2](https://github.com/gnachman/iTerm2) ☆`18,356`
-1. Retro video game emulation for macOS [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) ☆`17,891`
+1. Plays retro game ROMs [OpenEmu/OpenEmu](https://github.com/OpenEmu/OpenEmu) ☆`17,891`
 1. Runs a virtual iPhone on Apple silicon [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) ☆`17,267`
 1. Windows alt-tab on macOS [lwouis/alt-tab-macos](https://github.com/lwouis/alt-tab-macos) ☆`16,623`
-1. Staggeringly powerful macOS desktop automation with Lua [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) ☆`16,527`
+1. Automates the desktop with Lua [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) ☆`16,527`
 1. Automatic tiling window manager for macOS à la xmonad. [ianyh/Amethyst](https://github.com/ianyh/Amethyst) ☆`16,355`
 1. Ultra-light utility to hide menu bar icons [consolelabs/hidden](https://github.com/consolelabs/hidden) ☆`15,734`
 1. Dictionary and translator for macOS [tisfeng/Easydict](https://github.com/tisfeng/Easydict) ☆`15,529`
@@ -1143,15 +1148,15 @@ macOS software and tools from the open-source community. This awesome list is au
 1. The open source menu bar manager [thaw-app/Thaw](https://github.com/thaw-app/Thaw) ☆`13,034`
 1. A highly customizable macOS status bar replacement [FelixKratz/SketchyBar](https://github.com/FelixKratz/SketchyBar) ☆`12,667`
 1. Mac App Store command-line interface [mas-cli/mas](https://github.com/mas-cli/mas) ☆`12,447`
-1. Community fork of PlayCover [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) ☆`12,247`
+1. Runs iOS apps and games on Apple silicon [PlayCover/PlayCover](https://github.com/PlayCover/PlayCover) ☆`12,247`
 1. Edits the Git graph, with undo and snapshots [git-up/GitUp](https://github.com/git-up/GitUp) ☆`12,188`
 1. Window management made elegant. [mrkai77/Loop](https://github.com/mrkai77/Loop) ☆`12,089`
-1. Free, local tool to track AI coding token usage and cost [getagentseal/codeburn](https://github.com/getagentseal/codeburn) ☆`12,014`
+1. Tracks token spend across coding agents [getagentseal/codeburn](https://github.com/getagentseal/codeburn) ☆`12,014`
 1. TheBoringNotch: Not so boring notch That Rocks [TheBoredTeam/boring.notch](https://github.com/TheBoredTeam/boring.notch) ☆`11,539`
-1. Make any mouse better on macOS [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) ☆`11,330`
+1. Improves buttons and scrolling on a cheap mouse [noah-nuebling/mac-mouse-fix](https://github.com/noah-nuebling/mac-mouse-fix) ☆`11,330`
 1. RSS reader for macOS and iOS. [Ranchero-Software/NetNewsWire](https://github.com/Ranchero-Software/NetNewsWire) ☆`10,598`
 1. FineTune, a macOS menu bar app for per-app volume control [ronitsingh10/FineTune](https://github.com/ronitsingh10/FineTune) ☆`10,371`
-1. Native macOS launcher, fast and open source [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) ☆`10,280`
+1. Launches applications [abue-ammar/tinycast](https://github.com/abue-ammar/tinycast) ☆`10,280`
 1. GUI image optimizer for Mac [ImageOptim/ImageOptim](https://github.com/ImageOptim/ImageOptim) ☆`10,053`
 1. Swiss Army Knife for macOS [rgcr/m-cli](https://github.com/rgcr/m-cli) ☆`9,921`
 1. MacOS menu bar app that tells you, in plain English, what [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) ☆`9,493`
