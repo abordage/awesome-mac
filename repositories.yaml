@@ -13,45 +13,49 @@ categories:
       - name: Players
         repos:
           - url: https://github.com/losnoco/cog
+            description: "Plays lossy, lossless, tracker, game, and MIDI audio"
           - url: https://github.com/iina/iina
+            description: "Video player based on mpv"
           - url: https://github.com/samzong/macmusicplayer
+            description: "Menu bar music player with no Dock icon"
           - url: https://github.com/sozercan/kaset
-            description: "The missing YouTube and YouTube Music macOS app"
+            description: "Native YouTube and YouTube Music app"
           - url: https://github.com/kushalpandya/Petrichor
-            description: "An offline macOS music player"
+            description: "Offline music player"
           - url: https://github.com/Yvsleyen00941/Needle
             description: "Now Playing album cover and title in the corner beside the Dock"
           - url: https://github.com/missuo/kumone
-            description: "A native music player for macOS and iOS, built with SwiftUI"
+            description: "Native music player that uses no third-party server"
           - url: https://github.com/niltsh/MPlayerX
             description: "media player on Mac OS X"
           - url: https://github.com/jo32/tvbox-silicon
-            description: "Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad"
+            description: "Native TVBox player for Apple TV, iPhone, iPad, and Mac"
           - url: https://github.com/rvarunrathod/HiFidelity
             description: "Native macOS audiophile player using BASS and TagLib"
           - url: https://github.com/emoRaivis/MacMorpheus
             description: "3D 180/360 video player for macOS and PSVR"
           - url: https://github.com/ad-repo/nullplayer
-            description: "Free open-source media player for macOS"
+            description: "Renders Winamp, WMP, and Sonique skins"
           - url: https://github.com/bilipp/Lume
             description: "Native IPTV player for Xtream Codes and M3U playlists"
           - url: https://github.com/shirkeharsh/mooziac
-            description: "Native YouTube & YouTube Music player for Mac (macOS)"
+            description: "YouTube player with SponsorBlock, 4K, and synced lyrics"
           - url: https://github.com/wandercn/fmusic
-            description: "fmusic is a open source music player on SwiftUI"
+            description: "Plays local FLAC, MP3, WAV, and M4A files"
           - url: https://github.com/ShikiSuen/MadTunes
-            description: "A simple audio player for audiophiles"
+            description: "Gapless player that leaves the audio untouched"
           - url: https://github.com/szeremeta1/Vespertine
-            description: "Free, open-source, surround bit-perfect music player for Mac"
+            description: "Plays DSD, Atmos, TrueHD, and DTS bit-perfect"
           - url: https://github.com/YashvardhanATRgithub/Sangeet
             description: "Offline music player for mac"
       - name: Production
         repos:
           - url: https://github.com/vincehi/pulp
+            description: "Organizes audio samples from a folder"
       - name: Utilities
         repos:
           - url: https://github.com/ExistentialAudio/BlackHole
-            description: macOS audio loopback driver for apps
+            description: "Passes audio between apps with no added latency"
           - url: https://github.com/bitgapp/eqMac
             description: System-wide audio equalizer and mixer
           - url: https://github.com/writingmate/aidictation
@@ -60,10 +64,12 @@ categories:
             description: Call recorder with on-device transcription and speaker labels
           - url: https://github.com/AnaghSharma/Carol
           - url: https://github.com/sindresorhus/Gifski
+            description: "Converts videos to high-quality GIFs"
           - url: https://github.com/braedonsaunders/lucid
             description: Real-time AI video super-resolution for Apple silicon Macs
           - url: https://github.com/ddddxxx/LyricsX
           - url: https://github.com/section83/MacYTDL
+            description: "GUI front end for yt-dlp"
           - url: https://github.com/TheAcharya/MarkerData
             description: Marker extraction tool for Final Cut Pro
           - url: https://github.com/wulkano/Plug
@@ -82,12 +88,14 @@ categories:
       - name: Email Clients
         repos:
           - url: https://github.com/hieunc229/mailflare-macos
-            description: "Email client for macOS"
+            description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
       - name: Collaboration
         repos:
           - url: https://github.com/sindresorhus/caprine
+            description: "Facebook Messenger desktop app"
           - url: https://github.com/overtake/TelegramSwift
           - url: https://github.com/Codeux-Software/Textual
+            description: "Native IRC client"
           - url: https://github.com/Arthur-Ficial/apfel
             description: "On-device Apple Intelligence chat, with no API key"
           - url: https://github.com/johnbean393/Sidekick
@@ -95,7 +103,7 @@ categories:
           - url: https://github.com/SwiftcordApp/Swiftcord
             description: "A fully native Discord client for macOS built 100% in Swift!"
           - url: https://github.com/freestylefly/WeChatBridge
-            description: "AI Agent Obsidian macOS"
+            description: "Forwards WeChat chats to an AI agent and Obsidian"
           - url: https://github.com/stonesam92/ChitChat
             description: "A native Mac app wrapper for WhatsApp Web"
           - url: https://github.com/psychs/limechat
@@ -105,25 +113,25 @@ categories:
           - url: https://github.com/awizemann/scarf
             description: "Multi-window Mac and iOS client for the Hermes agent"
           - url: https://github.com/chattymin/PokeTokenBar
-            description: "Use your tokens to raise, evolve, and collect Pok mon!"
+            description: "Menu bar tracker that turns AI token spend into Pokemon"
           - url: https://github.com/adium/adium
-            description: "Adium is an open source and free instant messaging application for macOS"
+            description: "Chat client for XMPP, IRC, and other networks"
           - url: https://github.com/SidhuK/WardenApp
-            description: "Warden - A Fully Native AI Chat App For macOS"
+            description: "Native AI chat client for your own API keys"
           - url: https://github.com/off-grid-ai/OGAD
-            description: "Off Grid AI Desktop: local chat, images, file search and voice"
+            description: "Runs local models for chat, images, voice, and files"
           - url: https://github.com/tigase/beagle-im
             description: "XMPP client for macOS based on TigaseSwift XMPP library"
           - url: https://github.com/glaurent/MessagesHistoryBrowser
-            description: "Browse and search your Messages history"
+            description: "Browses and searches the Messages history"
           - url: https://github.com/GigaDuckAI/conduck
-            description: "Native Apple client for the AI you choose, on iPhone, iPad, and Mac"
+            description: "Chat client for your own model, server, or OpenRouter"
           - url: https://github.com/sozercan/ayna
-            description: "Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI"
+            description: "Chat client with MCP tools and memory on Mac, iPhone, and Watch"
           - url: https://github.com/taikun114/Mocolamma
             description: "Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS"
           - url: https://github.com/tobymarks/esp32-ai-monitor
-            description: "Desk display for Claude, ChatGPT, Gemini, Copilot, Cursor"
+            description: "ESP32 desk display of AI assistant usage limits"
           - url: https://github.com/stoyan-stoyanov/wavefunction
             description: "Desktop coding agent for local models or your own keys"
           - url: https://github.com/gbrasil720/sorcerer
@@ -133,6 +141,7 @@ categories:
           - url: https://github.com/qiwei66/sesame
             description: "Ask for files and answers that Claude Code and Codex produced"
           - url: https://github.com/SakuraCordApp/SakuraCord
+            description: "Native Discord client"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
@@ -141,6 +150,7 @@ categories:
           - url: https://github.com/duyquoc/ScreenToLayers
           - url: https://github.com/abynim/UserFlows
           - url: https://github.com/sindresorhus/System-Color-Picker
+            description: "Standalone app for the system color picker"
           - url: https://github.com/royalpinto007/boardeject
             description: "Export Apple Freeform selections to editable Excalidraw files"
       - name: Image Tools
@@ -150,13 +160,14 @@ categories:
           - url: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui
             description: Run Stable Diffusion on M1 Mac
           - url: https://github.com/MochiDiffusion/MochiDiffusion
-            description: Run Stable Diffusion natively on Mac
+            description: "Runs Stable Diffusion natively"
           - url: https://github.com/netdcy/FlowVision
             description: Waterfall-style image viewer for macOS
           - url: https://github.com/ixiehao/Any2WebP
             description: "Batch-convert images to WebP or GIF and animate stills or clips"
           - url: https://github.com/ImageOptim/ImageOptim
           - url: https://github.com/kyleduo/TinyPNG4Mac
+            description: "Native TinyPNG client"
           - url: https://github.com/gee1k/uPic
           - url: https://github.com/joshlin2201/itspaint
             description: MS Paint for the Mac with screenshot markup and pixel-art tools
@@ -165,9 +176,9 @@ categories:
           - url: https://github.com/chrissimpkins/Crunch
             description: "Insane(ly slow but wicked good) PNG image optimization"
           - url: https://github.com/superhighfives/pika
-            description: "An open-source colour picker app for macOS"
+            description: "Picks on-screen colours and checks their contrast"
           - url: https://github.com/munki/macadmin-scripts
-            description: "Scripts of possible interest to macOS admins"
+            description: "Mac admin scripts, some of them for Munki"
           - url: https://github.com/chocoford/ExcalidrawZ
             description: "Excalidraw app for mac. Powered by pure SwiftUI"
           - url: https://github.com/ProfileCreator/ProfileCreator
