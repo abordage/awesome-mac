@@ -22,6 +22,7 @@ macOS software and tools from the open-source community. This awesome list is au
   - [Players](#audio--video--players)
   - [Production](#audio--video--production)
   - [Utilities](#audio--video--utilities)
+- [AI Chat](#ai-chat)
 - [Communication](#communication)
   - [Email Clients](#communication--email-clients)
   - [Collaboration](#communication--collaboration)
@@ -115,6 +116,14 @@ macOS software and tools from the open-source community. This awesome list is au
 - Native voice-to-text with offline and cloud cleanup [writingmate/aidictation](https://github.com/writingmate/aidictation) ☆`139`
 - Marker extraction tool for Final Cut Pro [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) ☆`71`
 - Call recorder with on-device transcription and speaker labels [GeiserX/akou](https://github.com/GeiserX/akou) ☆`26`
+## AI Chat
+
+- On-device Apple Intelligence chat, with no API key [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) ☆`6,631`
+- Chat with a local model that can read files on your Mac [johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) ☆`3,328`
+- Native AI chat client for your own API keys [SidhuK/WardenApp](https://github.com/SidhuK/WardenApp) ☆`348`
+- Runs local models for chat, images, voice, and files [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`193`
+- Chat client for your own model, server, or OpenRouter [GigaDuckAI/conduck](https://github.com/GigaDuckAI/conduck) ☆`40`
+- Chat client with MCP tools and memory on Mac, iPhone, and Watch [sozercan/ayna](https://github.com/sozercan/ayna) ☆`35`
 ## Communication
 
 
@@ -127,29 +136,19 @@ macOS software and tools from the open-source community. This awesome list is au
 **Collaboration**
 
 - Facebook Messenger desktop app [sindresorhus/caprine](https://github.com/sindresorhus/caprine) ☆`7,430`
-- On-device Apple Intelligence chat, with no API key [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) ☆`6,631`
-- Chat with a local model that can read files on your Mac [johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) ☆`3,328`
 - Forwards WeChat chats to an AI agent and Obsidian [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) ☆`2,662`
 - Native IRC client [blendbyte/Textual](https://github.com/blendbyte/Textual) ☆`1,928`
-- Multi-window Mac and iOS client for the Hermes agent [awizemann/scarf](https://github.com/awizemann/scarf) ☆`930`
-- Menu bar tracker that turns AI token spend into Pokemon [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) ☆`582`
 - Chat client for XMPP, IRC, and other networks [adium/adium](https://github.com/adium/adium) ☆`400`
-- Native AI chat client for your own API keys [SidhuK/WardenApp](https://github.com/SidhuK/WardenApp) ☆`348`
 - XMPP client for macOS based on TigaseSwift XMPP library [tigase/beagle-im](https://github.com/tigase/beagle-im) ☆`210`
-- Runs local models for chat, images, voice, and files [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`193`
 - Native Discord client [SakuraCordApp/SakuraCord](https://github.com/SakuraCordApp/SakuraCord) ☆`182`
 - Browses and searches the Messages history [glaurent/MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) ☆`103`
-- Chat client for your own model, server, or OpenRouter [GigaDuckAI/conduck](https://github.com/GigaDuckAI/conduck) ☆`40`
-- Chat client with MCP tools and memory on Mac, iPhone, and Watch [sozercan/ayna](https://github.com/sozercan/ayna) ☆`35`
-- Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS [taikun114/Mocolamma](https://github.com/taikun114/Mocolamma) ☆`30`
-- ESP32 desk display of AI assistant usage limits [tobymarks/esp32-ai-monitor](https://github.com/tobymarks/esp32-ai-monitor) ☆`27`
-- Desktop coding agent for local models or your own keys [stoyan-stoyanov/wavefunction](https://github.com/stoyan-stoyanov/wavefunction) ☆`23`
 ## Design & Graphics
 
 
 <a id="design--graphics--design-tools"></a>
 **Design Tools**
 
+- Picks on-screen colours and checks their contrast [superhighfives/pika](https://github.com/superhighfives/pika) ☆`2,634`
 - Standalone app for the system color picker [sindresorhus/System-Color-Picker](https://github.com/sindresorhus/System-Color-Picker) ☆`1,419`
 
 <a id="design--graphics--image-tools"></a>
@@ -158,8 +157,6 @@ macOS software and tools from the open-source community. This awesome list is au
 - GUI image optimizer for Mac [ImageOptim/ImageOptim](https://github.com/ImageOptim/ImageOptim) ☆`10,053`
 - Runs Stable Diffusion natively [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion) ☆`7,976`
 - Native TinyPNG client [kyleduo/TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) ☆`4,005`
-- Picks on-screen colours and checks their contrast [superhighfives/pika](https://github.com/superhighfives/pika) ☆`2,634`
-- Mac admin scripts, some of them for Munki [munki/macadmin-scripts](https://github.com/munki/macadmin-scripts) ☆`2,456`
 - Excalidraw app for mac. Powered by pure SwiftUI [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) ☆`2,033`
 - Automating packaging and software distribution on macOS [autopkg/autopkg](https://github.com/autopkg/autopkg) ☆`1,492`
 - MacOS app to create standard or customized [ProfileCreator/ProfileCreator](https://github.com/ProfileCreator/ProfileCreator) ☆`1,522`
@@ -252,6 +249,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Menu bar app for iOS and Android simulators [okwasniewski/MiniSim](https://github.com/okwasniewski/MiniSim) ☆`3,219`
 - Lightweight and Memory efficient terminal multiplexer [muxy-app/muxy](https://github.com/muxy-app/muxy) ☆`2,398`
 - Make Xcode Clean Again [waylybaye/XcodeCleaner-SwiftUI](https://github.com/waylybaye/XcodeCleaner-SwiftUI) ☆`1,420`
+- Multi-window Mac and iOS client for the Hermes agent [awizemann/scarf](https://github.com/awizemann/scarf) ☆`930`
 - Inspect the system pasteboards on macOS [sindresorhus/Pasteboard-Viewer](https://github.com/sindresorhus/Pasteboard-Viewer) ☆`868`
 - Deploy iOS builds to devices via Dropbox [getappbox/AppBox-iOSAppsWirelessInstallation](https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation) ☆`697`
 - Mac AI agent that drives apps through Accessibility [AgentiLoop/Agent](https://github.com/AgentiLoop/Agent) ☆`660`
@@ -269,6 +267,9 @@ macOS software and tools from the open-source community. This awesome list is au
 - Desktop app for parallel agents and triggered multi-step workflows [benord-labs/frink](https://github.com/benord-labs/frink) ☆`61`
 - X402 payments for Apple Silicon agents, owner approves [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`41`
 - Free, open-source CleanMyMac alternative for macOS. Native SwiftUI [DreamOfXM/diskwise](https://github.com/DreamOfXM/diskwise) ☆`34`
+- Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS [taikun114/Mocolamma](https://github.com/taikun114/Mocolamma) ☆`30`
+- ESP32 desk display of AI assistant usage limits [tobymarks/esp32-ai-monitor](https://github.com/tobymarks/esp32-ai-monitor) ☆`27`
+- Desktop coding agent for local models or your own keys [stoyan-stoyanov/wavefunction](https://github.com/stoyan-stoyanov/wavefunction) ☆`23`
 
 <a id="developer-tools--version-control"></a>
 **Version Control**
@@ -637,6 +638,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Turn the MacBook notch into a living system surface [jackson-storm/DynamicNotch](https://github.com/jackson-storm/DynamicNotch) ☆`715`
 - The missing Apple TV remote app for macOS [nickustinov/itsytv-macos](https://github.com/nickustinov/itsytv-macos) ☆`675`
 - A light-weight & open-source menubar app that shows current upload [rana-gmbh/NetFluss](https://github.com/rana-gmbh/NetFluss) ☆`669`
+- Menu bar tracker that turns AI token spend into Pokemon [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) ☆`582`
 - Unmount disks when the Mac sleeps, remount on wake [nielsmouthaan/ejectify-macos](https://github.com/nielsmouthaan/ejectify-macos) ☆`595`
 - See connected USB devices in the macOS menu bar [rafaelSwi/MenuBarUSB](https://github.com/rafaelSwi/MenuBarUSB) ☆`617`
 - Simple menu bar app to download YouTube movies [DenBeke/YouTube-Downloader-for-macOS](https://github.com/DenBeke/YouTube-Downloader-for-macOS) ☆`601`
@@ -724,13 +726,13 @@ macOS software and tools from the open-source community. This awesome list is au
 - Free menu-bar manager for macOS 26 and 27 [frostbar/frost](https://github.com/frostbar/frost) ☆`44`
 - AI usage limits shown in the Mac notch [stevemcqueenz/claude-notch-tracker](https://github.com/stevemcqueenz/claude-notch-tracker) ☆`42`
 - Replace the Wi-Fi icon with a status you choose [bornexplorer/OnlineIndicator](https://github.com/bornexplorer/OnlineIndicator) ☆`63`
-- Free 10-band system equalizer for macOS [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
 - A native macOS menu bar app that shows your Claude.ai [theDanButuc/Claude-Usage-Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) ☆`56`
+- Free 10-band system equalizer for macOS [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
 - Keeps your Mac awake while your AI agents work. Built-in detection [PerfectoWeb/Belay](https://github.com/PerfectoWeb/Belay) ☆`42`
 - A MacOS Menu Bar utility to display rich network informations [FI-153/QuickNetStats](https://github.com/FI-153/QuickNetStats) ☆`41`
 - Keep your Mac working with the lid closed [Vladimir-Podgornyi/LidAwake](https://github.com/Vladimir-Podgornyi/LidAwake) ☆`39`
-- Watch websites for changes and get a notification [ivg-design/web-watcher](https://github.com/ivg-design/web-watcher) ☆`40`
 - Your personal AI, 100% in your control. Born in the Mac notch - now [cyrus-cai/notchi](https://github.com/cyrus-cai/notchi) ☆`40`
+- Watch websites for changes and get a notification [ivg-design/web-watcher](https://github.com/ivg-design/web-watcher) ☆`40`
 - Paper-grain texture overlay for the Mac screen [Kelvanic/deckle](https://github.com/Kelvanic/deckle) ☆`39`
 - Menu bar CPU, memory, temperature, network, disk, and battery [emgeorrk/pulse](https://github.com/emgeorrk/pulse) ☆`38`
 - The app that "clamps" your precious menu bar [validatedev/Clamper](https://github.com/validatedev/Clamper) ☆`57`
@@ -750,8 +752,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Notch indicator for Claude Code, in the style of Dynamic Island [eyadhammouda/pookify](https://github.com/eyadhammouda/pookify) ☆`40`
 - Drop a file on your Mac's menu bar, get a beautiful share page [dropper-devs/dropper](https://github.com/dropper-devs/dropper) ☆`39`
 - Mac menu-bar app: AirPods posture coaching and head-gesture [jaskirat1616/AirPoise](https://github.com/jaskirat1616/AirPoise) ☆`25`
-- One hotkey to ask any AI on Mac. Open-source menu bar assistant: press [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) ☆`25`
 - Native macOS hosts switcher - flip /etc/hosts profiles from the menu [heronapp/hostflip](https://github.com/heronapp/hostflip) ☆`25`
+- One hotkey to ask any AI on Mac. Open-source menu bar assistant: press [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) ☆`25`
 - Menu-bar utilities: notch, volume, clipboard, and cleanup [BySergiMM/OmniMac](https://github.com/BySergiMM/OmniMac) ☆`25`
 - Blur, tint, and texture for the macOS Tahoe menu bar [alexiosus/WandelBar](https://github.com/alexiosus/WandelBar) ☆`24`
 - Free, open-source full-screen meeting reminder for macOS. Menu [theshiver/slapss-app](https://github.com/theshiver/slapss-app) ☆`22`
@@ -862,6 +864,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Customizable Launchpad replacement for macOS 26 [RoversX/LaunchNext](https://github.com/RoversX/LaunchNext) ☆`3,254`
 - A simple Timer app for Mac [michaelvillar/timer-app](https://github.com/michaelvillar/timer-app) ☆`2,726`
 - A macOS app that blurs your screen when you slouch [tldev/dorso](https://github.com/tldev/dorso) ☆`2,665`
+- Mac admin scripts, some of them for Munki [munki/macadmin-scripts](https://github.com/munki/macadmin-scripts) ☆`2,456`
 - A macOS utility to seamlessly migrate applications to external [wzh4869/AppPorts](https://github.com/wzh4869/AppPorts) ☆`2,336`
 - The safest, simplest way to manage Hermes from your Mac [dodo-reach/hermes-desktop](https://github.com/dodo-reach/hermes-desktop) ☆`2,041`
 - Local speech-to-text for macOS on-device AI, fully [TypeWhisper/typewhisper-mac](https://github.com/TypeWhisper/typewhisper-mac) ☆`1,960`
