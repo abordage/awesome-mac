@@ -1935,8 +1935,6 @@ categories:
             description: "Native macOS TOTP authenticator: your two-factor codes in a panel"
           - url: https://github.com/ruspg/markdown-quicklook
             description: "Quick Look preview for Markdown files on macOS + menu bar"
-          - url: https://github.com/Yvsleyen00941/Cockpit
-            description: "Turns an iPad into a control surface for the Mac"
           - url: https://github.com/alexpolonsky/TypeCue
             description: "Type a saved script into any app, one block per hotkey"
           - url: https://github.com/Bread-bang/claude-usage
