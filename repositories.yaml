@@ -58,10 +58,16 @@ categories:
             description: "Transcribes audio on the device"
           - url: https://github.com/Berliner187/Golosok
             description: "Dictates into the focused app and transcribes media"
+          - url: https://github.com/camguillory/Audio-Priority-Bar
+            description: "Switches to the headphones and microphone you ranked"
+          - url: https://github.com/can4hou6joeng4/Sonar
+            description: "Plays local music, with synced lyrics, on Mac, iPhone, and Android"
           - url: https://github.com/conrader/plainsay
             description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/denzam/SystemEQ-for-Mac
             description: "System-wide equalizer for macOS, with AutoEQ profiles"
+          - url: https://github.com/evoleinik/fnkey
+            description: "Pastes speech from Deepgram while Fn is held"
           - url: https://github.com/ExistentialAudio/BlackHole
             description: "Passes audio between apps with no added latency"
           - url: https://github.com/bitgapp/eqMac
@@ -70,6 +76,8 @@ categories:
             description: "Shows live bilingual subtitles for any app, on the device"
           - url: https://github.com/FrigadeHQ/yap
             description: "Dictates with Apple's speech framework, on the device"
+          - url: https://github.com/kdcokenny/OpenDictation
+            description: "Dictates on the device and pastes the text"
           - url: https://github.com/maddylaneeee/ShengJi
             description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/marswaveai/TypeNo
@@ -110,6 +118,8 @@ categories:
         description: "Chat with your favourite LLaMA models in a native macOS app"
       - url: https://github.com/Arthur-Ficial/apfel
         description: "On-device Apple Intelligence chat, with no API key"
+      - url: https://github.com/bunnysayzz/AppleAI
+        description: "Opens ChatGPT, Claude, and other chats; the repo points to Utilix"
       - url: https://github.com/GigaDuckAI/conduck
         description: "Chat client for your own model, server, or OpenRouter"
       - url: https://github.com/johnbean393/Sidekick
@@ -227,6 +237,8 @@ categories:
             description: "Menu-bar file converter for macOS 26+. Drag a file, a wheel"
       - name: Screen Capture
         repos:
+          - url: https://github.com/aimen08/shotx
+            description: "Takes screenshots, records the screen, and reads text in a region"
           - url: https://github.com/lukebuild/LuxShot
             description: "Captures the screen and reads the text, from the menu bar"
           - url: https://github.com/Mnpn/Azayaka
@@ -391,9 +403,13 @@ categories:
           - url: https://github.com/hschmidt/EnvPane
           - url: https://github.com/nvwalj/ai-memory-reader
             description: "Browses memory files from Claude Code, Codex, and Cursor"
+          - url: https://github.com/okooo5km/Prism
+            description: "Switches the active Claude-compatible API profile"
           - url: https://github.com/onmyway133/FinderGo
           - url: https://github.com/HexFiend/HexFiend
             description: "Edits files in hexadecimal"
+          - url: https://github.com/plan44/localSites
+            description: "Lists local Bonjour websites and opens them"
           - url: https://github.com/pungme/superagent-desktop
             description: "Runs Claude Code, Codex, and Antigravity beside a browser"
           - url: https://github.com/qiwei66/sesame
@@ -734,6 +750,10 @@ categories:
             description: "macOS network diagnostics CLI with an interactive monitor"
           - url: https://github.com/RockxyApp/Tracexy
             description: Native, local-first network intelligence for macOS
+          - url: https://github.com/ShiinaLabs/wifi-lens
+            description: "Checks the connection path and nearby Wi-Fi channels"
+          - url: https://github.com/tracebar-app/tracebar
+            description: "Graphs a live traceroute from the menu bar"
       - name: Proxy & VPN
         repos:
           - url: https://github.com/ClashX-Pro/ClashX
@@ -748,6 +768,8 @@ categories:
             description: "OpenVPN client for macOS"
       - name: Remote Access
         repos:
+          - url: https://github.com/0fuz/ssh-tunnel-manager
+            description: "Opens SSH port forwards, including a SOCKS proxy"
           - url: https://github.com/lx2026/RelayBar
             description: "Forwards SSH ports and previews remote files from the menu bar"
           - url: https://github.com/pkhorenyan/termstead
@@ -773,10 +795,14 @@ categories:
         repos:
           - url: https://github.com/archagon/sensible-side-buttons
             description: "Uses a mouse's side buttons to go back and forward"
+          - url: https://github.com/dvdweyer/KeyMinder
+            description: "Shows the front app's keyboard shortcuts"
           - url: https://github.com/Hammerspoon/hammerspoon
             description: "Automates the desktop with Lua"
           - url: https://github.com/lifedever/TaskTick
             description: "Runs scheduled tasks and cron scripts"
+          - url: https://github.com/Mason363/Tactile
+            description: "Ticks a haptic trackpad or mouse when the cursor reaches a control"
           - url: https://github.com/niw/HapticKey
             description: "Vibrates the trackpad when a Touch Bar key is tapped"
           - url: https://github.com/rashn/RuSwitcher
@@ -985,6 +1011,8 @@ categories:
           - url: https://github.com/Ranchero-Software/NetNewsWire
             description: "Reads RSS feeds on Mac and iPhone"
           - url: https://github.com/dyerc/Doughnut
+          - url: https://github.com/relikd/baRSS
+            description: "Reads RSS and Atom feeds and opens articles in a browser"
           - url: https://github.com/ViennaRSS/vienna-rss
             description: "Reads RSS, Atom, and JSON feeds"
   - name: Security
@@ -1105,12 +1133,18 @@ categories:
             description: "Replaces the volume, brightness, and keyboard backlight HUDs"
           - url: https://github.com/amiantos/lifesaver
             description: "Screensaver of Conway's Game of Life"
+          - url: https://github.com/barseghyanartur/app-menu
+            description: "Lists installed applications and opens one"
           - url: https://github.com/keycastr/keycastr
             description: "Shows keystrokes and clicks on the screen"
           - url: https://github.com/nghialuong/Lidless
             description: "Keeps the Mac awake with the lid closed"
+          - url: https://github.com/noahelhadedy/double-shot
+            description: "Keeps the Mac awake with the lid closed while agents work"
           - url: https://github.com/pedrommcarrasco/Brooklyn
             description: Apple-inspired screensaver
+          - url: https://github.com/ReffWu/softfold
+            description: "Folds the desktop away as the lid closes"
           - url: https://github.com/rewhex/better-launchpad
             description: "Searchable, reorderable replacement for Launchpad"
           - url: https://github.com/rlxone/Equinox
@@ -1118,6 +1152,10 @@ categories:
           - url: https://github.com/mangerlahn/Latest
             description: "Shows which installed apps have an update"
           - url: https://github.com/kaunteya/MacCacheCleaner
+          - url: https://github.com/Rydersel/Candela
+            description: "Tracks OLED wear and sets brightness on external monitors"
+          - url: https://github.com/s3onghyun/bulchimbeon
+            description: "Keeps the Mac awake only while coding agents are working"
           - url: https://github.com/sindresorhus/Plash
             description: "Uses a website as the desktop wallpaper"
           - url: https://github.com/jasonjmcghee/rem
@@ -1131,6 +1169,8 @@ categories:
             description: "Controls monitor brightness, volume, and input"
           - url: https://github.com/matthewrball/abendrot
             description: "Warms the displays around local sunset"
+          - url: https://github.com/TadelUnso/mole-widget
+            description: "Shows CPU, memory, disk, and network on the desktop"
           - url: https://github.com/thompsonate/Shifty
           - url: https://github.com/mopfaff/Safelight
             description: "Schedule red color filter, DDC brightness, and Light/Dark mode."
@@ -1138,6 +1178,8 @@ categories:
             description: "Opens each link in the browser a rule picks"
           - url: https://github.com/Silvertree2010/ApolloShell
             description: "Desktop shell with its own dock, launcher, and dashboard"
+          - url: https://github.com/TY-teo/StayAwake
+            description: "Keeps the Mac awake for coding agents, including with the lid closed"
           - url: https://github.com/yueseqaz/SakuraWallpaper
             description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/Yvsleyen00941/Frostline
@@ -1152,6 +1194,8 @@ categories:
             description: "Plays Wallpaper Engine scenes and video on the desktop"
           - url: https://github.com/smresponsibilities/diypets
             description: "Desktop pet with a built-in MCP server for coding agents."
+          - url: https://github.com/ZimengXiong/aquarium
+            description: "Keeps the Mac awake with the lid closed and can dim the screen"
       - name: Menu Bar
         repos:
           - url: https://github.com/chattymin/PokeTokenBar
@@ -1313,38 +1357,22 @@ categories:
             description: "Lists AI coding sessions and jumps to one from the keyboard"
           - url: https://github.com/nanvon/cc-bar
             description: "Shows Codex, Claude Code, Cursor, and Antigravity quota and token cost"
-          - url: https://github.com/relikd/baRSS
-            description: "Reads RSS and Atom feeds and opens articles in a browser"
           - url: https://github.com/nobbbbby/Alertivity
             description: "Shows Mac health as Normal, Elevated, or Critical"
-          - url: https://github.com/bunnysayzz/AppleAI
-            description: "Opens ChatGPT, Claude, and other chats; the repo points to Utilix"
           - url: https://github.com/marsmay/UsageBoard
             description: "Shows service quotas and balances from plugin scripts"
           - url: https://github.com/ljmng7/MacMix
             description: "Sets per-app volume and EQ, and sends audio to more than one device"
-          - url: https://github.com/tracebar-app/tracebar
-            description: "Graphs a live traceroute from the menu bar"
           - url: https://github.com/sulemaanhamza/wisp
             description: "Scratchpad in the menu bar that opens with one key"
-          - url: https://github.com/aimen08/shotx
-            description: "Takes screenshots, records the screen, and reads text in a region"
           - url: https://github.com/daniel-sanche/KubeMonitor
             description: "Menu-bar view of your active Kubernetes cluster"
-          - url: https://github.com/ShiinaLabs/wifi-lens
-            description: "Checks the connection path and nearby Wi-Fi channels"
-          - url: https://github.com/offyotto/Core-Monitor
-            description: "Monitors CPU, thermals, and fans on Apple silicon"
           - url: https://github.com/crilleengvall/Screenbar
             description: "A MacOS menubar app for automating screenshots"
           - url: https://github.com/Onix-Systems/osx-status-bar-todo
             description: "Simple macOS app to keep TODO-list in status bar"
           - url: https://github.com/daniyalmaster693/MenuScores
             description: "Shows live sports scores in the menu bar and the notch"
-          - url: https://github.com/0fuz/ssh-tunnel-manager
-            description: "Opens SSH port forwards, including a SOCKS proxy"
-          - url: https://github.com/ReffWu/softfold
-            description: "Folds the desktop away as the lid closes"
           - url: https://github.com/vsaravind007/nodeScratchpad
             description: "Evaluate Nodejs Code Snippets From Menubar! :computer"
           - url: https://github.com/rkbhochalya/grayscale-mode
@@ -1355,34 +1383,16 @@ categories:
             description: "Shows Codex usage left and banked reset credits"
           - url: https://github.com/dennykim123/claude-codex-battery
             description: "Shows Claude Code and Codex limits as battery icons"
-          - url: https://github.com/ihazgithub/TopOff
-            description: "Shows outdated Homebrew packages and updates them"
           - url: https://github.com/cemolcay/ChordDetector
             description: "Menu-bar app that detects chords from iTunes or Spotify"
-          - url: https://github.com/noahelhadedy/double-shot
-            description: "Keeps the Mac awake with the lid closed while agents work"
-          - url: https://github.com/slawek19926/Vitals
-            description: "Monitors CPU, GPU, sensors, disks, and processes"
-          - url: https://github.com/barseghyanartur/app-menu
-            description: "Lists installed applications and opens one"
           - url: https://github.com/rsutcliffe/nightwatch
             description: "Finds a clear night for astrophotography and ranks targets"
           - url: https://github.com/Lcharvol/Claude-God
             description: "Shows Claude quota, session cost, and burn rate"
-          - url: https://github.com/designsbymuzeer/Bye-Mac-App
-            description: "Quits the running apps you choose"
           - url: https://github.com/mamal72/lyricsify-mac
             description: "A simple Spotify lyrics viewer menu bar app for macOS in Swift 3"
-          - url: https://github.com/TadelUnso/mole-widget
-            description: "Shows CPU, memory, disk, and network on the desktop"
-          - url: https://github.com/plan44/localSites
-            description: "Lists local Bonjour websites and opens them"
-          - url: https://github.com/vaspike/DevSwitcher2
-            description: "Switches windows inside an app and between apps"
           - url: https://github.com/pantafive/fader
             description: "Sets per-app volume and switches the sound output"
-          - url: https://github.com/ZimengXiong/aquarium
-            description: "Keeps the Mac awake with the lid closed and can dim the screen"
           - url: https://github.com/tidiemme/monitorbar
             description: "System resource monitor for macOS menubar"
           - url: https://github.com/alexrosenfeld10/Quickeys
@@ -1391,18 +1401,10 @@ categories:
             description: "Shows CPU, GPU, memory, and temperatures, and can spin the fans"
           - url: https://github.com/josefchen/muster
             description: "See which coding agent needs you, and answer from the menu bar"
-          - url: https://github.com/okooo5km/Prism
-            description: "Switches the active Claude-compatible API profile"
-          - url: https://github.com/TY-teo/StayAwake
-            description: "Keeps the Mac awake for coding agents, including with the lid closed"
           - url: https://github.com/Carstin520/token-remain
             description: "Shows coding-tool quotas, reset times, and cost"
           - url: https://github.com/VGEAREN/Stockbar
             description: "Shows A-share, Hong Kong, and US stock prices"
-          - url: https://github.com/kdcokenny/OpenDictation
-            description: "Dictates on the device and pastes the text"
-          - url: https://github.com/Mason363/Tactile
-            description: "Ticks a haptic trackpad or mouse when the cursor reaches a control"
           - url: https://github.com/bornexplorer/OnlineIndicator
             description: "Replace the Wi-Fi icon with a status you choose"
           - url: https://github.com/junior-rj/menubar-hide
@@ -1419,30 +1421,18 @@ categories:
             description: "Start, stop, and update TorrServe from the menu bar"
           - url: https://github.com/theDanButuc/Claude-Usage-Monitor
             description: "A native macOS menu bar app that shows your Claude.ai"
-          - url: https://github.com/s3onghyun/bulchimbeon
-            description: "Keeps the Mac awake only while coding agents are working"
-          - url: https://github.com/can4hou6joeng4/Sonar
-            description: "Plays local music, with synced lyrics, on Mac, iPhone, and Android"
           - url: https://github.com/Kwpolska/DisplayMenu
             description: "A simple (bare-bones) macOS menubar extra to apply display presets"
-          - url: https://github.com/evoleinik/fnkey
-            description: "Pastes speech from Deepgram while Fn is held"
           - url: https://github.com/sj719045032/claude-statistics
             description: "Shows Claude, Codex, and Gemini usage and sessions"
           - url: https://github.com/snail007/macstate
             description: "Lightweight macOS menu bar system monitor - CPU usage, CPU"
           - url: https://github.com/yagcioglutoprak/AIQuotaBar
             description: "Shows Claude, ChatGPT, Cursor, and Copilot time left"
-          - url: https://github.com/dvdweyer/KeyMinder
-            description: "Shows the front app's keyboard shortcuts"
-          - url: https://github.com/Rydersel/Candela
-            description: "Tracks OLED wear and sets brightness on external monitors"
           - url: https://github.com/simonsruggi/StockDock
             description: "Tracks stocks, ETFs, and crypto in the menu bar"
           - url: https://github.com/niklasravnsborg/HideNotch
             description: "Hides the notch and rounds the screen corners"
-          - url: https://github.com/camguillory/Audio-Priority-Bar
-            description: "Switches to the headphones and microphone you ranked"
           - url: https://github.com/FI-153/QuickNetStats
             description: "A MacOS Menu Bar utility to display rich network informations"
           - url: https://github.com/lovach/Lunavect
@@ -1713,6 +1703,8 @@ categories:
             description: "Builds a custom Touch Bar layout"
       - name: Package Managers
         repos:
+          - url: https://github.com/ihazgithub/TopOff
+            description: "Shows outdated Homebrew packages and updates them"
           - url: https://github.com/milanvarady/Applite
             description: Native Homebrew Cask app store outside the App Store
           - url: https://github.com/buresdv/cork
@@ -1805,6 +1797,8 @@ categories:
             description: "Shows and deletes developer caches"
           - url: https://github.com/cypriennkeneng/depflush
             description: "Finds leftover Docker data, node_modules, and old IDE files"
+          - url: https://github.com/designsbymuzeer/Bye-Mac-App
+            description: "Quits the running apps you choose"
           - url: https://github.com/DreamOfXM/diskwise
             description: "Moves caches and unused files to the Trash"
           - url: https://github.com/gostonx/uninstally
@@ -1829,6 +1823,8 @@ categories:
             description: "Prompts for macOS updates and can enforce a deadline"
           - url: https://github.com/munki/macadmin-scripts
             description: "Mac admin scripts, some of them for Munki"
+          - url: https://github.com/offyotto/Core-Monitor
+            description: "Monitors CPU, thermals, and fans on Apple silicon"
           - url: https://github.com/ProfileCreator/ProfileCreator
             description: "Creates standard and custom configuration profiles"
           - url: https://github.com/SAP/script-to-package-tool-for-macos
@@ -1837,6 +1833,8 @@ categories:
             description: "Installs packages and scripts with no MDM required"
           - url: https://github.com/shilch/macchanger
             description: "Spoofs the network address from the command line"
+          - url: https://github.com/slawek19926/Vitals
+            description: "Monitors CPU, GPU, sensors, disks, and processes"
           - url: https://github.com/swiftDialog/swiftDialog
             description: "Shows custom dialogs and collects user input"
           - url: https://github.com/tamia6/AppDuo
@@ -2562,6 +2560,8 @@ categories:
       - url: https://github.com/nikitabobko/AeroSpace
       - url: https://github.com/lwouis/alt-tab-macos
       - url: https://github.com/ianyh/Amethyst
+      - url: https://github.com/vaspike/DevSwitcher2
+        description: "Switches windows inside an app and between apps"
       - url: https://github.com/XiCheng148/Dockit
       - url: https://github.com/finestructure/Hummingbird
       - url: https://github.com/FelixKratz/JankyBorders
