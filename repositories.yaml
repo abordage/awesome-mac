@@ -311,12 +311,18 @@ categories:
             description: "Multi-window Mac and iOS client for the Hermes agent"
           - url: https://github.com/benord-labs/frink
             description: Desktop app for parallel agents and triggered multi-step workflows
+          - url: https://github.com/BetaYao/seahelm
+            description: "Runs coding agents, one Git worktree to a pane"
           - url: https://github.com/Ender-Wang/Swifka
             description: "Read-only Kafka monitor"
           - url: https://github.com/gbrasil720/sorcerer
             description: "Simulates a community of AI agents around a what-if question"
           - url: https://github.com/hAcKlyc/MyAgents
             description: "Desktop workspace for AI agents, runtimes, and scheduled tasks"
+          - url: https://github.com/iHongRen/configEditor
+            description: "Edits shell, Git, and other config files"
+          - url: https://github.com/insidegui/AssetCatalogTinkerer
+            description: "Opens asset catalogs and extracts their images"
           - url: https://github.com/kageroumado/rilmazafone
             description: "Designs and builds custom disk images"
           - url: https://github.com/metedata/Remarc
@@ -451,10 +457,6 @@ categories:
             description: "Catalogs and clones the repositories you use"
           - url: https://github.com/erik/github-notify
             description: "Simple MacOS app to alert you when you have unread GitHub"
-          - url: https://github.com/mtgto/GPM
-            description: "Browses GitHub Project boards, up to 30 cards a column"
-          - url: https://github.com/BetaYao/seahelm
-            description: "Runs coding agents, one Git worktree to a pane"
       - name: Virtualization
         repos:
           - url: https://github.com/henrywang/Berthly
@@ -495,10 +497,18 @@ categories:
         repos:
           - url: https://github.com/benny-cz/FileCat
             description: "Multi-panel file manager (macOS 26+ on Apple silicon, preview)."
+          - url: https://github.com/cristipufu/strata-files
+            description: "Browses files from the keyboard, with two panes"
           - url: https://github.com/raguay/ModalFileManager
             description: Vim-style modal file manager for macOS
           - url: https://github.com/mikekazakov/nimble-commander
             description: "Dual-pane file manager"
+          - url: https://github.com/rana-gmbh/FileFluss
+            description: "Dual-pane file manager for local disks and cloud storage"
+          - url: https://github.com/WizenPainter/shuffle
+            description: "File manager with a GPU-rendered view"
+          - url: https://github.com/zeusinsight/FinderSearch
+            description: "Browses files and searches names as you type"
       - name: File Sharing
         repos:
           - url: https://github.com/grishka/NearDrop
@@ -519,18 +529,10 @@ categories:
             description: "Views Markdown, JSON, PDF, images, and source together"
           - url: https://github.com/2ndalpha/gasmask
             description: "Hosts file manager for macOS"
-          - url: https://github.com/insidegui/AssetCatalogTinkerer
-            description: "Opens asset catalogs and extracts their images"
-          - url: https://github.com/jithin-sabu/purge-app
-            description: "Moves caches and leftover junk to the Trash"
           - url: https://github.com/sarensw/MacPacker
             description: "Previews nested archives and extracts single files"
           - url: https://github.com/sozercan/OpenInCode
             description: "Opens the current Finder folder in Visual Studio Code"
-          - url: https://github.com/gostonx/uninstally
-            description: "Removes an app and the files it leaves behind"
-          - url: https://github.com/zeusinsight/FinderSearch
-            description: "Browses files and searches names as you type"
           - url: https://github.com/shaojiankui/ProfilesManager
             description: "Apple iOS/macOS Provisioning Profiles"
           - url: https://github.com/jaywcjlove/rightmenu-master
@@ -549,16 +551,6 @@ categories:
             description: "macOS app which assembles and disassembles animated png files"
           - url: https://github.com/alptugan/icns-creator
             description: "Converts images into macOS icon files"
-          - url: https://github.com/rana-gmbh/FileFluss
-            description: "Dual-pane file manager for local disks and cloud storage"
-          - url: https://github.com/iHongRen/configEditor
-            description: "Edits shell, Git, and other config files"
-          - url: https://github.com/Lcharvol/MacSift
-            description: "Groups files by app and moves them to the Trash"
-          - url: https://github.com/AlexSergey/fresher
-            description: "Cleans developer files and marks how risky each group is"
-          - url: https://github.com/cristipufu/strata-files
-            description: "Browses files from the keyboard, with two panes"
           - url: https://github.com/ivg-design/SidebarFavorites
             description: "Adds folders to the Finder sidebar with custom icons"
           - url: https://github.com/Manan-Santoki/OpenShelf
@@ -567,8 +559,6 @@ categories:
             description: "Add context menu to macOS Finder"
           - url: https://github.com/powerwolf543/DuplicateFinder
             description: "Duplicate Finder is a macOS application that is written"
-          - url: https://github.com/WizenPainter/shuffle
-            description: "File manager with a GPU-rendered view"
           - url: https://github.com/gergelysanta/PhotoMiner
             description: "Photo finder application for macOS"
           - url: https://github.com/phalladar/MacDirStat
@@ -711,6 +701,8 @@ categories:
         repos:
           - url: https://github.com/getagentseal/codeburn
             description: "Free, local tool to track AI coding token usage and cost"
+          - url: https://github.com/mtgto/GPM
+            description: "Browses GitHub Project boards, up to 30 cards a column"
           - url: https://github.com/shanggqm/codexU
             description: "macOS desktop widget for OpenAI Codex usage, quota tracking, token"
           - url: https://github.com/bitwize-ai/Logue
@@ -1787,12 +1779,20 @@ categories:
           - url: https://github.com/ealeksandrov/ProvisionQL
       - name: System Utilities
         repos:
+          - url: https://github.com/AlexSergey/fresher
+            description: "Cleans developer files and marks how risky each group is"
           - url: https://github.com/AlexTkDev/MacOSCleaner
             description: "Finds large files, duplicates, and developer caches"
           - url: https://github.com/autopkg/autopkg
             description: "Automates packaging and software distribution"
           - url: https://github.com/DreamOfXM/diskwise
             description: "Moves caches and unused files to the Trash"
+          - url: https://github.com/gostonx/uninstally
+            description: "Removes an app and the files it leaves behind"
+          - url: https://github.com/jithin-sabu/purge-app
+            description: "Moves caches and leftover junk to the Trash"
+          - url: https://github.com/Lcharvol/MacSift
+            description: "Groups files by app and moves them to the Trash"
           - url: https://github.com/lindegroup/autopkgr
             description: "Installs and configures AutoPkg"
           - url: https://github.com/Macjutsu/super
