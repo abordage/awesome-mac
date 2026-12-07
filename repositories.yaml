@@ -731,49 +731,50 @@ categories:
           - url: https://github.com/IvanMathy/Boop
           - url: https://github.com/naotaka/ClipMenu
           - url: https://github.com/Clipy/Clipy
+            description: "Keeps clipboard history and saved snippets"
           - url: https://github.com/TermiT/Flycut
           - url: https://github.com/p0deje/Maccy
           - url: https://github.com/mattDavo/Yippy
           - url: https://github.com/hukdoesn/Nimclip
-            description: Native local-only clipboard history manager for macOS
+            description: "Keeps clipboard history on the Mac and sends nothing out"
           - url: https://github.com/nathan-poncet/whisk
             description: Clipboard manager with pins, search operators and rich previews
           - url: https://github.com/nickustinov/itsypad-macos
-            description: "A tiny, fast scratchpad and clipboard manager for Mac"
+            description: "Scratchpad that also keeps clipboard history"
           - url: https://github.com/s1ntoneli/Copi
-            description: "A Secure Alternative to macOS Clipboard"
+            description: "Clipboard that other apps cannot read"
           - url: https://github.com/rashn/RuSwitcher
-            description: "Fix a wrong keyboard layout on macOS - Latin, Cyrillic and Hebrew"
+            description: "Fixes a wrong keyboard layout, including over Screen Sharing"
           - url: https://github.com/lifedever/PasteMemo-app
-            description: "PasteMemo - A clipboard manager for macOS"
+            description: "Saves what you copy and pastes it into terminals or as files"
           - url: https://github.com/saumsy/Macboard
-            description: "A minimalistic clipboard manager for macOS"
+            description: "Searches clipboard history, including images and links"
           - url: https://github.com/Bunn/macGist
             description: "Simple app to send pasteboard items to GitHub's Gist"
           - url: https://github.com/matthewpick/pesto-clipboard
-            description: "Pesto Clipboard - macOS Clipboard Manager"
+            description: "Menu bar clipboard history that can paste as plain text"
           - url: https://github.com/yarasaa/Clippy
-            description: "Clipboard Manager for macOS"
+            description: "Clipboard history with local AI edits and screenshots"
           - url: https://github.com/dinoki-ai/tweaks
-            description: "AI-powered text enhancement for macOS"
+            description: "Rewrites copied text with a local model"
           - url: https://github.com/xingbofeng/VoxFlow
-            description: "A macOS voice, screenshot, clipboard, and coding-agent workbench"
+            description: "Dictates on Mac, Windows, and iPhone"
           - url: https://github.com/weiykong/ClipHistory
-            description: "A lightweight, native macOS clipboard manager. One hotkey"
+            description: "Opens text and image clipboard history from one hotkey"
           - url: https://github.com/misswell/MacPilot
-            description: "All-in-one macOS menu-bar toolbox: smart screenshots & OCR, screen"
+            description: "Menu bar toolkit for capture, windows, and idle app rules"
           - url: https://github.com/wavever/Clipth
-            description: "Clipboard history manager for macOS"
+            description: "Clipboard history with OCR, tags, and optional encrypted sync"
           - url: https://github.com/The-PatientZero/yank
-            description: "Private clipboard manager for Mac and iPhone, with OCR and tags"
+            description: "Searches clipboard history on Mac and iPhone, with OCR and tags"
           - url: https://github.com/jolleyDesign/clipfield
-            description: "A beautiful (and useful) open source clipboard manager for macOS"
+            description: "Clipboard history with pins, folders, and optional encryption"
           - url: https://github.com/michaelh03/ClipAi
-            description: "Clipboard manager with sparkle of AI"
+            description: "Sends a copied item to a model from the menu bar"
           - url: https://github.com/tseylerd/MaskThis
-            description: "Mac app that masks private information in clipboard and replaces it"
+            description: "Masks secrets on the clipboard; it fails on macOS 27"
           - url: https://github.com/jpmhouston/Batch-Clipboard
-            description: "Batch Clipboard is a Mac app that let's you copy then paste"
+            description: "Copies several items, then pastes them back in order"
           - url: https://github.com/ibrolord/clipboard-router
             description: "Open-source native macOS clipboard workspace for searchable"
           - url: https://github.com/cnazk/recall-mac
@@ -795,21 +796,21 @@ categories:
       - name: Translation
         repos:
           - url: https://github.com/tisfeng/Easydict
-            description: Dictionary and translator for macOS
+            description: "Looks up words and translates selected text"
           - url: https://github.com/igorkulman/iOSLocalizationEditor
             description: "Edit iOS and macOS translations side by side"
           - url: https://github.com/Xuanwo/cida
-            description: "Mac Translate and polish text anywhere on your Mac"
+            description: "Translates and polishes text in any app"
           - url: https://github.com/hcmhcs/screenTranslate
-            description: "Screen translation app for macOS - select any area, get instant"
+            description: "Translates a selected area of the screen, on the device"
           - url: https://github.com/umutcetinkaya/live-translator
-            description: "Real-time system audio translation for macOS - translate"
+            description: "Translates live audio and speaks the translation"
           - url: https://github.com/maddylaneeee/ShengJi
-            description: "Native local-first macOS speech-to-text, live captions, subtitle"
+            description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/linrol/swapr-trans
-            description: "macOS | Ultra-fast native in-place translator for macOS"
+            description: "Translates the selection in place and can replace it"
           - url: https://github.com/itaober/atst
-            description: "a(i)-text-select-translate - a tiny menu-bar translator for macOS"
+            description: "Translates selected text from the menu bar"
   - name: Reading & Writing
     subcategories:
       - name: Ebooks
@@ -818,6 +819,7 @@ categories:
             description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/NSGod/ichm
           - url: https://github.com/MaddTheSane/Simple-Comic
+            description: "Reads comics, with selectable text; upstream is abandoned"
           - url: https://github.com/tuxu/nbviewer-app
             description: "A Jupyter notebook viewer for macOS"
           - url: https://github.com/ssamadgh/WWDCsrt
@@ -825,7 +827,7 @@ categories:
           - url: https://github.com/insidegui/KeyframesPlayer
             description: "Preview Facebook Keyframes animations on macOS"
           - url: https://github.com/Brkgng/ZapPDF
-            description: "A lightweight, fully local-first PDF toolkit for macOS/iPhone/iPad"
+            description: "Merges, splits, and reorders PDF pages"
           - url: https://github.com/Yvsleyen00941/Rime
             description: "Minimalist macOS PDF reader with frosted-ice distraction-free focus"
           - url: https://github.com/PatpateePhangern/ZenTime
@@ -833,43 +835,44 @@ categories:
       - name: Note-taking
         repos:
           - url: https://github.com/glushchenko/fsnotes
+            description: "Takes Markdown notes on Mac and iPhone"
           - url: https://github.com/MacDownApp/macdown
           - url: https://github.com/tw93/MiaoYan
-            description: Lightweight Markdown editor
+            description: "Markdown notebook for Mac, iPhone, and iPad"
           - url: https://github.com/MarkEdit-app/MarkEdit
-            description: "Just like TextEdit on Mac but dedicated to Markdown"
+            description: "Edits Markdown the way TextEdit edits plain text"
           - url: https://github.com/lukakerr/Pine
             description: "A modern, native macOS markdown editor"
           - url: https://github.com/scrod/nv
-            description: "Notational Velocity: modeless, mouseless Mac OS X note-taking application"
+            description: "Takes notes from the keyboard, with no modes"
           - url: https://github.com/Shpigford/clearly
-            description: "Markdown editor for Mac, iOS and iPadOS"
+            description: "Edits Markdown with highlighting and a preview"
           - url: https://github.com/kzaremski/apple-notes-exporter
-            description: "MacOS app written in Swift that bulk exports Apple"
+            description: "Exports Apple Notes, including iCloud, keeping folders"
           - url: https://github.com/aimen08/noty
-            description: "Sticky notes that live at the edge of your screen. Native macOS, SwiftUI"
+            description: "Fans sticky notes out from the screen edge"
           - url: https://github.com/h3pdesign/Neon-Vision-Editor
-            description: "Native editor for code and Markdown on Apple platforms"
+            description: "Edits notes, Markdown, and code, including on Vision Pro"
           - url: https://github.com/JuliusBrussee/revu-swift
-            description: "Local-first macOS study app with FSRS review, decks, study"
+            description: "Reviews flashcards with FSRS, plus decks and exams"
           - url: https://github.com/Ender-Wang/EdgeMark
-            description: "A native macOS side-panel Markdown notes app. Always one edge away"
+            description: "Keeps Markdown notes in a side panel"
           - url: https://github.com/I7T5/Edmund
-            description: "A native, lightweight macOS markdown editor with inline live preview"
+            description: "Edits Markdown with the preview in the same view"
           - url: https://github.com/insidegui/NoteTaker
             description: "Notes for macOS and iOS, synced with Realm and CloudKit"
           - url: https://github.com/juinwei7/Shiyin
-            description: "Meeting notes for Mac, transcribed on device, with no bot"
+            description: "Records Zoom, Meet, and Teams on the Mac and transcribes them there"
           - url: https://github.com/migsilva89/imark
             description: "Markdown reader that follows saves and stores comments in the file"
           - url: https://github.com/ariso-ai/oats
-            description: "The free, open-source meeting-notes app for your Mac - offline"
+            description: "Writes meeting notes from a transcript, on the Mac or in the cloud"
           - url: https://github.com/jamiedavenport/capd
-            description: "Capture pages, notes, and images, then search them locally"
+            description: "Captures pages, notes, and images, then searches them locally"
           - url: https://github.com/AlexW00/Zettel
-            description: "Zettel - Quick Notes for iOS/macOS"
+            description: "Edits one local Markdown note at a time, on iPhone and Mac"
           - url: https://github.com/alkalim/Knopo
-            description: "Native macOS outliner for local notes and Markdown"
+            description: "Outlines notes locally and stores them as Markdown"
           - url: https://github.com/Zer0codestuff/Rapid-Reader
             description: "Speed reader for EPUB, PDF, DOCX, and web articles"
           - url: https://github.com/pinto-notes/pinto-notes
@@ -877,7 +880,7 @@ categories:
           - url: https://github.com/gentpan/LiteMD
             description: "macOS Markdown 20 .md"
           - url: https://github.com/tancheng33/tingo
-            description: "AI / /Zoom Local-first AI meeting notes for Mac: on-device"
+            description: "Writes meeting minutes on the device, each line linked to the audio"
           - url: https://github.com/louiskl/Earnote
             description: "Records lectures, meetings and calls and writes structured notes"
           - url: https://github.com/Digisensus/digisensus-recorder
