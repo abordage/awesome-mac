@@ -872,19 +872,19 @@ categories:
           - url: https://github.com/alkalim/Knopo
             description: "Outlines notes locally and stores them as Markdown"
           - url: https://github.com/Zer0codestuff/Rapid-Reader
-            description: "Speed reader for EPUB, PDF, DOCX, and web articles"
+            description: "Reads EPUB, PDF, DOCX, and web pages one word at a time"
           - url: https://github.com/pinto-notes/pinto-notes
             description: "Notes that ChatGPT, Claude, and Codex can read and edit"
           - url: https://github.com/gentpan/LiteMD
-            description: "macOS Markdown 20 .md"
+            description: "Edits Markdown with a live preview, 20 themes, and format conversion"
           - url: https://github.com/tancheng33/tingo
             description: "Writes meeting minutes on the device, each line linked to the audio"
           - url: https://github.com/louiskl/Earnote
             description: "Records lectures, meetings and calls and writes structured notes"
           - url: https://github.com/Digisensus/digisensus-recorder
-            description: "Free, open source call recorder and bot-free AI meeting"
+            description: "Records Zoom, Meet, and Teams calls, then names speakers"
           - url: https://github.com/jedijashwa/pullmark
-            description: "Markdown viewer and rendered diff for GitHub documentation"
+            description: "Reviews rendered Markdown diffs in GitHub pull requests"
           - url: https://github.com/maxmilian/markout
             description: "Native Markdown editor for Apple Silicon"
           - url: https://github.com/Thesimpleex/steno
@@ -892,7 +892,7 @@ categories:
           - url: https://github.com/akopulko/notra
             description: "Notra - Markdown Notes for MacOS and iOS"
           - url: https://github.com/Azilone/Loam.md
-            description: "The second brain that becomes whatever you need. A native Markdown"
+            description: "Keeps notes, maps, and meetings as Markdown, with plugins"
           - url: https://github.com/yuraist/just-md
             description: "Native macOS minimalist markdown editor"
           - url: https://github.com/aka-kika/personal-ops-manual
@@ -911,11 +911,12 @@ categories:
       - name: RSS
         repos:
           - url: https://github.com/Ranchero-Software/NetNewsWire
+            description: "Reads RSS feeds on Mac and iPhone"
           - url: https://github.com/dyerc/Doughnut
           - url: https://github.com/ViennaRSS/vienna-rss
-            description: Free open-source RSS/Atom/JSON feed newsreader for macOS
+            description: "Reads RSS, Atom, and JSON feeds"
           - url: https://github.com/epaxpax/transmission-remote-gui
-            description: "Native SwiftUI macOS remote GUI for the Transmission"
+            description: "Controls a remote Transmission daemon"
   - name: Security
     subcategories:
       - name: Encryption
@@ -925,104 +926,109 @@ categories:
       - name: Password Managers
         repos:
           - url: https://github.com/strongbox-password-safe/Strongbox
+            description: "Opens KeePass and Password Safe databases"
           - url: https://github.com/MacPass/MacPass
-            description: "A native macOS KeePass client"
+            description: "Opens KeePass databases"
           - url: https://github.com/dweep-desai/FaceGate-Mac
-            description: "World's first Face Authentication enabled MacOS App-locker"
+            description: "Unlocks chosen apps with your face or Touch ID"
           - url: https://github.com/iharshitmaurya/HeyMac
-            description: "Your face is the password. Face unlock for your Mac's lock"
+            description: "Unlocks the lock screen and chosen apps with your face"
           - url: https://github.com/pkhorenyan/termstead
-            description: "Native SSH client for macOS, with jump hosts and SFTP"
+            description: "SSH client with jump hosts, SFTP, RDP, and VNC"
           - url: https://github.com/dalirnet/mactokio
             description: "Your smartphone authenticator app, now on your Mac"
           - url: https://github.com/sinhong2011/triwarden
-            description: "Password manager for Vaultwarden and Bitwarden"
+            description: "Fills Vaultwarden and Bitwarden logins, including passkeys"
       - name: System Security
         repos:
           - url: https://github.com/objective-see/BlockBlock
-            description: Monitor persistence locations on macOS
+            description: "Watches the locations programs use to persist"
           - url: https://github.com/objective-see/DylibHijackScanner
-            description: Scan for dylib hijacking vulnerabilities
+            description: "Finds apps open to dylib hijacking or already changed"
           - url: https://github.com/objective-see/KextViewr
           - url: https://github.com/objective-see/KnockKnock
+            description: "Lists programs set to launch at startup"
           - url: https://github.com/halo/LinkLiar
           - url: https://github.com/objective-see/LuLu
+            description: "Application firewall"
           - url: https://github.com/RockxyApp/Shieldxy
             description: Auditable application firewall and connection monitor for macOS
           - url: https://github.com/objective-see/OverSight
             description: Monitor mic and webcam access on Mac
           - url: https://github.com/ParetoSecurity/pareto-mac
+            description: "Checks the Mac against a short list of security settings"
           - url: https://github.com/objective-see/RansomWhere
+            description: "Stops a process that starts encrypting personal files"
           - url: https://github.com/Lennolium/swiftGuard
             description: Anti-forensic app monitoring USB ports
           - url: https://github.com/objective-see/TaskExplorer
-            description: Explore running processes on macOS
+            description: "Shows process signatures, libraries, and connections"
           - url: https://github.com/objective-see/WhatsYourSign
-            description: View file signing info in Finder
+            description: "Shows a file's code signature from Finder"
           - url: https://github.com/seemoo-lab/openhaystack
             description: Build your own AirTags via Find My network
           - url: https://github.com/LaurieWired/Malimite
-            description: "iOS and macOS Decompiler"
+            description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/jipegit/OSXAuditor
             description: "OS X Auditor is a free Mac OS X computer forensics tool"
           - url: https://github.com/usnistgov/macos_security
-            description: "macOS Security Compliance Project"
+            description: "Builds profiles and scripts for Apple security rules"
           - url: https://github.com/iliyami/MacSai
-            description: "Mac Sai: the open-source Mac cleaner, optimizer, and malware"
+            description: "Cleans the Mac and scans it for malware"
           - url: https://github.com/jonnyoo/glance
-            description: "Glance: Face Unlock for Mac"
+            description: "Unlocks the Mac with your face"
           - url: https://github.com/yuzeguitarist/Deck
-            description: "Privacy-first clipboard manager for macOS"
+            description: "Clipboard history that stays on the Mac"
           - url: https://github.com/macadmins/nudge
-            description: "A tool for encouraging the installation of macOS security updates"
+            description: "Asks the user to install macOS updates, and can install them"
           - url: https://github.com/alichtman/stronghold
             description: "Easily configure macOS security settings from the terminal"
           - url: https://github.com/ydkhatri/mac_apt
-            description: "macOS (& ios) Artifact Parsing Tool"
+            description: "Extracts forensic artifacts from Mac and iPhone disk images"
           - url: https://github.com/marswaveai/TypeNo
-            description: "A free, open source, privacy-first voice input app for macOS"
+            description: "Dictates into the focused app, on the device"
           - url: https://github.com/jamf/PPPC-Utility
-            description: "Privacy Preferences Policy Control (PPPC) Utility"
+            description: "Builds a profile that sets privacy permissions"
           - url: https://github.com/cosZone/MoePeek
-            description: "A lightweight macOS selection translator built with pure Swift 6"
+            description: "Translates selected text on the device"
           - url: https://github.com/northpolesec/santa
-            description: "A binary and file access authorization system for macOS"
+            description: "Blocks programs and file access from a local rules database"
           - url: https://github.com/rentzsch/mach_inject
             description: "interprocess code injection for Mac OS X"
           - url: https://github.com/ClashX-Pro/ClashX
-            description: "ClashX is no longer maintained. Please migrate to ClashFX"
+            description: "Clash proxy client; the project says to move to ClashFX"
           - url: https://github.com/bahattinkoc/ipaverse
-            description: "Download, re-sign, and sideload Apple apps without Xcode"
+            description: "Downloads App Store packages, then re-signs and installs them"
           - url: https://github.com/samirpatil2000/Buffer
-            description: "Buffer is a open-source lightweight, privacy-focused clipboard"
+            description: "Searches clipboard history from a hotkey"
           - url: https://github.com/acrogenesis/macchanger
-            description: "Change your mac address, for OS X"
+            description: "Sets or randomizes the network address on Apple silicon"
           - url: https://github.com/Lakr233/Sentry
-            description: "A powerful macOS security monitoring application that detects"
+            description: "Records video if the lid, power, or network changes while you are away"
           - url: https://github.com/shilch/macchanger
-            description: "Change your mac address, for macOS"
+            description: "Spoofs the network address from the command line"
           - url: https://github.com/cordwainersmith/Claudoscope
-            description: "Live dashboard for Claude Code and Cowork sessions"
+            description: "Shows live Claude Code and Cowork sessions"
           - url: https://github.com/sametsazak/mergen
-            description: "Native macOS app for checking the security of your Mac"
+            description: "Checks the Mac against the CIS benchmark and can fix failures"
           - url: https://github.com/SilverMoonSecurity/PassiveFuzzFrameworkOSX
             description: "This framework is for fuzzing OSX kernel"
           - url: https://github.com/Dhahd/ClipPocket
-            description: "Clipboard history for macOS, with search, pins, and local storage"
+            description: "Clipboard history with search, pins, and local storage"
           - url: https://github.com/momenbasel/puresnitch
-            description: "Free, open-source application firewall for macOS. Little Snitch"
+            description: "Blocks each app's connections and shows them on a map"
           - url: https://github.com/mkbula/HideMyData
-            description: "Remove personal data from images on your Mac, on device"
+            description: "Removes personal data from images, on the device"
           - url: https://github.com/sorkila/lockpaw
-            description: "Cover your Mac's screen with a hotkey while AI agents keep running"
+            description: "Covers the screen while coding agents keep running"
           - url: https://github.com/dutkiewiczmaciej/MakLock
-            description: "Lock Mac apps with Touch ID, Apple Watch, or trusted Wi-Fi"
+            description: "Locks apps with Touch ID, Apple Watch, or trusted Wi-Fi"
           - url: https://github.com/thousandflowers/Raccoon
-            description: "macOS companion toolkit for power users"
+            description: "Audits Macs, reports the system, and runs checks over SSH"
           - url: https://github.com/djadmin/fort
             description: "Audit and fix your Mac's security in one command. No agent, no signup"
           - url: https://github.com/Lorenzo-Coslado/macos-faceid
-            description: "Mugshot - unlock sudo on macOS with your face. Local Face"
+            description: "Unlocks sudo with your face, on the device"
           - url: https://github.com/lukebuild/LuxShot
             description: "Minimalist OCR for macOS, open source and on device"
           - url: https://github.com/rodionovd/task_vaccine
