@@ -84,6 +84,8 @@ categories:
             description: "Dictates into the focused app, on the device"
           - url: https://github.com/scaccogatto/nastro
             description: "Records a call from the mic and system audio, then transcribes it"
+          - url: https://github.com/snap-sites/SoundMax
+            description: "Applies a 10-band equalizer to all system audio"
           - url: https://github.com/sonor-studio/Sonor
             description: "Turns speech into text on the device"
           - url: https://github.com/writingmate/aidictation
@@ -120,6 +122,8 @@ categories:
         description: "On-device Apple Intelligence chat, with no API key"
       - url: https://github.com/bunnysayzz/AppleAI
         description: "Opens ChatGPT, Claude, and other chats; the repo points to Utilix"
+      - url: https://github.com/cyrus-cai/notchi
+        description: "Asks your own model from the notch and keeps the thread"
       - url: https://github.com/GigaDuckAI/conduck
         description: "Chat client for your own model, server, or OpenRouter"
       - url: https://github.com/johnbean393/Sidekick
@@ -128,6 +132,8 @@ categories:
         description: "Asks a model from any app and keeps the chat in memory"
       - url: https://github.com/off-grid-ai/OGAD
         description: "Runs local models for chat, images, voice, and files"
+      - url: https://github.com/shiquda/SpotAsk
+        description: "Asks a model from a hotkey, or sends the selection to a chat"
       - url: https://github.com/SidhuK/WardenApp
         description: "Native AI chat client for your own API keys"
       - url: https://github.com/sozercan/ayna
@@ -373,6 +379,8 @@ categories:
             description: "Tracks token spend across coding agents"
           - url: https://github.com/hAcKlyc/MyAgents
             description: "Desktop workspace for AI agents, runtimes, and scheduled tasks"
+          - url: https://github.com/heronapp/hostflip
+            description: "Switches /etc/hosts profiles from the menu bar"
           - url: https://github.com/iHongRen/configEditor
             description: "Edits shell, Git, and other config files"
           - url: https://github.com/insidegui/AssetCatalogTinkerer
@@ -414,8 +422,12 @@ categories:
             description: "Runs Claude Code, Codex, and Antigravity beside a browser"
           - url: https://github.com/qiwei66/sesame
             description: "Finds files and answers that Claude Code and Codex made"
+          - url: https://github.com/QuentinCar0n/multiclaude
+            description: "Runs several Claude desktop accounts side by side"
           - url: https://github.com/sindresorhus/create-dmg
             description: "Builds a disk image for a Mac app"
+          - url: https://github.com/sorkila/tintpad
+            description: "Opens a terminal at a repo with a coding agent already running"
           - url: https://github.com/specialunderwear/Hosts.prefpane
           - url: https://github.com/kaunteya/MacSystemColors
           - url: https://github.com/sindresorhus/Pasteboard-Viewer
@@ -585,6 +597,8 @@ categories:
             description: "Browses files and searches names as you type"
       - name: File Sharing
         repos:
+          - url: https://github.com/dropper-devs/dropper
+            description: "Uploads a dropped file to Cloudflare R2 and copies the link"
           - url: https://github.com/grishka/NearDrop
             description: "Unofficial client for Google Quick Share"
           - url: https://github.com/ganeshrvel/openmtp
@@ -720,6 +734,8 @@ categories:
             description: "Downloads YouTube videos"
           - url: https://github.com/epaxpax/transmission-remote-gui
             description: "Controls a remote Transmission daemon"
+          - url: https://github.com/HolyMayhem/TorrServe-Silicon
+            description: "Adds a torrent, runs TorrServer, and opens it in a player"
           - url: https://github.com/ninxsoft/Mist
             description: "Downloads macOS installers and firmware"
           - url: https://github.com/pixel-point/media-downloader
@@ -807,6 +823,8 @@ categories:
             description: "Vibrates the trackpad when a Touch Bar key is tapped"
           - url: https://github.com/rashn/RuSwitcher
             description: "Fixes a wrong keyboard layout, including over Screen Sharing"
+          - url: https://github.com/reg2005/langSwitcher
+            description: "Converts selected text into the right keyboard layout"
           - url: https://github.com/sindresorhus/Actions
             description: "Adds extra actions to the Shortcuts app"
           - url: https://github.com/Wunderlandmedia/HotkeyClash
@@ -903,6 +921,8 @@ categories:
             description: "Looks up words and translates selected text"
           - url: https://github.com/igorkulman/iOSLocalizationEditor
             description: "Edit iOS and macOS translations side by side"
+          - url: https://github.com/wiltodelta/translate-like-me
+            description: "Dictates, rewrites, and translates text in place"
           - url: https://github.com/Xuanwo/cida
             description: "Translates and polishes text in any app"
           - url: https://github.com/hcmhcs/screenTranslate
@@ -936,6 +956,8 @@ categories:
             description: "Reads EPUB, PDF, DOCX, and web pages one word at a time"
       - name: Note-taking
         repos:
+          - url: https://github.com/bastian-js/dropnote
+            description: "Keeps notes and todos in the menu bar"
           - url: https://github.com/glushchenko/fsnotes
             description: "Takes Markdown notes on Mac and iPhone"
           - url: https://github.com/MacDownApp/macdown
@@ -1023,6 +1045,8 @@ categories:
             description: Offline keyboard-first vault for passwords and shell commands.
       - name: Password Managers
         repos:
+          - url: https://github.com/stanczykwyatt/copy-2fa
+            description: "Copies 2FA codes from Mail, Messages, and its own authenticator"
           - url: https://github.com/strongbox-password-safe/Strongbox
             description: "Opens KeePass and Password Safe databases"
           - url: https://github.com/MacPass/MacPass
@@ -1133,16 +1157,24 @@ categories:
             description: "Replaces the volume, brightness, and keyboard backlight HUDs"
           - url: https://github.com/amiantos/lifesaver
             description: "Screensaver of Conway's Game of Life"
+          - url: https://github.com/andyzasl/browserly
+            description: "Opens each link in the browser and profile a rule picks"
           - url: https://github.com/barseghyanartur/app-menu
             description: "Lists installed applications and opens one"
+          - url: https://github.com/Kelvanic/deckle
+            description: "Lays a paper-grain texture over the screen"
           - url: https://github.com/keycastr/keycastr
             description: "Shows keystrokes and clicks on the screen"
+          - url: https://github.com/KJeon10/BannerHither
+            description: "Moves notification banners to the display you are looking at"
           - url: https://github.com/nghialuong/Lidless
             description: "Keeps the Mac awake with the lid closed"
           - url: https://github.com/noahelhadedy/double-shot
             description: "Keeps the Mac awake with the lid closed while agents work"
           - url: https://github.com/pedrommcarrasco/Brooklyn
             description: Apple-inspired screensaver
+          - url: https://github.com/PerfectoWeb/Belay
+            description: "Keeps the Mac awake while coding agents work, then lets it sleep"
           - url: https://github.com/ReffWu/softfold
             description: "Folds the desktop away as the lid closes"
           - url: https://github.com/rewhex/better-launchpad
@@ -1180,6 +1212,10 @@ categories:
             description: "Desktop shell with its own dock, launcher, and dashboard"
           - url: https://github.com/TY-teo/StayAwake
             description: "Keeps the Mac awake for coding agents, including with the lid closed"
+          - url: https://github.com/Vladimir-Podgornyi/LidAwake
+            description: "Keeps the Mac awake with the lid closed and stops when hot"
+          - url: https://github.com/willyhay22/AutoDockDrive
+            description: "Adds external drives to the Dock while they are connected"
           - url: https://github.com/yueseqaz/SakuraWallpaper
             description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/Yvsleyen00941/Frostline
@@ -1411,14 +1447,10 @@ categories:
             description: "Hide menu-bar icons and show them in a panel below"
           - url: https://github.com/nsriram/KubeSwitch
             description: "MacOS Status Bar App to switch between kubernetes contexts"
-          - url: https://github.com/snap-sites/SoundMax
-            description: "Applies a 10-band equalizer to all system audio"
           - url: https://github.com/Notchly/Notchly
             description: "Puts music controls, battery, and Codex alerts in the notch"
           - url: https://github.com/validatedev/Clamper
             description: "Sets the spacing between menu bar icons"
-          - url: https://github.com/HolyMayhem/TorrServe-Silicon
-            description: "Adds a torrent, runs TorrServer, and opens it in a player"
           - url: https://github.com/theDanButuc/Claude-Usage-Monitor
             description: "Shows Claude.ai usage and when the limit resets"
           - url: https://github.com/Kwpolska/DisplayMenu
@@ -1437,32 +1469,22 @@ categories:
             description: "Shows the connection type, link quality, and IPv4 addresses"
           - url: https://github.com/lovach/Lunavect
             description: "Shows which Claude Code or Codex session is waiting, plus the limits"
-          - url: https://github.com/PerfectoWeb/Belay
-            description: "Keeps the Mac awake while coding agents work, then lets it sleep"
           - url: https://github.com/eyadhammouda/pookify
             description: "Shows Claude Code sessions in the notch, including ones that wait"
           - url: https://github.com/kelicheng/Simpo
             description: "A macOS menubar app to post status quickly"
-          - url: https://github.com/dropper-devs/dropper
-            description: "Uploads a dropped file to Cloudflare R2 and copies the link"
           - url: https://github.com/ivg-design/web-watcher
             description: "Watches open Safari pages for changes and notifies you"
           - url: https://github.com/stevemcqueenz/claude-notch-tracker
             description: "Shows Claude, Codex, and DeepSeek usage in the notch"
           - url: https://github.com/frostbar/frost
             description: "Hides rarely used menu bar icons on macOS 26 and 27"
-          - url: https://github.com/reg2005/langSwitcher
-            description: "Converts selected text into the right keyboard layout"
           - url: https://github.com/woofwoofinc/rktmachine
             description: "Menu bar macOS app for running rkt in a macOS hypervisor CoreOS"
-          - url: https://github.com/cyrus-cai/notchi
-            description: "Asks your own model from the notch and keeps the thread"
           - url: https://github.com/fikrikarim/repose
             description: "Break reminder for macOS that pauses during meetings"
           - url: https://github.com/niyamvora/ILoveNotch
             description: "Puts media, files, notes, and timers in the notch"
-          - url: https://github.com/Kelvanic/deckle
-            description: "Lays a paper-grain texture over the screen"
           - url: https://github.com/EvilIrving/light-stats
             description: "Shows a 0-100 health score from CPU, memory, and heat"
           - url: https://github.com/asafofer/perch
@@ -1471,48 +1493,30 @@ categories:
             description: "Claude Code usage limits in the MacBook notch, and workspaces for parallel"
           - url: https://github.com/erayendes/mimir
             description: "Shows Claude, Codex, and Antigravity limits and the reset time"
-          - url: https://github.com/Vladimir-Podgornyi/LidAwake
-            description: "Keeps the Mac awake with the lid closed and stops when hot"
-          - url: https://github.com/bastian-js/dropnote
-            description: "Keeps notes and todos in the menu bar"
           - url: https://github.com/owenzhao/DeepSeekStatus
             description: "Shows if DeepSeek pricing is peak or off-peak, plus the balance"
           - url: https://github.com/roypadina/LanGuard
             description: "Turns Wi-Fi off when Ethernet connects, and on when it unplugs"
-          - url: https://github.com/carloshpdoc/Harbofly
-            description: "Finds developer caches and build folders and can delete them"
           - url: https://github.com/jsattler/Pulse
             description: "A beautiful, yet simple service monitor that lives in your notch"
           - url: https://github.com/nikhilsh/PSIBar
             description: "A quickly hacked up PSI OS X status bar app"
-          - url: https://github.com/heronapp/hostflip
-            description: "Switches /etc/hosts profiles from the menu bar"
-          - url: https://github.com/Kernel-Hunter/boost
-            description: "Shows what uses memory, pauses idle apps, and finds large files"
           - url: https://github.com/TY-teo/ChargeWatching
             description: "ChargeWatch (repo: ChargeWatching) - free, open-source macOS"
           - url: https://github.com/egemertbalcik/Ledge
             description: "Puts now playing, a timer, and the next meeting in the notch"
-          - url: https://github.com/shiquda/SpotAsk
-            description: "Asks a model from a hotkey, or sends the selection to a chat"
           - url: https://github.com/alexiosus/WandelBar
             description: "Blurs, tints, and textures the menu bar background"
           - url: https://github.com/BySergiMM/OmniMac
             description: "Puts a notch, per-app volume, a clipboard, and cleanup in one menu"
           - url: https://github.com/yagizdo/standlock
             description: "Covers the screen with an exercise when a break is due"
-          - url: https://github.com/andyzasl/browserly
-            description: "Opens each link in the browser and profile a rule picks"
           - url: https://github.com/huangy7/MeowOut
             description: "Keeps a pixel pet, clipboard, memos, and 2FA codes in the menu bar"
           - url: https://github.com/inequitas/performancemonitor
             description: "Shows CPU, memory, network, disk, GPU, and battery"
           - url: https://github.com/letsur-dev/claude-peak
             description: "Shows Claude Max usage, with a flame that follows the burn"
-          - url: https://github.com/willyhay22/AutoDockDrive
-            description: "Adds external drives to the Dock while they are connected"
-          - url: https://github.com/wiltodelta/translate-like-me
-            description: "Dictates, rewrites, and translates text in place"
           - url: https://github.com/zorth64/KeyboardOverlay
             description: "Show a transparent keyboard over the screen"
           - url: https://github.com/CorvidLabs/MacNTop
@@ -1521,8 +1525,6 @@ categories:
             description: "Puts music, weather, a calendar, and files in the notch"
           - url: https://github.com/jaskirat1616/AirPoise
             description: "Nudges you to sit up and runs a shortcut from a head movement"
-          - url: https://github.com/sorkila/tintpad
-            description: "Opens a terminal at a repo with a coding agent already running"
           - url: https://github.com/suobset/hexa
             description: "macOS Menu Bar Programmer's Calculator"
           - url: https://github.com/TerrifiedBug/tickerbar
@@ -1539,16 +1541,10 @@ categories:
             description: "Covers every display when a meeting starts and offers Join"
           - url: https://github.com/1989v/muxbar
             description: "Native macOS menu bar app - tmux session manager, Keep Awake / closed-lid"
-          - url: https://github.com/KJeon10/BannerHither
-            description: "Moves notification banners to the display you are looking at"
           - url: https://github.com/Ljove02/AIT-AiTranscribe-MacOS
             description: "Offline macOS menu bar app for speech-to-text"
           - url: https://github.com/michalstrnadel/AgentBar
             description: "Approves agent prompts from the menu bar or the notch"
-          - url: https://github.com/MidZai/aman_disk
-            description: "Shows drive health, temperature, and read and write speed"
-          - url: https://github.com/stanczykwyatt/copy-2fa
-            description: "Copies 2FA codes from Mail, Messages, and its own authenticator"
           - url: https://github.com/davidpraznik/Konverter
             description: "macOS menu bar file converter and image optimizer. Shift-drag"
           - url: https://github.com/sarthak-SyntaxSamurai/FrogDrop
@@ -1567,14 +1563,10 @@ categories:
             description: "A lightweight macOS menu bar utility that surfaces"
           - url: https://github.com/hbourget/Octowatch
             description: "Effortless Github Actions monitoring, brought to the macOS menu"
-          - url: https://github.com/hunterphillips/realign
-            description: "Saves a window layout and restores it when a display connects"
           - url: https://github.com/kushalBanda/OpusBar
             description: "Menu-bar status for Claude Code and Codex sessions"
           - url: https://github.com/Photon94/NotchOTP
             description: "Native macOS TOTP authenticator: your two-factor codes in a panel"
-          - url: https://github.com/QuentinCar0n/multiclaude
-            description: "Runs several Claude desktop accounts side by side"
           - url: https://github.com/ruspg/markdown-quicklook
             description: "Quick Look preview for Markdown files on macOS + menu bar"
           - url: https://github.com/saihgupr/SmartClipboard
@@ -1795,6 +1787,8 @@ categories:
             description: "Boosts AWDL so game streams stutter less"
           - url: https://github.com/bysiber/cleardisk
             description: "Shows and deletes developer caches"
+          - url: https://github.com/carloshpdoc/Harbofly
+            description: "Finds developer caches and build folders and can delete them"
           - url: https://github.com/cypriennkeneng/depflush
             description: "Finds leftover Docker data, node_modules, and old IDE files"
           - url: https://github.com/designsbymuzeer/Bye-Mac-App
@@ -1813,6 +1807,8 @@ categories:
             description: "Shows app usage and storage, and can uninstall an app"
           - url: https://github.com/jithin-sabu/purge-app
             description: "Moves caches and leftover junk to the Trash"
+          - url: https://github.com/Kernel-Hunter/boost
+            description: "Shows what uses memory, pauses idle apps, and finds large files"
           - url: https://github.com/Lcharvol/MacSift
             description: "Groups files by app and moves them to the Trash"
           - url: https://github.com/lindegroup/autopkgr
@@ -1821,6 +1817,8 @@ categories:
             description: "Asks the user to install macOS updates, and can install them"
           - url: https://github.com/Macjutsu/super
             description: "Prompts for macOS updates and can enforce a deadline"
+          - url: https://github.com/MidZai/aman_disk
+            description: "Shows drive health, temperature, and read and write speed"
           - url: https://github.com/munki/macadmin-scripts
             description: "Mac admin scripts, some of them for Munki"
           - url: https://github.com/offyotto/Core-Monitor
@@ -2557,6 +2555,8 @@ categories:
     repos:
       - url: https://github.com/Celve/Peninsula
         description: "Switches windows from the notch and shows notifications"
+      - url: https://github.com/hunterphillips/realign
+        description: "Saves a window layout and restores it when a display connects"
       - url: https://github.com/nikitabobko/AeroSpace
       - url: https://github.com/lwouis/alt-tab-macos
       - url: https://github.com/ianyh/Amethyst
