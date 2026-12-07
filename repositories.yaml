@@ -281,22 +281,26 @@ categories:
       - name: Databases
         repos:
           - url: https://github.com/bdash-app/bdash
+            description: "Runs SQL queries and charts the results"
           - url: https://github.com/ChristianKienle/Core-Data-Editor
           - url: https://github.com/gcollazo/mongodbapp
+            description: "Runs MongoDB on the Mac"
           - url: https://github.com/PostgresApp/PostgresApp
+            description: "Runs PostgreSQL on the Mac"
           - url: https://github.com/Sequel-Ace/Sequel-Ace
+            description: "Manages MySQL and MariaDB databases"
           - url: https://github.com/cmushroom/redis-pro
-            description: Redis management app in SwiftUI
+            description: "Manages Redis databases"
           - url: https://github.com/sequelpro/sequelpro
             description: "MySQL/MariaDB database management for macOS"
           - url: https://github.com/TableProApp/TablePro
-            description: "Native database client for macOS, Linux, and iPad"
+            description: "Native database client for Mac, Linux, iPhone, and iPad"
           - url: https://github.com/jpadilla/redisapp
             description: "The easiest way to get started with Redis on the Mac"
           - url: https://github.com/midagedev/gadak
-            description: "Your Jira and Confluence, mirrored into one local SQLite file - macOS"
+            description: "Mirrors Jira and Confluence into a local SQLite file"
           - url: https://github.com/berry-apps/berrydb-desktop
-            description: "Mac database client for Postgres, MySQL, SQLite, and Redis"
+            description: "Database client for SQL, Redis, MongoDB, and search engines"
           - url: https://github.com/alpcanaydin/tusk
             description: "Keyboard-driven database client for macOS"
           - url: https://github.com/emanuele-em/cove
@@ -318,15 +322,16 @@ categories:
           - url: https://github.com/metedata/Remarc
             description: "Sends on-screen comments to a coding agent"
           - url: https://github.com/nuanu-ai/agent-payment-node
-            description: x402 payments for Apple Silicon agents, owner approves
+            description: "Lets an agent pay in USDC after the owner approves"
           - url: https://github.com/Ducksss/codex-profiles
-            description: Manage named Codex homes and separate ChatGPT windows
+            description: "Manages named Codex homes without copying tokens"
           - url: https://github.com/apoorvdarshan/browser-cookie-bridge
             description: "Move signed-in Chromium sessions to ChatGPT Codex"
           - url: https://github.com/isaced/CubicBezier
           - url: https://github.com/hschmidt/EnvPane
           - url: https://github.com/onmyway133/FinderGo
           - url: https://github.com/HexFiend/HexFiend
+            description: "Edits files in hexadecimal"
           - url: https://github.com/qiwei66/sesame
             description: "Finds files and answers that Claude Code and Codex made"
           - url: https://github.com/sindresorhus/create-dmg
@@ -334,12 +339,14 @@ categories:
           - url: https://github.com/specialunderwear/Hosts.prefpane
           - url: https://github.com/kaunteya/MacSystemColors
           - url: https://github.com/sindresorhus/Pasteboard-Viewer
+            description: "Shows the system pasteboards"
           - url: https://github.com/jkpang/PPRows
           - url: https://github.com/MarcoEidinger/SwiftPlantUML-Xcode-Extension
             description: Generate class diagrams from Swift
           - url: https://github.com/insidegui/WWDC
+            description: "Unofficial app for WWDC videos, notes, and the schedule"
           - url: https://github.com/intitni/CopilotForXcode
-            description: GitHub Copilot and ChatGPT for Xcode
+            description: "Xcode extension for Copilot, Codeium, and ChatGPT"
           - url: https://github.com/stoyan-stoyanov/wavefunction
             description: "Desktop coding agent for local models or your own keys"
           - url: https://github.com/taikun114/Mocolamma
@@ -347,64 +354,64 @@ categories:
           - url: https://github.com/tobymarks/esp32-ai-monitor
             description: "ESP32 desk display of AI assistant usage limits"
           - url: https://github.com/twostraws/ControlRoom
-            description: Control Xcode Simulator from macOS app
+            description: "Controls the iOS Simulator"
           - url: https://github.com/okwasniewski/MiniSim
-            description: Menu bar app for iOS and Android simulators
+            description: "Launches iOS and Android simulators from the menu bar"
           - url: https://github.com/ateymoori/oh-my-android
-            description: macOS panel for the Android Emulator and an MCP server
+            description: "Controls the Android Emulator and inspects layouts"
           - url: https://github.com/XcodesOrg/XcodesApp
-            description: Install and switch Xcode versions easily
+            description: "Installs and switches Xcode versions"
           - url: https://github.com/MarcoEidinger/XCSnippetsApp
           - url: https://github.com/github/CopilotForXcode
-            description: "AI coding assistant for Xcode"
+            description: "Official GitHub Copilot extension for Xcode"
           - url: https://github.com/noodlewerk/NWPusher
             description: "OS X and iOS application and framework to play with the Apple"
           - url: https://github.com/johnno1962/InjectionIII
-            description: "Re-write of Injection for Xcode in (mostly) Swift"
+            description: "Injects Swift changes into a running iOS app"
           - url: https://github.com/mmattozzi/cocoa-rest-client
             description: "A free, native Apple macOS app for testing HTTP/REST"
           - url: https://github.com/muxy-app/muxy
-            description: "Lightweight and Memory efficient terminal multiplexer"
+            description: "Multiplexes terminal sessions, with splits and remote sessions"
           - url: https://github.com/waylybaye/XcodeCleaner-SwiftUI
-            description: "Make Xcode Clean Again"
+            description: "Deletes leftover Xcode files to free disk space"
           - url: https://github.com/jeffhodnett/Unused
             description: "A Mac app for checking Xcode projects for unused resources"
           - url: https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation
-            description: "Deploy iOS builds to devices via Dropbox"
+            description: "Deploys iOS builds from Dropbox"
           - url: https://github.com/AgentiLoop/Agent
             description: "Mac AI agent that drives apps through Accessibility"
           - url: https://github.com/zqqf16/SYM
             description: "A crash log symbolicating Mac app |"
           - url: https://github.com/saihgupr/DMGMaker
-            description: "A premium macOS DMG creation tool with live-rendered SwiftUI"
+            description: "Designs disk images with a live preview"
           - url: https://github.com/jfarcand/mirroir-mcp
-            description: "Drive a real, stock iPhone (and any macOS app) from any MCP"
+            description: "Lets an agent tap and type on an iPhone through Mirroring"
           - url: https://github.com/Stmol/ssh-keys-manager-macos-app
-            description: "A native macOS app for managing SSH keys, editing"
+            description: "Manages SSH keys and the SSH config"
           - url: https://github.com/DigiDNA/ColorSet
             description: "macOS utility for managing custom interface colors"
           - url: https://github.com/nuance-dev/medio
-            description: "A minimal free macOS realtime diff checker app"
+            description: "Compares two texts and highlights differences as you type"
           - url: https://github.com/starcat-app/Starcat
-            description: "Turn GitHub stars into a searchable knowledge base"
+            description: "Searches the GitHub repositories you have starred"
           - url: https://github.com/bow-swift/nef-plugin
             description: "an Xcode extension to use nef features easily"
           - url: https://github.com/liamrosenfeld/Iconology
             description: "Import, edit, and export icons, including for Xcode"
           - url: https://github.com/AlexTkDev/MacOSCleaner
-            description: "Free zero-telemetry CleanMyMac alternative for macOS"
+            description: "Finds large files, duplicates, and developer caches"
           - url: https://github.com/e7711bbear/Localizations
             description: "macOS app that manages localizations of Xcode projects"
           - url: https://github.com/macmade/Notarize
             description: "Notarization status monitoring tool for macOS, supporting multiple"
           - url: https://github.com/britchie4/Loupe
-            description: "macOS accessibility inspector for AI-agent workflows. Hover"
+            description: "Sends a note about the control under the pointer to an agent"
           - url: https://github.com/denzam/SystemEQ-for-Mac
             description: "System-wide equalizer for macOS, with AutoEQ profiles"
           - url: https://github.com/e7711bbear/Assets
             description: "Manage project assets for Xcode and the web"
           - url: https://github.com/DreamOfXM/diskwise
-            description: "Free, open-source CleanMyMac alternative for macOS. Native SwiftUI"
+            description: "Moves caches and unused files to the Trash"
           - url: https://github.com/apoorvdarshan/coincide
             description: "Native macOS (AppKit) app for Claude Code, Codex, Cursor, Grok"
           - url: https://github.com/makalin/OpenAnyway
@@ -415,23 +422,25 @@ categories:
         repos:
           - url: https://github.com/Shikkic/gitbar
           - url: https://github.com/git-up/GitUp
-            description: The Git interface you have been missing
+            description: "Edits the Git graph, with undo and snapshots"
           - url: https://github.com/relagit/relagit
+            description: "Git client with a commit graph"
           - url: https://github.com/maoyama/Changes
+            description: "Git client that drafts commit messages with Apple Intelligence"
           - url: https://github.com/jamieweavis/streaker
-            description: GitHub contribution streak tracker for menu bar
+            description: "Tracks the GitHub contribution streak from the menu bar"
           - url: https://github.com/pieter/gitx
             description: "A gitk clone for OS X"
           - url: https://github.com/ptsochantaris/trailer
-            description: "Managing Pull Requests and Issues For GitHub & GitHub"
+            description: "Tracks pull requests and issues, including Enterprise"
           - url: https://github.com/Uncommon/Xit
-            description: "Mac OS X Git GUI"
+            description: "Git client rewritten from GitX"
           - url: https://github.com/gitx/gitx
-            description: "The best fork of the best lightweight, visual git client for macOS"
+            description: "Community-maintained native Git client"
           - url: https://github.com/yefga/Switzy
-            description: "Minimalism SSH, Git Profile Identity Management for macOS"
+            description: "Switches Git identities and SSH keys"
           - url: https://github.com/Commit-Plus/commit-plus
-            description: "The Git client macOS deserves. Commit+ is a fast, native Git"
+            description: "Compares revisions and applies selected hunks"
           - url: https://github.com/dufu1991/foldgit
             description: "Native Git client for repositories, diffs, and commits"
           - url: https://github.com/eonist/GitSync
@@ -441,13 +450,13 @@ categories:
           - url: https://github.com/marcinreliga/TeamStatus-for-GitHub
             description: "A macOS application for tracking code review process"
           - url: https://github.com/pungme/superagent-desktop
-            description: "Mac app for Claude Code and Codex, plus an iPhone app"
+            description: "Runs Claude Code, Codex, and Antigravity beside a browser"
           - url: https://github.com/maoyama/GitBlamePR
             description: "Show the pull request that last changed each line"
           - url: https://github.com/klein-t/teebe
-            description: "Native macOS git worktree manager and GUI. See every worktree in one"
+            description: "Shows Git worktrees and the agent edits in each one"
           - url: https://github.com/aka-kika/reshelf
-            description: "Catalog and clone the open-source repos you use, on your Mac"
+            description: "Catalogs and clones the repositories you use"
           - url: https://github.com/erik/github-notify
             description: "Simple MacOS app to alert you when you have unread GitHub"
           - url: https://github.com/mtgto/GPM
