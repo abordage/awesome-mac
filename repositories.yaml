@@ -1142,7 +1142,7 @@ categories:
           - url: https://github.com/jacklandrin/OnlySwitch
             description: "Puts dark mode, stay-awake, and other switches in one menu"
           - url: https://github.com/Celve/Peninsula
-            description: Dynamic Peninsula for window switching
+            description: "Switches windows from the notch and shows notifications"
           - url: https://github.com/emgeorrk/pulse
             description: Menu bar CPU, memory, temperature, network, disk, and battery
           - url: https://github.com/DamascenoRafael/reminders-menubar
@@ -1166,7 +1166,7 @@ categories:
           - url: https://github.com/kmikiy/SpotMenu
             description: "Controls Spotify and Apple Music from the menu bar"
           - url: https://github.com/aqua5230/usage
-            description: Claude Code and Codex quota with burn-rate in the menu bar
+            description: "Shows Claude Code, Codex, and Grok CLI quota and the reset time"
           - url: https://github.com/18565882223-beep/fieldhop-macos
             description: Local-first OTP relay from Messages or email to the correct field on macOS.
           - url: https://github.com/ateymoori/lyricglow
@@ -1202,9 +1202,9 @@ categories:
           - url: https://github.com/steipete/RepoBar
             description: "Shows GitHub CI, issues, and pull requests in the menu bar"
           - url: https://github.com/archagon/sensible-side-buttons
-            description: "A macOS menu bar app that enables system-wide"
+            description: "Uses a mouse's side buttons to go back and forward"
           - url: https://github.com/Planetable/Planet
-            description: "Build and host decentralized blogs and websites on your Mac"
+            description: "Publishes a blog over IPFS and follows sites by an Ethereum name"
           - url: https://github.com/alyssaxuu/later
             description: "Save all your Mac apps for later with one click"
           - url: https://github.com/codykrieger/gfxCardStatus
@@ -1212,113 +1212,113 @@ categories:
           - url: https://github.com/lingyired/status-trio
             description: "Wi-Fi, battery, and volume in one status icon"
           - url: https://github.com/tddworks/ClaudeBar
-            description: "A macOS menu bar application that monitors AI coding assistant"
+            description: "Shows Claude, Codex, Gemini, and Antigravity quota"
           - url: https://github.com/insidegui/PodcastMenu
             description: "Put Overcast on your Mac's menu bar"
           - url: https://github.com/Nightonke/Gitee
             description: "Gitee, OS X status bar application for Github"
           - url: https://github.com/FuJacob/cotabby
-            description: "Cotabby is local AI autocomplete for your entire Mac. Open source"
+            description: "Suggests the next words in any app, on the device"
           - url: https://github.com/fif7y/dimble
-            description: "A calm menu bar, done the native way. Hides the icons you don't need"
+            description: "Hides menu bar icons until they are needed"
           - url: https://github.com/colinvkim/Radix
-            description: "Modern, extremely fast macOS disk space analyzer"
+            description: "Shows where disk space went and can delete the chosen files"
           - url: https://github.com/realskyrin/capcap
-            description: "Menu-bar screenshots: double-tap Command to capture a region"
+            description: "Captures a screen region when Command is tapped twice"
           - url: https://github.com/nickustinov/itsyhome-macos
-            description: "A native macOS menu bar app for controlling your smart"
+            description: "Controls smart home devices from the menu bar"
           - url: https://github.com/Zesty0wl/mac-performance-monitor
-            description: "A diagnostic performance logging utility for macOS"
+            description: "Logs CPU, memory, GPU, battery from the menu bar"
           - url: https://github.com/notatestuser/ds4-control
-            description: "macOS menubar app for fast local DeepSeek V4.1, with 1M"
+            description: "Runs DeepSeek locally and can open it in a coding tool"
           - url: https://github.com/Mnpn/Azayaka
-            description: "Menu-bar recorder for the screen and system audio"
+            description: "Records the screen and system audio"
           - url: https://github.com/bysiber/cleardisk
-            description: "Free macOS menu bar app to visualize and clean developer caches"
+            description: "Shows and deletes developer caches"
           - url: https://github.com/insidegui/NoiseBuddy
             description: "Control the listening mode on your AirPods Pro in the Touch Bar"
           - url: https://github.com/nickustinov/itsytv-macos
-            description: "The missing Apple TV remote app for macOS"
+            description: "Controls an Apple TV from the Mac"
           - url: https://github.com/rana-gmbh/NetFluss
-            description: "A light-weight & open-source menubar app that shows current upload"
+            description: "Shows live upload and download rates, and can switch DNS"
           - url: https://github.com/jackson-storm/DynamicNotch
-            description: "Turn the MacBook notch into a living system surface"
+            description: "Shows media, downloads, AirDrop, and timers in the notch"
           - url: https://github.com/rafaelSwi/MenuBarUSB
-            description: "See connected USB devices in the macOS menu bar"
+            description: "Shows connected USB devices in the menu bar"
           - url: https://github.com/DenBeke/YouTube-Downloader-for-macOS
-            description: "Simple menu bar app to download YouTube movies"
+            description: "Downloads YouTube videos"
           - url: https://github.com/alvesjtiago/airpass
             description: "Airpass - status bar Mac app to overcome time constrained WiFi"
           - url: https://github.com/nielsmouthaan/ejectify-macos
-            description: "Unmount disks when the Mac sleeps, remount on wake"
+            description: "Unmounts external disks on sleep and remounts on wake"
           - url: https://github.com/r-thomson/Nightfall
             description: "A macOS menu bar utility for quickly toggling dark mode, written"
           - url: https://github.com/monuk7735/mew-notch
-            description: "Make the Notches on newer Macs Useful!"
+            description: "Shows brightness, volume, and power in the notch"
           - url: https://github.com/inderdhir/DatWeatherDoe
-            description: "Simple menu bar weather app for macOS"
+            description: "Shows the weather in the menu bar"
           - url: https://github.com/homielab/mountmate
-            description: "Mount and eject drives and network shares from the menu bar"
+            description: "Mounts and ejects drives and network shares"
           - url: https://github.com/franklioxygen/v2s
-            description: "Live bilingual subtitles for any Mac app, transcribed offline"
+            description: "Shows live bilingual subtitles for any app, on the device"
           - url: https://github.com/byrencheema/airstats
             description: "Menu-bar monitor for CPU, memory, GPU, and network"
           - url: https://github.com/lifedever/TaskTick
-            description: "Menu-bar app for scheduled tasks and cron scripts"
+            description: "Runs scheduled tasks and cron scripts"
           - url: https://github.com/mrkai77/DynamicNotchKit
-            description: "Seamlessly adapt your macOS app to the notch era"
+            description: "Swift package that draws panels in the MacBook notch"
           - url: https://github.com/AlexPerathoner/SlimHUD
-            description: "Replacement for MacOS' volume, brightness and keyboard"
+            description: "Replaces the volume, brightness, and keyboard backlight HUDs"
           - url: https://github.com/FrigadeHQ/yap
-            description: "Free, open source voice dictation for macOS. On-device transcription"
+            description: "Dictates with Apple's speech framework, on the device"
           - url: https://github.com/lifedever/health-tick-release
-            description: "HealthTick - macOS Menu Bar Sedentary Reminder Tool"
+            description: "Reminds you to move after you have been sitting"
           - url: https://github.com/saihgupr/GoogleDriveSync
-            description: "A native macOS menu bar app for seamless Google Drive syncing"
+            description: "Syncs folders with Google Drive"
           - url: https://github.com/turkenh/KubeContext
             description: "Menu Bar App for Managing Kubernetes Contexts on Mac"
           - url: https://github.com/f-is-h/Usage4Claude
-            description: "Claude and Codex usage limits in the macOS menu bar"
+            description: "Shows Claude and Codex limits, including 5-hour and weekly windows"
           - url: https://github.com/Bunn/PiStats
-            description: "macOS app to visualize Pi-hole information"
+            description: "Shows Pi-hole statistics"
           - url: https://github.com/ericjypark/codex-island
-            description: "CodexIsland - AI usage limits in your MacBook notch"
+            description: "Shows AI usage limits in the notch"
           - url: https://github.com/Mikeli7666/DuoBar
             description: "Battery, network, and volume in one macOS menu-bar icon"
           - url: https://github.com/Artzainnn/ClaudeUsageBar
-            description: "Track your Claude.ai usage right from your Mac menu bar"
+            description: "Shows Claude.ai usage in the menu bar"
           - url: https://github.com/amiantos/pibar
-            description: "PiBar for Pi-hole - Manage your Pi-hole(s) from your macOS menu bar!"
+            description: "Enables and disables Pi-hole from the menu bar"
           - url: https://github.com/sane-apps/SaneBar
-            description: "Privacy-first menu bar manager for macOS"
+            description: "Hides menu bar icons and can be driven by a script"
           - url: https://github.com/Yudaotor/lyrimuse
-            description: "Synced lyrics for Apple Music, Spotify, and YouTube Music"
+            description: "Shows synced lyrics for Apple Music, Spotify, and YouTube Music"
           - url: https://github.com/yonilevy/automute
             description: "A MacOS menu bar app that mutes the sound on headphones disconnect"
           - url: https://github.com/Aayush9029/petal
-            description: "Petal is a native macOS menu bar app for fast, local-first audio"
+            description: "Transcribes audio on the device"
           - url: https://github.com/ThijmenDam/BarTranslate
-            description: "Free menu-bar translator for macOS"
+            description: "Translates text from the menu bar"
           - url: https://github.com/Wunderlandmedia/HotkeyClash
-            description: "Find where your keyboard shortcuts clash"
+            description: "Finds keyboard shortcuts that clash"
           - url: https://github.com/nbolar/PlayStatus
-            description: "macOS app that allows the control of Spotify and AppleMusic/iTunes"
+            description: "Controls Spotify, Apple Music, and iTunes from the menu bar"
           - url: https://github.com/megootronic/Blink
-            description: "Menu-bar robot that watches your dev servers and simulators"
+            description: "Watches local dev servers and iOS simulators"
           - url: https://github.com/nghialuong/Lidless
-            description: "Keep the Mac running with the lid closed, for coding agents"
+            description: "Keeps the Mac awake with the lid closed"
           - url: https://github.com/nvzqz/Menubar-Colors
             description: "A macOS app for convenient access to the system color panel"
           - url: https://github.com/happy666End/MenuBarHider
             description: "Hide menu bar icons on macOS 27. Two separators, one click"
           - url: https://github.com/stevenselcuk/Pomosh-macOS
-            description: "Pomodoro timer in the macOS menu bar"
+            description: "Pomodoro timer in the menu bar, with iPhone and Watch"
           - url: https://github.com/jcranokc/app-monitor
-            description: "See app usage, storage, and what you can uninstall"
+            description: "Shows app usage and storage, and can uninstall an app"
           - url: https://github.com/st0012/cctop
-            description: "A keyboard-first menubar app to monitor and jump between AI coding"
+            description: "Lists AI coding sessions and jumps to one from the keyboard"
           - url: https://github.com/nanvon/cc-bar
-            description: "macOS AI Codex Claude Code Cursor Antigravity Token Native macOS menu"
+            description: "Shows Codex, Claude Code, Cursor, and Antigravity quota and token cost"
           - url: https://github.com/relikd/baRSS
             description: "Menu Bar RSS reader for macOS"
           - url: https://github.com/nobbbbby/Alertivity
@@ -1328,7 +1328,7 @@ categories:
           - url: https://github.com/marsmay/UsageBoard
             description: "macOS menu bar app for aggregating API usage quotas via plugin"
           - url: https://github.com/ljmng7/MacMix
-            description: "Menu-bar mixer with per-app volume, EQ, and multiple outputs"
+            description: "Sets per-app volume and EQ, and sends audio to more than one device"
           - url: https://github.com/tracebar-app/tracebar
             description: "an mtr-like traceroute utility that lives in your MacOS menubar"
           - url: https://github.com/sulemaanhamza/wisp
