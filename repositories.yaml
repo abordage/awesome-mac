@@ -56,6 +56,8 @@ categories:
         repos:
           - url: https://github.com/Aayush9029/petal
             description: "Transcribes audio on the device"
+          - url: https://github.com/Beingpax/VoiceInk
+            description: "Dictates on the device and can use the text on screen"
           - url: https://github.com/Berliner187/Golosok
             description: "Dictates into the focused app and transcribes media"
           - url: https://github.com/camguillory/Audio-Priority-Bar
@@ -76,8 +78,12 @@ categories:
             description: "Shows live bilingual subtitles for any app, on the device"
           - url: https://github.com/FrigadeHQ/yap
             description: "Dictates with Apple's speech framework, on the device"
+          - url: https://github.com/humanitas-labs/quill
+            description: "Records a call as two tracks and transcribes it on the device"
           - url: https://github.com/kdcokenny/OpenDictation
             description: "Dictates on the device and pastes the text"
+          - url: https://github.com/kyleneideck/BackgroundMusic
+            description: "Sets each app's volume and pauses music for other audio"
           - url: https://github.com/maddylaneeee/ShengJi
             description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/marswaveai/TypeNo
@@ -88,6 +94,8 @@ categories:
             description: "Applies a 10-band equalizer to all system audio"
           - url: https://github.com/sonor-studio/Sonor
             description: "Turns speech into text on the device"
+          - url: https://github.com/TypeWhisper/typewhisper-mac
+            description: "Dictates locally or in the cloud, then edits the text"
           - url: https://github.com/writingmate/aidictation
             description: Native voice-to-text with offline and cloud cleanup
           - url: https://github.com/GeiserX/akou
@@ -124,6 +132,8 @@ categories:
         description: "Opens ChatGPT, Claude, and other chats; the repo points to Utilix"
       - url: https://github.com/cyrus-cai/notchi
         description: "Asks your own model from the notch and keeps the thread"
+      - url: https://github.com/drumih/turbo-fieldfare
+        description: "Runs Gemma 4 on an 8 GB Mac by streaming experts from disk"
       - url: https://github.com/GigaDuckAI/conduck
         description: "Chat client for your own model, server, or OpenRouter"
       - url: https://github.com/johnbean393/Sidekick
@@ -132,6 +142,10 @@ categories:
         description: "Asks a model from any app and keeps the chat in memory"
       - url: https://github.com/off-grid-ai/OGAD
         description: "Runs local models for chat, images, voice, and files"
+      - url: https://github.com/osaurus-ai/osaurus
+        description: "Runs local or cloud agents and keeps their memory on the Mac"
+      - url: https://github.com/SaarthurR/atticus-mac
+        description: "Moves windows and reads the screen from a voice shortcut"
       - url: https://github.com/shiquda/SpotAsk
         description: "Asks a model from a hotkey, or sends the selection to a chat"
       - url: https://github.com/SidhuK/WardenApp
@@ -223,6 +237,8 @@ categories:
             description: "A macOS authorization plugin that helps MDM administrators"
           - url: https://github.com/cristibaluta/Imagin-Raw
             description: "Browses, rates, and organizes RAW photos"
+          - url: https://github.com/robbietilton/Compositor
+            description: "Edits images with layers, masks, and blend modes"
           - url: https://github.com/yuhua-chen/LayerX
             description: "An intuitive app to display transparent images on screen"
           - url: https://github.com/raphaelhanneken/icnscomposer
@@ -247,6 +263,8 @@ categories:
         repos:
           - url: https://github.com/aimen08/shotx
             description: "Takes screenshots, records the screen, and reads text in a region"
+          - url: https://github.com/amebalabs/TRex
+            description: "Copies text from a selected area of the screen"
           - url: https://github.com/lukebuild/LuxShot
             description: "Captures the screen and reads the text, from the menu bar"
           - url: https://github.com/Mnpn/Azayaka
@@ -373,6 +391,10 @@ categories:
             description: "Lists Docker containers on a Synology NAS and opens one"
           - url: https://github.com/cordwainersmith/Claudoscope
             description: "Shows live Claude Code and Cowork sessions"
+          - url: https://github.com/Dimillian/CodexSkillManager
+            description: "Browses and imports skills for Codex and Claude Code"
+          - url: https://github.com/dodo-reach/hermes-desktop
+            description: "Opens Hermes sessions and a terminal, locally or over SSH"
           - url: https://github.com/dotcomjack/grux
             description: "Local agent that snapshots files before a risky command"
           - url: https://github.com/Ender-Wang/Swifka
@@ -391,10 +413,14 @@ categories:
             description: "Edits shell, Git, and other config files"
           - url: https://github.com/insidegui/AssetCatalogTinkerer
             description: "Opens asset catalogs and extracts their images"
+          - url: https://github.com/jazzyalex/agent-sessions
+            description: "Searches local coding-agent transcripts and resumes one"
           - url: https://github.com/jedijashwa/pullmark
             description: "Reviews rendered Markdown diffs in GitHub pull requests"
           - url: https://github.com/kageroumado/rilmazafone
             description: "Designs and builds custom disk images"
+          - url: https://github.com/kean/Pulse
+            description: "Records an app's logs and URLSession traffic on Apple platforms"
           - url: https://github.com/LaurieWired/Malimite
             description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/megootronic/Blink
@@ -430,6 +456,10 @@ categories:
             description: "Finds files and answers that Claude Code and Codex made"
           - url: https://github.com/QuentinCar0n/multiclaude
             description: "Runs several Claude desktop accounts side by side"
+          - url: https://github.com/raullenchai/Rapid-MLX
+            description: "Serves local models to agents over OpenAI or Anthropic APIs"
+          - url: https://github.com/ryanstephen/lil-agents
+            description: "Opens Claude, Codex, Copilot, or Gemini from the Dock"
           - url: https://github.com/sindresorhus/create-dmg
             description: "Builds a disk image for a Mac app"
           - url: https://github.com/sorkila/tintpad
@@ -449,8 +479,12 @@ categories:
             description: "Desktop coding agent for local models or your own keys"
           - url: https://github.com/suobset/hexa
             description: "Converts hex, decimal, octal, and binary in the menu bar"
+          - url: https://github.com/sveinbjornt/Platypus
+            description: "Wraps a script as a Mac app, with a window, droplet, or menu"
           - url: https://github.com/taikun114/Mocolamma
             description: "Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS"
+          - url: https://github.com/thoughtbot/laptop
+            description: "Installs Homebrew, Git, and other tools for web and mobile work"
           - url: https://github.com/tobymarks/esp32-ai-monitor
             description: "ESP32 desk display of AI assistant usage limits"
           - url: https://github.com/twostraws/ControlRoom
@@ -480,6 +514,8 @@ categories:
             description: "Mac AI agent that drives apps through Accessibility"
           - url: https://github.com/yefga/Switzy
             description: "Switches Git identities and SSH keys"
+          - url: https://github.com/yqrashawn/GokuRakuJoudo
+            description: "Writes Karabiner rules in edn instead of a long JSON file"
           - url: https://github.com/Zesty0wl/mac-performance-monitor
             description: "Logs CPU, memory, GPU, battery from the menu bar"
           - url: https://github.com/zqqf16/SYM
@@ -583,6 +619,8 @@ categories:
             description: "Runs GitHub Actions jobs in ephemeral virtual machines"
           - url: https://github.com/Augani/dory
             description: "Runs Docker, Kubernetes, and Linux virtual machines on Apple Silicon"
+          - url: https://github.com/wouterdebie/davit
+            description: "Manages Apple's containers and a shell without calling the CLI"
   - name: File Management
     subcategories:
       - name: File Managers
@@ -613,14 +651,20 @@ categories:
             description: "Transfers files to and from an Android device"
           - url: https://github.com/saihgupr/GoogleDriveSync
             description: "Syncs folders with Google Drive"
+          - url: https://github.com/syncthing/syncthing-macos
+            description: "Syncs folders with Syncthing from a menu-bar app"
       - name: File Utilities
         repos:
+          - url: https://github.com/aonez/Keka
+            description: "Packs and unpacks archives, including encrypted ones"
           - url: https://github.com/Brkgng/ZapPDF
             description: "Merges, splits, and reorders PDF pages"
           - url: https://github.com/colinvkim/Radix
             description: "Shows where disk space went and can delete the chosen files"
           - url: https://github.com/davidpraznik/Konverter
             description: "Converts a dropped file, or prepares an image for the web"
+          - url: https://github.com/idawnlight/ShichiZip
+            description: "Browses 7-Zip archives and can preview a file before extracting"
           - url: https://github.com/kzaremski/apple-notes-exporter
             description: "Exports Apple Notes, including iCloud, keeping folders"
           - url: https://github.com/PDF-Archiver/PDF-Archiver
@@ -635,6 +679,8 @@ categories:
             description: "Views Markdown, JSON, PDF, images, and source together"
           - url: https://github.com/2ndalpha/gasmask
             description: "Hosts file manager for macOS"
+          - url: https://github.com/rsyncOSX/RsyncUI
+            description: "Runs saved rsync tasks from a window"
           - url: https://github.com/sarensw/MacPacker
             description: "Previews nested archives and extracts single files"
           - url: https://github.com/shenxianpeng/keelhaven
@@ -716,6 +762,8 @@ categories:
             description: "Auto-group and sort every Finder window"
   - name: Gaming
     repos:
+      - url: https://github.com/frankea/Whisky
+        description: "Runs Windows apps and games with Wine; a fork of the archived project"
       - url: https://github.com/OpenEmu/OpenEmu
         description: "Plays retro game ROMs"
       - url: https://github.com/PlayCover/PlayCover
@@ -1177,8 +1225,18 @@ categories:
             description: "Screensaver of Conway's Game of Life"
           - url: https://github.com/andyzasl/browserly
             description: "Opens each link in the browser and profile a rule picks"
+          - url: https://github.com/azooKey/azooKey-Desktop
+            description: "Japanese input that converts kana with a neural model"
           - url: https://github.com/barseghyanartur/app-menu
             description: "Lists installed applications and opens one"
+          - url: https://github.com/gbammc/Thor
+            description: "Opens a chosen app as soon as its shortcut is pressed"
+          - url: https://github.com/jipika/WaifuX
+            description: "Sets still or moving wallpapers and can replace app icons"
+          - url: https://github.com/JohnCoates/Aerial
+            description: "Apple TV aerial screensaver; this repo is the old .saver build"
+          - url: https://github.com/kamillobinski/thock
+            description: "Plays a sound for each keypress and can load a custom pack"
           - url: https://github.com/Kelvanic/deckle
             description: "Lays a paper-grain texture over the screen"
           - url: https://github.com/keycastr/keycastr
@@ -1189,6 +1247,8 @@ categories:
             description: "Keeps the Mac awake for a chosen time, and stops on a low battery"
           - url: https://github.com/MonitorControl/MonitorControl
             description: "Controls external display brightness and volume"
+          - url: https://github.com/newmarcel/KeepingYouAwake
+            description: "Keeps the Mac awake until it is turned off or a timer ends"
           - url: https://github.com/nghialuong/Lidless
             description: "Keeps the Mac awake with the lid closed"
           - url: https://github.com/noahelhadedy/double-shot
@@ -1197,17 +1257,27 @@ categories:
             description: "Switches each display's resolution from the menu bar"
           - url: https://github.com/pedrommcarrasco/Brooklyn
             description: Apple-inspired screensaver
+          - url: https://github.com/peetzweg/opendisplay
+            description: "Uses a phone, tablet, or another computer as an extra display"
           - url: https://github.com/PerfectoWeb/Belay
             description: "Keeps the Mac awake while coding agents work, then lets it sleep"
+          - url: https://github.com/pqrs-org/Karabiner-Elements
+            description: "Remaps keys and can turn one key into several actions"
           - url: https://github.com/ReffWu/softfold
             description: "Folds the desktop away as the lid closes"
           - url: https://github.com/rewhex/better-launchpad
             description: "Searchable, reorderable replacement for Launchpad"
+          - url: https://github.com/rime/squirrel
+            description: "Types with Rime, including Chinese and other input schemes"
           - url: https://github.com/rlxone/Equinox
             description: "Builds a solar or time-based dynamic wallpaper"
           - url: https://github.com/mangerlahn/Latest
             description: "Shows which installed apps have an update"
           - url: https://github.com/kaunteya/MacCacheCleaner
+          - url: https://github.com/RoversX/LaunchNext
+            description: "Replaces Launchpad on macOS 26, and is based on LaunchNow"
+          - url: https://github.com/runjuu/InputSourcePro
+            description: "Switches the keyboard layout for each app or site"
           - url: https://github.com/Rydersel/Candela
             description: "Tracks OLED wear and sets brightness on external monitors"
           - url: https://github.com/s3onghyun/bulchimbeon
@@ -1262,8 +1332,12 @@ categories:
             description: "Shows a transparent keyboard for the current layout"
       - name: Menu Bar
         repos:
+          - url: https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring
+            description: "Caps charge and can discharge"
           - url: https://github.com/chattymin/PokeTokenBar
             description: "Menu bar tracker that turns AI token spend into Pokemon"
+          - url: https://github.com/DanielStormApps/Fanny
+            description: "Shows fan speed and temperature, and never changes the fans"
           - url: https://github.com/glinford/dns-easy-switcher
             description: "Switches DNS providers from the menu bar"
           - url: https://github.com/jamieweavis/streaker
@@ -1272,6 +1346,8 @@ categories:
             description: "Menu bar toolkit for capture, windows, and idle app rules"
           - url: https://github.com/shanggqm/codexU
             description: "Shows Codex and Claude Code quota in the menu bar"
+          - url: https://github.com/tldev/dorso
+            description: "Blurs the screen when the camera or AirPods detect a slouch"
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Unified daily productivity heads-up display for macOS"
           - url: https://github.com/Mortennn/Dozer
@@ -1847,17 +1923,11 @@ categories:
             description: "Shows custom dialogs and collects user input"
           - url: https://github.com/tamia6/AppDuo
             description: Clones a macOS app with its own name, icon and data directory
-          - url: https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring
-            description: "Caps charge and can discharge"
           - url: https://github.com/ThatGuySam/doesitarm
             description: Apple Silicon app compatibility list
-          - url: https://github.com/kyleneideck/BackgroundMusic
-            description: "Sets each app's volume and pauses music for other audio"
           - url: https://github.com/zenangst/Gray
           - url: https://github.com/Chris911/iStats
           - url: https://github.com/brianmichel/Juice
-          - url: https://github.com/newmarcel/KeepingYouAwake
-            description: "Keeps the Mac awake until it is turned off or a timer ends"
           - url: https://github.com/apoorvdarshan/macbook-24x7-agents
             description: "Keep a MacBook running AI agents with the lid closed"
           - url: https://github.com/BigBerny/magicquit
@@ -1876,36 +1946,12 @@ categories:
             description: "Shows each process's open files, sockets, and pipes"
           - url: https://github.com/probablykasper/time-machine-inspector
           - url: https://github.com/KrauseFx/overkill-for-mac
-          - url: https://github.com/pqrs-org/Karabiner-Elements
-            description: "Remaps keys and can turn one key into several actions"
           - url: https://github.com/sanketk2020/MacSpaceCleaner
             description: Clean disk space by removing junk
           - url: https://github.com/appledragon/everythingByMdfind
           - url: https://github.com/Serpentiel/betterglobekey
-          - url: https://github.com/runjuu/InputSourcePro
-            description: "Switches the keyboard layout for each app or site"
           - url: https://github.com/zlopixatel/bzz
             description: Automatic keyboard layout switcher (RU↔EN), open-source replacement for Punto Switcher
-          - url: https://github.com/JohnCoates/Aerial
-            description: "Apple TV aerial screensaver; this repo is the old .saver build"
-          - url: https://github.com/robbietilton/Compositor
-            description: "Edits images with layers, masks, and blend modes"
-          - url: https://github.com/rgcr/m-cli
-            description: "Changes Wi-Fi, the Dock, battery, and other settings from the terminal"
-          - url: https://github.com/thoughtbot/laptop
-            description: "Installs Homebrew, Git, and other tools for web and mobile work"
-          - url: https://github.com/osaurus-ai/osaurus
-            description: "Runs local or cloud agents and keeps their memory on the Mac"
-          - url: https://github.com/aonez/Keka
-            description: "Packs and unpacks archives, including encrypted ones"
-          - url: https://github.com/kean/Pulse
-            description: "Records an app's logs and URLSession traffic on Apple platforms"
-          - url: https://github.com/drumih/turbo-fieldfare
-            description: "Runs Gemma 4 on an 8 GB Mac by streaming experts from disk"
-          - url: https://github.com/Beingpax/VoiceInk
-            description: "Dictates on the device and can use the text on screen"
-          - url: https://github.com/peetzweg/opendisplay
-            description: "Uses a phone, tablet, or another computer as an extra display"
           - url: https://github.com/tombonez/noTunes
             description: "A simple macOS application that will prevent iTunes or Apple Music"
           - url: https://github.com/SwiftyBeaver/SwiftyBeaver
@@ -1920,88 +1966,44 @@ categories:
             description: "Blocks sites until the timer ends, even after a restart"
           - url: https://github.com/f/textream
             description: "Teleprompter that highlights the script as you speak"
-          - url: https://github.com/raullenchai/Rapid-MLX
-            description: "Serves local models to agents over OpenAI or Anthropic APIs"
           - url: https://github.com/Dimillian/RedditOS
             description: "The product name is Curiosity, a SwiftUI Reddit client for macOS"
-          - url: https://github.com/syncthing/syncthing-macos
-            description: "Syncs folders with Syncthing from a menu-bar app"
-          - url: https://github.com/humanitas-labs/quill
-            description: "Records a call as two tracks and transcribes it on the device"
-          - url: https://github.com/sveinbjornt/Platypus
-            description: "Wraps a script as a Mac app, with a window, droplet, or menu"
           - url: https://github.com/Schlaubischlump/LocationSimulator
             description: "MacOS application to spoof / fake / mock your iOS"
-          - url: https://github.com/RoversX/LaunchNext
-            description: "Replaces Launchpad on macOS 26, and is based on LaunchNow"
           - url: https://github.com/steve228uk/YouTube-Music
             description: "musicalnote: A Mac app wrapper for music.youtube.com"
           - url: https://github.com/michaelvillar/timer-app
             description: "Sets a countdown by dragging and plays a sound at the end"
-          - url: https://github.com/tldev/dorso
-            description: "Blurs the screen when the camera or AirPods detect a slouch"
           - url: https://github.com/shaojiankui/SmartPush
             description: "SmartPush, iOS ,Mac OS APNS APP,iOS Push Notification Debug"
           - url: https://github.com/wzh4869/AppPorts
             description: "Moves apps and their data to another drive and leaves a launcher"
           - url: https://github.com/Pyroh/Fluor
             description: "Switch function-key behavior based on the active app"
-          - url: https://github.com/dodo-reach/hermes-desktop
-            description: "Opens Hermes sessions and a terminal, locally or over SSH"
-          - url: https://github.com/amebalabs/TRex
-            description: "Copies text from a selected area of the screen"
-          - url: https://github.com/TypeWhisper/typewhisper-mac
-            description: "Dictates locally or in the cloud, then edits the text"
           - url: https://github.com/lanayotech/vagrant-manager
             description: "Manage your vagrant machines in one place with Vagrant"
           - url: https://github.com/ddlmanus/MacOptimizer
             description: "Uninstalls apps, cleans caches, and shows CPU and memory"
           - url: https://github.com/dustinrue/ControlPlane
             description: "ControlPlane - context-sensitive computing for macOS"
-          - url: https://github.com/wouterdebie/davit
-            description: "Manages Apple's containers and a shell without calling the CLI"
-          - url: https://github.com/jipika/WaifuX
-            description: "Sets still or moving wallpapers and can replace app icons"
           - url: https://github.com/yingDev/Tickeys
             description: "Instant audio feedback for typing. macOS version. (Rust)"
           - url: https://github.com/hatashiro/kawa
             description: "A macOS input source switcher with user-defined shortcuts"
           - url: https://github.com/mhdhejazi/CoronaTracker
             description: "Coronavirus tracker app for iOS & macOS with maps & charts"
-          - url: https://github.com/rsyncOSX/RsyncUI
-            description: "Runs saved rsync tasks from a window"
           - url: https://github.com/deweller/switchaudio-osx
             description: "Change the audio source for Mac OS X from the command line"
-          - url: https://github.com/ryanstephen/lil-agents
-            description: "Opens Claude, Codex, Copilot, or Gemini from the Dock"
-          - url: https://github.com/yqrashawn/GokuRakuJoudo
-            description: "Writes Karabiner rules in edn instead of a long JSON file"
-          - url: https://github.com/DanielStormApps/Fanny
-            description: "Shows fan speed and temperature, and never changes the fans"
-          - url: https://github.com/Dimillian/CodexSkillManager
-            description: "Browses and imports skills for Codex and Claude Code"
-          - url: https://github.com/dmarcotte/easy-move-resize
-            description: "Moves or resizes a window by dragging with a modifier key"
-          - url: https://github.com/gbammc/Thor
-            description: "Opens a chosen app as soon as its shortcut is pressed"
           - url: https://github.com/attaswift/Attabench
             description: "Microbenchmarking app for Swift with nice log-log plots"
           - url: https://github.com/xiaogdgenuine/Doll
             description: "A mac app to help monitor your app badges!"
-          - url: https://github.com/frankea/Whisky
-            description: "Runs Windows apps and games with Wine; a fork of the archived project"
           - url: https://github.com/kennss/SiliconScope
             description: "Apple Silicon monitor for the ANE, media engine, and bandwidth"
-          - url: https://github.com/kamillobinski/thock
-            description: "Plays a sound for each keypress and can load a custom pack"
-          - url: https://github.com/idawnlight/ShichiZip
-            description: "Browses 7-Zip archives and can preview a file before extracting"
           - url: https://github.com/onmyway133/GifCapture
             description: "Gif capture app for macOS"
           - url: https://github.com/FuzzyIdeas/Cling
             description: "Instant fuzzy find any file on macOS"
-          - url: https://github.com/jazzyalex/agent-sessions
-            description: "Searches local coding-agent transcripts and resumes one"
           - url: https://github.com/kageroumado/phosphene
             description: "Video wallpapers for macOS, from your own videos or Wallpaper"
           - url: https://github.com/awaseem/foqos
@@ -2028,8 +2030,6 @@ categories:
             description: "Change app and folder icons, and restore them later"
           - url: https://github.com/Sanyam-G/switch
             description: "A keyboard-driven window switcher for macOS. Notarized. Free"
-          - url: https://github.com/SaarthurR/atticus-mac
-            description: "Moves windows and reads the screen from a voice shortcut"
           - url: https://github.com/n0shake/clocker
             description: "macOS app to plan and organize through timezones"
           - url: https://github.com/qunqin24/Pulse
@@ -2510,10 +2510,6 @@ categories:
             description: "Native macOS current-app window switcher for Cmd+grave window"
           - url: https://github.com/tw93/Mole
             description: "Cleans, uninstalls, and shows disk use on Mac, Windows, and Linux"
-          - url: https://github.com/rime/squirrel
-            description: "Types with Rime, including Chinese and other input schemes"
-          - url: https://github.com/azooKey/azooKey-Desktop
-            description: "Japanese input that converts kana with a neural model"
           - url: https://github.com/openvanilla/openvanilla
           - url: https://github.com/mtgto/macSKK
           - url: https://github.com/kiding/SokIM
@@ -2560,10 +2556,14 @@ categories:
         repos:
           - url: https://github.com/lihaoyun6/xHistory
             description: A powerful command line history manager
+          - url: https://github.com/rgcr/m-cli
+            description: "Changes Wi-Fi, the Dock, battery, and other settings from the terminal"
   - name: Window Management
     repos:
       - url: https://github.com/Celve/Peninsula
         description: "Switches windows from the notch and shows notifications"
+      - url: https://github.com/dmarcotte/easy-move-resize
+        description: "Moves or resizes a window by dragging with a modifier key"
       - url: https://github.com/hunterphillips/realign
         description: "Saves a window layout and restores it when a display connects"
       - url: https://github.com/nikitabobko/AeroSpace
