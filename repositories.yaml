@@ -54,12 +54,18 @@ categories:
             description: "Organizes audio samples from a folder"
       - name: Utilities
         repos:
+          - url: https://github.com/Berliner187/Golosok
+            description: "Dictates into the focused app and transcribes media"
+          - url: https://github.com/conrader/plainsay
+            description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/denzam/SystemEQ-for-Mac
             description: "System-wide equalizer for macOS, with AutoEQ profiles"
           - url: https://github.com/ExistentialAudio/BlackHole
             description: "Passes audio between apps with no added latency"
           - url: https://github.com/bitgapp/eqMac
             description: System-wide audio equalizer and mixer
+          - url: https://github.com/scaccogatto/nastro
+            description: "Records a call from the mic and system audio, then transcribes it"
           - url: https://github.com/writingmate/aidictation
             description: Native voice-to-text with offline and cloud cleanup
           - url: https://github.com/GeiserX/akou
@@ -253,6 +259,8 @@ categories:
         repos:
           - url: https://github.com/RockxyApp/Rockxy
             description: Native macOS HTTP debugging proxy
+          - url: https://github.com/teologov/ReqRes
+            description: "Captures HTTP traffic and lets an agent read it"
       - name: Code Editors
         repos:
           - url: https://github.com/AuroraEditor/AuroraEditor
@@ -313,10 +321,14 @@ categories:
             description: Desktop app for parallel agents and triggered multi-step workflows
           - url: https://github.com/BetaYao/seahelm
             description: "Runs coding agents, one Git worktree to a pane"
+          - url: https://github.com/dotcomjack/grux
+            description: "Local agent that snapshots files before a risky command"
           - url: https://github.com/Ender-Wang/Swifka
             description: "Read-only Kafka monitor"
           - url: https://github.com/gbrasil720/sorcerer
             description: "Simulates a community of AI agents around a what-if question"
+          - url: https://github.com/getagentseal/codeburn
+            description: "Tracks token spend across coding agents"
           - url: https://github.com/hAcKlyc/MyAgents
             description: "Desktop workspace for AI agents, runtimes, and scheduled tasks"
           - url: https://github.com/iHongRen/configEditor
@@ -337,6 +349,8 @@ categories:
             description: "Move signed-in Chromium sessions to ChatGPT Codex"
           - url: https://github.com/isaced/CubicBezier
           - url: https://github.com/hschmidt/EnvPane
+          - url: https://github.com/nvwalj/ai-memory-reader
+            description: "Browses memory files from Claude Code, Codex, and Cursor"
           - url: https://github.com/onmyway133/FinderGo
           - url: https://github.com/HexFiend/HexFiend
             description: "Edits files in hexadecimal"
@@ -495,6 +509,8 @@ categories:
     subcategories:
       - name: File Managers
         repos:
+          - url: https://github.com/andronasef/shark
+            description: "File manager with tabs, split panes, and a terminal"
           - url: https://github.com/benny-cz/FileCat
             description: "Multi-panel file manager (macOS 26+ on Apple silicon, preview)."
           - url: https://github.com/cristipufu/strata-files
@@ -573,8 +589,6 @@ categories:
             description: "Turns identical files into clones that share disk space"
           - url: https://github.com/funny-dog/FinderRight
             description: "Adds file actions, Quick Look, and screenshots to Finder"
-          - url: https://github.com/nvwalj/ai-memory-reader
-            description: "Browses memory files from Claude Code, Codex, and Cursor"
           - url: https://github.com/sane-apps/SaneClick
             description: "Adds ready-made actions to the Finder context menu"
           - url: https://github.com/gahntpo/CSVEditor
@@ -583,10 +597,6 @@ categories:
             description: "Adds a configurable submenu of file actions to Finder"
           - url: https://github.com/MR-TABATA/MrEditor
             description: "Opens huge text files and edits them in place"
-          - url: https://github.com/scaccogatto/nastro
-            description: "Records a call from the mic and system audio, then transcribes it"
-          - url: https://github.com/cypriennkeneng/depflush
-            description: "Finds leftover Docker data, node_modules, and old IDE files"
           - url: https://github.com/jonathanlotan/Swivel
             description: "Converts, crops, and compresses files from a radial menu"
           - url: https://github.com/sane-apps/SaneHosts
@@ -595,10 +605,6 @@ categories:
             description: "Free, open-source offline dictation and transcription for macOS"
           - url: https://github.com/bcourbage/unison-ui-mac
             description: "Native macOS GUI for the Unison File Synchronizer (Swift +"
-          - url: https://github.com/andronasef/shark
-            description: "File manager with tabs, split panes, and a terminal"
-          - url: https://github.com/Berliner187/Golosok
-            description: "Dictates into the focused app and transcribes media"
           - url: https://github.com/stealthdev-labs/disksage
             description: "Mac disk cleaner that shows what is safe to delete"
           - url: https://github.com/xw-meow/mie-iconner
@@ -624,10 +630,6 @@ categories:
         description: "Builds your Switch games into iPhone and iPad apps"
       - url: https://github.com/widelands/widelands
         description: "Real-time strategy game in the style of The Settlers II"
-      - url: https://github.com/burakgon/stop-stutter
-        description: "Boosts AWDL so game streams stutter less"
-      - url: https://github.com/amiantos/lifesaver
-        description: "Screensaver of Conway's Game of Life"
       - url: https://github.com/BCD1210/soju
         description: "Installs Windows game launchers under Wine and lists the games"
       - url: https://github.com/Dbhardwaj99/Quest-For-Duskara
@@ -646,34 +648,22 @@ categories:
             description: Local torrent streamer and downloader with a native engine and browser interface
           - url: https://github.com/ninxsoft/Mist
             description: "Downloads macOS installers and firmware"
-          - url: https://github.com/Sitoi/ClashBar
-            description: "Menu bar client for the mihomo proxy"
           - url: https://github.com/pixel-point/media-downloader
             description: "Downloads a video and trims it"
-          - url: https://github.com/grahampugh/erase-install
-            description: "Downloads a macOS installer, then erases or upgrades"
           - url: https://github.com/thsnkhn/harbor
             description: "Downloads links, magnets, and torrents"
-          - url: https://github.com/teologov/ReqRes
-            description: "Captures HTTP traffic and lets an agent read it"
           - url: https://github.com/Astrofrogger/pluck
             description: "Downloads with yt-dlp, including Spotify"
-          - url: https://github.com/GeiserX/VPN-Bypass
-            description: "Routes chosen domains around a VPN or through it"
           - url: https://github.com/Pjirlip/Pillager
             description: "macOs Video Downloader written in Swift and Obj.-C"
           - url: https://github.com/TheDynamicPunk/Convoy
             description: "Downloads files in segments and grabs them from the browser"
           - url: https://github.com/eliorpom-cmd/to-be-downloaded
             description: "Downloads a pasted link with yt-dlp, also from the phone"
-          - url: https://github.com/dotcomjack/grux
-            description: "Local agent that snapshots files before a risky command"
           - url: https://github.com/chenmozhe008/shandian-download
             description: "Downloads videos, cloud files, and magnet links"
           - url: https://github.com/jyps1090013-stack/MediaFetch
             description: "Downloads online videos"
-          - url: https://github.com/conrader/plainsay
-            description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/NongKnot/StayUp
             description: "Free, open-source Mac menu-bar Duck that keeps your Mac awake - local"
           - url: https://github.com/sameerbajaj/MacYT
@@ -688,8 +678,12 @@ categories:
             description: Native, local-first network intelligence for macOS
       - name: Proxy & VPN
         repos:
+          - url: https://github.com/GeiserX/VPN-Bypass
+            description: "Routes chosen domains around a VPN or through it"
           - url: https://github.com/shadowsocks/ShadowsocksX-NG
             description: "Shadowsocks proxy client"
+          - url: https://github.com/Sitoi/ClashBar
+            description: "Menu bar client for the mihomo proxy"
           - url: https://github.com/Tunnelblick/Tunnelblick
             description: "OpenVPN client for macOS"
       - name: Remote Access
@@ -703,18 +697,16 @@ categories:
 
       - name: Task Management
         repos:
-          - url: https://github.com/getagentseal/codeburn
-            description: "Tracks token spend across coding agents"
           - url: https://github.com/mtgto/GPM
             description: "Browses GitHub Project boards, up to 30 cards a column"
-          - url: https://github.com/shanggqm/codexU
-            description: "Shows Codex and Claude Code quota in the menu bar"
           - url: https://github.com/bitwize-ai/Logue
             description: "Keeps documents, tasks, and meeting notes on the Mac"
           - url: https://github.com/UmarSiddiqui/heymate
             description: "Talk about your screen and get spoken step-by-step guidance"
           - url: https://github.com/thamaraiselvam/TaskNxt
             description: "A free, native menu-bar-only to-do app for macOS - Now, Nxt, Ltr"
+          - url: https://github.com/WINBIGFOX/TimeScribe
+            description: "Tracks work hours, with no account"
       - name: Automation
         repos:
           - url: https://github.com/Hammerspoon/hammerspoon
@@ -734,10 +726,6 @@ categories:
           - url: https://github.com/asmvik/skhd
             description: "Runs hotkeys from a config file"
           - url: https://github.com/khrykin/StrategrDesktop
-          - url: https://github.com/WINBIGFOX/TimeScribe
-            description: "Tracks work hours, with no account"
-          - url: https://github.com/rewhex/better-launchpad
-            description: "Searchable, reorderable replacement for Launchpad"
       - name: Clipboard
         repos:
           - url: https://github.com/IvanMathy/Boop
@@ -750,8 +738,6 @@ categories:
             description: Native local-only clipboard history manager for macOS
           - url: https://github.com/nathan-poncet/whisk
             description: Clipboard manager with pins, search operators and rich previews
-          - url: https://github.com/abue-ammar/tinycast
-            description: "Launches applications"
           - url: https://github.com/nickustinov/itsypad-macos
             description: "A tiny, fast scratchpad and clipboard manager for Mac"
           - url: https://github.com/s1ntoneli/Copi
@@ -1076,10 +1062,16 @@ categories:
     subcategories:
       - name: Desktop & System
         repos:
+          - url: https://github.com/abue-ammar/tinycast
+            description: "Launches applications"
+          - url: https://github.com/amiantos/lifesaver
+            description: "Screensaver of Conway's Game of Life"
           - url: https://github.com/keycastr/keycastr
             description: "Shows keystrokes and clicks on the screen"
           - url: https://github.com/pedrommcarrasco/Brooklyn
             description: Apple-inspired screensaver
+          - url: https://github.com/rewhex/better-launchpad
+            description: "Searchable, reorderable replacement for Launchpad"
           - url: https://github.com/rlxone/Equinox
           - url: https://github.com/mangerlahn/Latest
             description: App update checker for macOS
@@ -1120,6 +1112,8 @@ categories:
             description: "Menu bar tracker that turns AI token spend into Pokemon"
           - url: https://github.com/jamieweavis/streaker
             description: "Tracks the GitHub contribution streak from the menu bar"
+          - url: https://github.com/shanggqm/codexU
+            description: "Shows Codex and Claude Code quota in the menu bar"
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Unified daily productivity heads-up display for macOS"
           - url: https://github.com/Mortennn/Dozer
@@ -1793,10 +1787,16 @@ categories:
             description: "Finds large files, duplicates, and developer caches"
           - url: https://github.com/autopkg/autopkg
             description: "Automates packaging and software distribution"
+          - url: https://github.com/burakgon/stop-stutter
+            description: "Boosts AWDL so game streams stutter less"
+          - url: https://github.com/cypriennkeneng/depflush
+            description: "Finds leftover Docker data, node_modules, and old IDE files"
           - url: https://github.com/DreamOfXM/diskwise
             description: "Moves caches and unused files to the Trash"
           - url: https://github.com/gostonx/uninstally
             description: "Removes an app and the files it leaves behind"
+          - url: https://github.com/grahampugh/erase-install
+            description: "Downloads a macOS installer, then erases or upgrades"
           - url: https://github.com/jithin-sabu/purge-app
             description: "Moves caches and leftover junk to the Trash"
           - url: https://github.com/Lcharvol/MacSift
