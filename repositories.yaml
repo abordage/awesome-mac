@@ -2344,11 +2344,11 @@ categories:
           - url: https://github.com/Swiftodon/Leviathan
             description: "Leviathan is an iOS and macOS client application for the Mastodon"
           - url: https://github.com/Slllava/gridfy
-            description: "Grid Calculator for Mac OS"
+            description: "Calculates column widths for a page layout"
           - url: https://github.com/kamjin3086/AppUninstaller
             description: "Uninstalls an app you drop on the window"
           - url: https://github.com/netsvetaev/Old-Launchpad
-            description: "Good Old Launchpad for MacOS 26 Tahoe"
+            description: "Brings back the Launchpad grid and its folders"
           - url: https://github.com/tryskilly/skilly
             description: "Talks you through the screen and points at it, through OpenAI"
           - url: https://github.com/cristibaluta/Localizable.strings
@@ -2368,7 +2368,7 @@ categories:
           - url: https://github.com/cursorvoice/cursor-voice
             description: "Drives the Mac by voice through the OpenAI Realtime API"
           - url: https://github.com/MindMacApp/MindMac
-            description: "Issue Tracker for elegant client for MacOS"
+            description: "Chats through your own API key, in the app or any text field"
           - url: https://github.com/jlong/TrelloApp
             description: "A simple unofficial wrapper application for Trello.com. No longer"
           - url: https://github.com/kaphacius/just-tags
@@ -2376,13 +2376,13 @@ categories:
           - url: https://github.com/Ryware/Headroom
             description: "Shows a treemap of the disk and can delete what you pick"
           - url: https://github.com/kshah00/zipper
-            description: "A simple, elegant and powerful archival tool for macOS"
+            description: "Packs zip and 7z archives, and can encrypt them"
           - url: https://github.com/mastro993/keyameleon
             description: "Automatic keyboard layout switcher for macOS"
           - url: https://github.com/MeowkingCP/QuotaDot
-            description: "Native macOS quota companion for Codex and Claude"
+            description: "Shows Codex and Claude quota from the menu bar"
           - url: https://github.com/nickustinov/typester-macos
-            description: "Dictate anywhere in macOS"
+            description: "Dictates into any app through your Soniox or Deepgram key"
           - url: https://github.com/luke-fairbanks/BatteryHog
             description: "A native macOS app that shows what's draining your battery"
           - url: https://github.com/albertofettucini/Engram
@@ -2528,35 +2528,35 @@ categories:
       - name: Emulators
         repos:
           - url: https://github.com/gnachman/iTerm2
-            description: Terminal emulator for macOS with many features
+            description: "Terminal with splits, tmux windows, and shell integration"
           - url: https://github.com/manaflow-ai/cmux
             description: "Ghostty terminal with vertical tabs and agent notifications"
           - url: https://github.com/Ji4n1ng/OpenInTerminal
-            description: "Finder Toolbar app for macOS to open the current directory"
+            description: "Opens the Finder selection in a terminal or an editor"
           - url: https://github.com/muxy-app/muxy
             description: "Multiplexes terminal sessions, with splits and remote sessions"
           - url: https://github.com/onevcat/Prowl
             description: "Runs coding agents side by side, on this Mac or over SSH"
           - url: https://github.com/yuuichieguchi/Calyx
-            description: "Ghostty-based terminal for running coding agents"
+            description: "Runs coding agents side by side and collects their approvals"
           - url: https://github.com/amanfromsolan/enso
-            description: "A friendly, native macOS terminal with workspaces, a command"
+            description: "Names each terminal tab by the process running in it"
           - url: https://github.com/AwalTerminal/Awal-terminal
-            description: "LLM-native terminal emulator for macOS - AI components"
+            description: "Runs coding agents in a terminal, with voice and a panel"
           - url: https://github.com/vestaterm/Vesta
-            description: "A native macOS terminal for running AI coding agents in parallel"
+            description: "Runs coding agents in parallel, on Ghostty, with a CLI"
           - url: https://github.com/snowztech/farol
-            description: "Native terminal for coding agents, built on libghostty"
+            description: "Shows which coding agent is working, finished, or waiting"
           - url: https://github.com/OpenFabrica/aster
-            description: "Terminal workspace with tabs, files, and previews"
+            description: "Runs agents and shells beside the project files"
           - url: https://github.com/achendev/FineTerm
             description: "Connection Manager and Input Enhancer for macOS Terminal"
           - url: https://github.com/novadeck-org/novadeck
-            description: "Runs Claude Code, Codex, Antigravity and opencode side by side"
+            description: "Runs Claude, Codex, OpenCode, and Pi in real terminals"
       - name: Shell Utilities
         repos:
           - url: https://github.com/lihaoyun6/xHistory
-            description: A powerful command line history manager
+            description: "Shows command history from your shells in the menu bar"
           - url: https://github.com/rgcr/m-cli
             description: "Changes Wi-Fi, the Dock, battery, and other settings from the terminal"
   - name: Window Management
@@ -2568,68 +2568,80 @@ categories:
       - url: https://github.com/hunterphillips/realign
         description: "Saves a window layout and restores it when a display connects"
       - url: https://github.com/nikitabobko/AeroSpace
+        description: "Tiles windows like i3, and switches workspaces without SIP"
       - url: https://github.com/lwouis/alt-tab-macos
+        description: "Shows every window, including several from the same app"
       - url: https://github.com/ianyh/Amethyst
+        description: "Tiles windows on its own, in the style of xmonad"
       - url: https://github.com/Sanyam-G/switch
         description: "Shows every window, including other Spaces, and filters by typing"
       - url: https://github.com/vaspike/DevSwitcher2
         description: "Switches windows inside an app and between apps"
       - url: https://github.com/XiCheng148/Dockit
+        description: "Docks a window on a screen edge and peeks it on hover"
       - url: https://github.com/finestructure/Hummingbird
       - url: https://github.com/FelixKratz/JankyBorders
+        description: "Draws a colored border on the focused window"
       - url: https://github.com/tumingke0/LayoutKeeper
         description: Restores window positions when an external display reconnects
       - url: https://github.com/MrKai77/Loop
+        description: "Places a window from a radial menu"
       - url: https://github.com/Geckos-Ink/MakeItHome
+        description: "Opens an area past the screen edge for apps and widgets"
       - url: https://github.com/rxhanson/Rectangle
-        description: Window management with shortcuts and snap
+        description: "Moves and resizes windows from the keyboard or by dragging"
       - url: https://github.com/fikovnik/ShiftIt
       - url: https://github.com/pablopunk/swiftshift
+        description: "Focuses a window and snaps it into a quadrant"
       - url: https://github.com/lihaoyun6/Topit
         description: Pin any window to the top of your screen
       - url: https://github.com/asmvik/yabai
+        description: "Tiles windows by binary space partitioning"
       - url: https://github.com/ejbills/DockDoor
+        description: "Previews a Dock app's windows, and switches among them"
       - url: https://github.com/kasper/phoenix
-        description: "A lightweight macOS window and app manager scriptable with JavaScript"
+        description: "Scripts windows and apps in JavaScript"
       - url: https://github.com/moonbai-studio/tungsten-edge
-        description: "A per-window taskbar for macOS"
+        description: "Puts every window on a taskbar, one click away"
       - url: https://github.com/mocki-toki/barik
-        description: "macOS menu bar replacement, with yabai and AeroSpace support"
+        description: "Replaces the menu bar and can show the yabai or AeroSpace space"
       - url: https://github.com/antonyshakirov/hop
         description: "Eighteen menu-bar tools in one Mac panel"
       - url: https://github.com/nshi/dimsum
-        description: "Minimalist active window highlighting mac app"
+        description: "Dims every window except the one in front"
       - url: https://github.com/mikusnuz/nudge
-        description: "A free, open-source macOS window manager. Magnet-compatible keyboard"
+        description: "Snaps windows from the keyboard or by dragging to an edge"
       - url: https://github.com/Seb-GRAF/StableBar
-        description: "A native, customizable menu bar for macOS, with themes, widgets"
+        description: "Replaces the menu bar with themes and widgets, without scripts"
       - url: https://github.com/xcv58/ShortcutCycle
         description: "Cycle apps by group, instantly"
       - url: https://github.com/zshnb/open-contexts
-        description: "Switches macOS windows with search, an app bar, and saved groups."
+        description: "Switches individual windows, with search and saved groups"
       - url: https://github.com/Yvsleyen00941/Veil
         description: "Freezes the whole screen except the one or two apps in use"
       - url: https://github.com/OmniNull/OmniWM
-        description: "Tiling window manager for Apple Silicon Macs"
+        description: "Tiles by scrolling or by dwindle, on Apple silicon"
       - url: https://github.com/acsandmann/rift
+        description: "Tiles windows, and keeps the layout responsive"
       - url: https://github.com/karinushka/paneru
+        description: "Tiles windows on a strip that scrolls, without resizing the rest"
 
   - name: Browsers
     repos:
       - url: https://github.com/driceroland/Search
-        description: "A small, fast WebKit browser for macOS, by Office Commun"
+        description: "Browses with WebKit, tabs, and a single address field"
       - url: https://github.com/arnoappenzeller/PiPifier
         description: "Put any HTML5 video in Picture in Picture from Safari"
       - url: https://github.com/achiya-automation/safari-mcp
-        description: "Native Safari browser automation for AI agents. 98 tools"
+        description: "Lets an agent drive the Safari you are signed into"
       - url: https://github.com/lifedever/TabFlick
         description: "Switches Chrome tabs by recent use, and searches them"
       - url: https://github.com/mstcvk/mc-download-manager
-        description: "Open-source macOS download manager: parallel-connection"
+        description: "Speeds up downloads and can grab a video from a page"
       - url: https://github.com/AlexPerathoner/Sessions
         description: "Safari extension to save your working sessions"
       - url: https://github.com/chentao1006/BrowSync
-        description: "BrowSync is a cross-browser routing and sync hub for macOS. It"
+        description: "Routes each link to a browser and syncs bookmarks locally"
       - url: https://github.com/nuance-dev/Web
         description: "Browses the web and can ask a local model about the page"
       - url: https://github.com/simple-login/mac-app
@@ -2637,12 +2649,14 @@ categories:
       - url: https://github.com/nicojan/Chorus
         description: "One window for web apps, with a separate session per account"
       - url: https://github.com/Alexays/Lilo
-        description: "A Mac browser on WebKit, not another Chromium, that still runs Chrome"
+        description: "Browses with WebKit, Chrome extensions, and a terminal tab"
       - url: https://github.com/dortanes/openspatial
         description: "Spatial audio for any headphones on Mac: 7.1 surround with head"
       - url: https://github.com/notnaki/vane
-        description: "Open-source native macOS browser with sidebar tabs, Spaces, Split View"
+        description: "Browses with sidebar tabs, spaces, and a split view"
       - url: https://github.com/ZigaoWang/zigzag
+        description: "Browses with WebKit, and keeps tabs in sidebar spaces"
       - url: https://github.com/antiwork/chromeless
         description: "Borderless browser for screenshots and fullscreen video"
       - url: https://github.com/athasdev/browser
+        description: "Browses with WebKit and can run Chrome extensions"
