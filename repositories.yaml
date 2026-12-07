@@ -1186,6 +1186,8 @@ categories:
             description: "Keeps notes and todos in the menu bar"
           - url: https://github.com/ezzy1630/Downright
             description: "Edits Markdown and previews it in Quick Look"
+          - url: https://github.com/madebyzan/knovum
+            description: "Notes workspace with on-device transcription, OCR and cited answers"
           - url: https://github.com/glushchenko/fsnotes
             description: "Takes Markdown notes on Mac and iPhone"
           - url: https://github.com/MacDownApp/macdown
