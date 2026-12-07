@@ -2460,10 +2460,10 @@ categories:
             description: "Runs packages and scripts at boot, login, or on demand"
           - url: https://github.com/leaperone/smctl
             description: "Sets fan curves, charge limits, and power policy"
+          - url: https://github.com/whereisdw/lid-check
+            description: "Checks if coding-agent requests were recorded while the Mac slept."
   - name: Terminal
     subcategories:
-          - url: https://github.com/whereisdw/lid-check
-            description: "Zero-dependency MIT Python CLI correlating macOS pmset sleep/DarkWake logs with local AI coding agent sessions."
       - name: Emulators
         repos:
           - url: https://github.com/gnachman/iTerm2
