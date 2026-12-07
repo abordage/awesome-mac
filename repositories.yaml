@@ -452,35 +452,37 @@ categories:
           - url: https://github.com/erik/github-notify
             description: "Simple MacOS app to alert you when you have unread GitHub"
           - url: https://github.com/mtgto/GPM
-            description: "Mac app for operating GitHub Projects"
+            description: "Browses GitHub Project boards, up to 30 cards a column"
           - url: https://github.com/BetaYao/seahelm
-            description: "A native macOS workspace for coding agents - every git worktree a row"
+            description: "Runs coding agents, one Git worktree to a pane"
       - name: Virtualization
         repos:
           - url: https://github.com/henrywang/Berthly
             description: "Builds images, runs machines, and reads logs for Apple containers"
           - url: https://github.com/lima-vm/lima
+            description: "Runs Linux virtual machines, mainly for containers"
           - url: https://github.com/utmapp/UTM
+            description: "Runs virtual machines on Mac and iOS"
           - url: https://github.com/insidegui/VirtualBuddy
-            description: macOS VM GUI for Apple Silicon
+            description: "Runs macOS virtual machines on Apple silicon"
           - url: https://github.com/MacHatter1/ContainerDesk
-            description: "Native SwiftUI workspace for Apple's container runtime."
+            description: "Browses Apple containers, with a terminal and local chat"
           - url: https://github.com/Lakr233/vphone-cli
-            description: "Run a virtual iPhone on an Apple Silicon Mac"
+            description: "Runs a virtual iPhone on Apple silicon"
           - url: https://github.com/tdeverx/contained-app
-            description: "A native macOS app for Apple's Container CLI"
+            description: "GUI for Apple's container CLI that previews each command"
           - url: https://github.com/us/mocker
-            description: "Docker-compatible container CLI built on Apple's Containerization"
+            description: "Runs Docker commands on Apple's container runtime"
           - url: https://github.com/swiftvm-app/swiftvm
-            description: "Native macOS app for running virtual machines"
+            description: "Runs virtual machines"
           - url: https://github.com/nico81/iContainer
-            description: "Native macOS app for Apple Container workloads"
+            description: "Manages Apple containers and explains logs on the Mac"
           - url: https://github.com/sembsa/ContainerDesktop
-            description: "Native macOS GUI for Apple's container CLI - Docker"
+            description: "Docker Desktop-style GUI for Apple's container CLI"
           - url: https://github.com/erdaltoprak/ContainerUtility
-            description: "A macOS app for the container CLI"
+            description: "Menu bar app for Apple containers, images, and volumes"
           - url: https://github.com/getgantry/gantry
-            description: "Manage local and remote Docker from a native Mac app"
+            description: "Manages local and remote Docker from a Mac app"
           - url: https://github.com/rayanparsa/vz
             description: "Declarative VM and network labs from one YAML file"
           - url: https://github.com/framna-dk/tartelet
@@ -496,40 +498,45 @@ categories:
           - url: https://github.com/raguay/ModalFileManager
             description: Vim-style modal file manager for macOS
           - url: https://github.com/mikekazakov/nimble-commander
+            description: "Dual-pane file manager"
       - name: File Sharing
         repos:
           - url: https://github.com/grishka/NearDrop
+            description: "Unofficial client for Google Quick Share"
           - url: https://github.com/ganeshrvel/openmtp
+            description: "Transfers files to and from an Android device"
       - name: File Utilities
         repos:
           - url: https://github.com/PDF-Archiver/PDF-Archiver
+            description: "Tags scanned documents and files them in an archive"
           - url: https://github.com/nohajc/anylinuxfs
-            description: Mount Linux filesystems on macOS via NFS
+            description: "Mounts Linux filesystems read-write through a small VM"
           - url: https://github.com/adileo/squirreldisk
-            description: Sunburst of what fills a Mac, a server, or cloud storage
+            description: "Shows disk, server, and cloud usage as a sunburst"
           - url: https://github.com/RobinNaumann/disko
+            description: "Shows how much space each folder and file uses"
           - url: https://github.com/NeoPanic/Glim
-            description: "macOS viewer for Markdown, PDF, images, JSON, CSV and source code"
+            description: "Views Markdown, JSON, PDF, images, and source together"
           - url: https://github.com/2ndalpha/gasmask
             description: "Hosts file manager for macOS"
           - url: https://github.com/insidegui/AssetCatalogTinkerer
-            description: "Open .car files and browse or extract their images"
+            description: "Opens asset catalogs and extracts their images"
           - url: https://github.com/jithin-sabu/purge-app
-            description: "Free up your Mac. Safely. A free, open-source native Mac app"
+            description: "Moves caches and leftover junk to the Trash"
           - url: https://github.com/sarensw/MacPacker
-            description: "Archive manager and 7zip replacement for macOS. Preview (nested)"
+            description: "Previews nested archives and extracts single files"
           - url: https://github.com/sozercan/OpenInCode
-            description: "macOS Finder toolbar app to open current folder in Visual Studio"
+            description: "Opens the current Finder folder in Visual Studio Code"
           - url: https://github.com/gostonx/uninstally
-            description: "Remove a Mac app and the files it leaves behind"
+            description: "Removes an app and the files it leaves behind"
           - url: https://github.com/zeusinsight/FinderSearch
-            description: "A native macOS file browser with fast fuzzy filename search"
+            description: "Browses files and searches names as you type"
           - url: https://github.com/shaojiankui/ProfilesManager
             description: "Apple iOS/macOS Provisioning Profiles"
           - url: https://github.com/jaywcjlove/rightmenu-master
-            description: "An exceptional Finder right-click menu enhancement tool"
+            description: "Adds file actions and folder shortcuts to Finder"
           - url: https://github.com/heyderekj/dinky
-            description: "Dinky makes files smaller"
+            description: "Compresses images, videos, and PDFs"
           - url: https://github.com/Mortennn/FiScript
             description: "Run your own scripts from the Finder context menu"
           - url: https://github.com/lexrus/SwiftyMenu
@@ -537,49 +544,49 @@ categories:
           - url: https://github.com/InjoyDeng/ResignTool
             description: "An app for macOS that can (re)sign apps and bundle them into ipa"
           - url: https://github.com/heyderekj/binky
-            description: "Binky sorts your files"
+            description: "Sorts a folder into typed folders and can watch it"
           - url: https://github.com/shgodoroja/APNGb
             description: "macOS app which assembles and disassembles animated png files"
           - url: https://github.com/alptugan/icns-creator
-            description: "create .icns files for Mac OS"
+            description: "Converts images into macOS icon files"
           - url: https://github.com/rana-gmbh/FileFluss
-            description: "Handle files easily across cloud storage providers and your local"
+            description: "Dual-pane file manager for local disks and cloud storage"
           - url: https://github.com/iHongRen/configEditor
-            description: "View and edit config files such as .zshrc and .gitconfig"
+            description: "Edits shell, Git, and other config files"
           - url: https://github.com/Lcharvol/MacSift
-            description: "Transparent macOS disk cleaner - groups files by app, moves to Trash"
+            description: "Groups files by app and moves them to the Trash"
           - url: https://github.com/AlexSergey/fresher
-            description: "Disk cleaner for developers, a danger level on every category"
+            description: "Cleans developer files and marks how risky each group is"
           - url: https://github.com/cristipufu/strata-files
-            description: "Keyboard-first file manager and Finder alternative"
+            description: "Browses files from the keyboard, with two panes"
           - url: https://github.com/ivg-design/SidebarFavorites
-            description: "Add folders to the Finder sidebar with custom icons"
+            description: "Adds folders to the Finder sidebar with custom icons"
           - url: https://github.com/Manan-Santoki/OpenShelf
-            description: "Drag a file, tap a key, and drop it on a wheel of actions"
+            description: "Drops a dragged file onto a wheel of actions"
           - url: https://github.com/RoadToDream/SzContext
             description: "Add context menu to macOS Finder"
           - url: https://github.com/powerwolf543/DuplicateFinder
             description: "Duplicate Finder is a macOS application that is written"
           - url: https://github.com/WizenPainter/shuffle
-            description: "Fast, open-source, GPU-rendered file manager for macOS. A Finder"
+            description: "File manager with a GPU-rendered view"
           - url: https://github.com/gergelysanta/PhotoMiner
             description: "Photo finder application for macOS"
           - url: https://github.com/phalladar/MacDirStat
             description: "Disk-usage map for macOS, in the style of WinDirStat"
           - url: https://github.com/KeplSiv/FolderForge
-            description: "Restyle macOS folders with presets, including subfolders"
+            description: "Restyles folders and their subfolders from presets"
           - url: https://github.com/ololx/quick-symlink
-            description: "Quick Symlink is a Finder extension, which allows to quickly"
+            description: "Creates a symlink for the Finder selection"
           - url: https://github.com/gentpan/LiteZip
-            description: "macOS ZIP / 7Z RAR Finder"
+            description: "Compresses to ZIP and 7z and opens RAR archives"
           - url: https://github.com/Himanshu-Sangshetti/twinfold
-            description: "Free disk space on your Mac without deleting anything"
+            description: "Turns identical files into clones that share disk space"
           - url: https://github.com/funny-dog/FinderRight
-            description: "macOS Finder Supercharge the macOS Finder right-click menu"
+            description: "Adds file actions, Quick Look, and screenshots to Finder"
           - url: https://github.com/nvwalj/ai-memory-reader
             description: "The native macOS & iOS app for browsing AI agent memory files"
           - url: https://github.com/sane-apps/SaneClick
-            description: "Finder context menu automation for macOS. Run scripts on selected"
+            description: "Adds ready-made actions to the Finder context menu"
           - url: https://github.com/gahntpo/CSVEditor
             description: "A SwiftUI sample that opens and edits CSV files"
           - url: https://github.com/Funnyrz/ClickMate
