@@ -116,8 +116,10 @@ macOS software and tools from the open-source community. This awesome list is au
 - Native voice-to-text with offline and cloud cleanup [writingmate/aidictation](https://github.com/writingmate/aidictation) ☆`139`
 - System-wide equalizer for macOS, with AutoEQ profiles [denzam/SystemEQ-for-Mac](https://github.com/denzam/SystemEQ-for-Mac) ☆`73`
 - Marker extraction tool for Final Cut Pro [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) ☆`71`
+- Dictates on Mac, Windows, and iPhone [xingbofeng/VoxFlow](https://github.com/xingbofeng/VoxFlow) ☆`48`
 - Records a call from the mic and system audio, then transcribes it [scaccogatto/nastro](https://github.com/scaccogatto/nastro) ☆`35`
 - Dictates into the focused app and transcribes media [Berliner187/Golosok](https://github.com/Berliner187/Golosok) ☆`32`
+- Transcribes mic, media, and system audio and burns subtitles [maddylaneeee/ShengJi](https://github.com/maddylaneeee/ShengJi) ☆`31`
 - Dictates at the cursor with an on-device model [conrader/plainsay](https://github.com/conrader/plainsay) ☆`27`
 - Call recorder with on-device transcription and speaker labels [GeiserX/akou](https://github.com/GeiserX/akou) ☆`26`
 ## AI Chat
@@ -328,6 +330,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Mounts Linux filesystems read-write through a small VM [nohajc/anylinuxfs](https://github.com/nohajc/anylinuxfs) ☆`1,712`
 - Previews nested archives and extracts single files [MacPacker/MacPacker](https://github.com/MacPacker/MacPacker) ☆`1,679`
 - Opens the current Finder folder in Visual Studio Code [sozercan/OpenInCode](https://github.com/sozercan/OpenInCode) ☆`920`
+- Exports Apple Notes, including iCloud, keeping folders [kzaremski/apple-notes-exporter](https://github.com/kzaremski/apple-notes-exporter) ☆`794`
 - Adds file actions and folder shortcuts to Finder [jaywcjlove/rightmenu-master](https://github.com/jaywcjlove/rightmenu-master) ☆`573`
 - Compresses images, videos, and PDFs [heyderekj/dinky](https://github.com/heyderekj/dinky) ☆`546`
 - Sorts a folder into typed folders and can watch it [heyderekj/binky](https://github.com/heyderekj/binky) ☆`389`
@@ -347,6 +350,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Adds a configurable submenu of file actions to Finder [Funnyrz/ClickMate](https://github.com/Funnyrz/ClickMate) ☆`46`
 - Opens huge text files and edits them in place [MR-TABATA/MrEditor](https://github.com/MR-TABATA/MrEditor) ☆`42`
 - Converts, crops, and compresses files from a radial menu [jonathanlotan/Swivel](https://github.com/jonathanlotan/Swivel) ☆`36`
+- Merges, splits, and reorders PDF pages [Brkgng/ZapPDF](https://github.com/Brkgng/ZapPDF) ☆`40`
 - Hosts-file manager to block ads and trackers [sane-apps/SaneHosts](https://github.com/sane-apps/SaneHosts) ☆`22`
 ## Gaming
 
@@ -405,75 +409,70 @@ macOS software and tools from the open-source community. This awesome list is au
 - Tunes the mouse and the trackpad separately [linearmouse/linearmouse](https://github.com/linearmouse/linearmouse) ☆`7,298`
 - Builds keyboard shortcuts that drive other apps [zenangst/KeyboardCowboy](https://github.com/zenangst/KeyboardCowboy) ☆`2,262`
 - Vibrates the trackpad when a Touch Bar key is tapped [niw/HapticKey](https://github.com/niw/HapticKey) ☆`1,667`
+- Fixes a wrong keyboard layout, including over Screen Sharing [rashn/RuSwitcher](https://github.com/rashn/RuSwitcher) ☆`398`
 
 <a id="productivity--clipboard"></a>
 **Clipboard**
 
 - Lightweight clipboard manager for macOS [p0deje/Maccy](https://github.com/p0deje/Maccy) ☆`22,593`
-- Clipboard extension app for macOS. [Clipy/Clipy](https://github.com/Clipy/Clipy) ☆`9,006`
+- Keeps clipboard history and saved snippets [Clipy/Clipy](https://github.com/Clipy/Clipy) ☆`9,006`
 - Clipboard history for macOS, with screenshots and local sync [One-Clip/OneClip](https://github.com/One-Clip/OneClip) ☆`553`
-- A tiny, fast scratchpad and clipboard manager for Mac [nickustinov/itsypad-macos](https://github.com/nickustinov/itsypad-macos) ☆`452`
-- Fix a wrong keyboard layout on macOS - Latin, Cyrillic and Hebrew [rashn/RuSwitcher](https://github.com/rashn/RuSwitcher) ☆`398`
-- A Secure Alternative to macOS Clipboard [s1ntoneli/Copi](https://github.com/s1ntoneli/Copi) ☆`423`
-- PasteMemo - A clipboard manager for macOS [lifedever/PasteMemo-app](https://github.com/lifedever/PasteMemo-app) ☆`323`
-- A minimalistic clipboard manager for macOS [saumsy/Macboard](https://github.com/saumsy/Macboard) ☆`220`
-- Native local-only clipboard history manager for macOS [hukdoesn/Nimclip](https://github.com/hukdoesn/Nimclip) ☆`78`
-- Pesto Clipboard - macOS Clipboard Manager [matthewpick/pesto-clipboard](https://github.com/matthewpick/pesto-clipboard) ☆`72`
-- Clipboard Manager for macOS [yarasaa/Clippy](https://github.com/yarasaa/Clippy) ☆`70`
-- A macOS voice, screenshot, clipboard, and coding-agent workbench [xingbofeng/VoxFlow](https://github.com/xingbofeng/VoxFlow) ☆`48`
-- All-in-one macOS menu-bar toolbox: smart screenshots & OCR, screen [misswell/MacPilot](https://github.com/misswell/MacPilot) ☆`42`
-- A lightweight, native macOS clipboard manager. One hotkey [weiykong/ClipHistory](https://github.com/weiykong/ClipHistory) ☆`39`
+- Scratchpad that also keeps clipboard history [nickustinov/itsypad-macos](https://github.com/nickustinov/itsypad-macos) ☆`452`
+- Clipboard that other apps cannot read [s1ntoneli/Copi](https://github.com/s1ntoneli/Copi) ☆`423`
+- Saves what you copy and pastes it into terminals or as files [lifedever/PasteMemo-app](https://github.com/lifedever/PasteMemo-app) ☆`323`
+- Searches clipboard history, including images and links [saumsy/Macboard](https://github.com/saumsy/Macboard) ☆`220`
+- Keeps clipboard history on the Mac and sends nothing out [hukdoesn/Nimclip](https://github.com/hukdoesn/Nimclip) ☆`78`
+- Menu bar clipboard history that can paste as plain text [matthewpick/pesto-clipboard](https://github.com/matthewpick/pesto-clipboard) ☆`72`
+- Clipboard history with local AI edits and screenshots [yarasaa/Clippy](https://github.com/yarasaa/Clippy) ☆`70`
+- Opens text and image clipboard history from one hotkey [weiykong/ClipHistory](https://github.com/weiykong/ClipHistory) ☆`39`
 - Clipboard manager with pins, search operators and rich previews [nathan-poncet/whisk](https://github.com/nathan-poncet/whisk) ☆`39`
-- Private clipboard manager for Mac and iPhone, with OCR and tags [koksalmehmet/yank](https://github.com/koksalmehmet/yank) ☆`33`
-- AI-powered text enhancement for macOS [dinoki-ai/tweaks](https://github.com/dinoki-ai/tweaks) ☆`58`
-- Clipboard history manager for macOS [wavever/Clipth](https://github.com/wavever/Clipth) ☆`29`
-- Mac app that masks private information in clipboard and replaces it [tseylerd/MaskThis](https://github.com/tseylerd/MaskThis) ☆`22`
-- Clipboard manager with sparkle of AI [michaelh03/ClipAi](https://github.com/michaelh03/ClipAi) ☆`23`
-- A beautiful (and useful) open source clipboard manager for macOS [jolleyDesign/clipfield](https://github.com/jolleyDesign/clipfield) ☆`27`
-- Batch Clipboard is a Mac app that let's you copy then paste [jpmhouston/Batch-Clipboard](https://github.com/jpmhouston/Batch-Clipboard) ☆`18`
+- Searches clipboard history on Mac and iPhone, with OCR and tags [koksalmehmet/yank](https://github.com/koksalmehmet/yank) ☆`33`
+- Rewrites copied text with a local model [dinoki-ai/tweaks](https://github.com/dinoki-ai/tweaks) ☆`58`
+- Clipboard history with OCR, tags, and optional encrypted sync [wavever/Clipth](https://github.com/wavever/Clipth) ☆`29`
+- Masks secrets on the clipboard; it fails on macOS 27 [tseylerd/MaskThis](https://github.com/tseylerd/MaskThis) ☆`22`
+- Sends a copied item to a model from the menu bar [michaelh03/ClipAi](https://github.com/michaelh03/ClipAi) ☆`23`
+- Clipboard history with pins, folders, and optional encryption [jolleyDesign/clipfield](https://github.com/jolleyDesign/clipfield) ☆`27`
+- Copies several items, then pastes them back in order [jpmhouston/Batch-Clipboard](https://github.com/jpmhouston/Batch-Clipboard) ☆`18`
 
 <a id="productivity--translation"></a>
 **Translation**
 
-- Dictionary and translator for macOS [tisfeng/Easydict](https://github.com/tisfeng/Easydict) ☆`15,529`
-- Mac Translate and polish text anywhere on your Mac [Xuanwo/cida](https://github.com/Xuanwo/cida) ☆`190`
-- Screen translation app for macOS - select any area, get instant [hcmhcs/screenTranslate](https://github.com/hcmhcs/screenTranslate) ☆`91`
-- Real-time system audio translation for macOS - translate [umutcetinkaya/live-translator](https://github.com/umutcetinkaya/live-translator) ☆`50`
-- Native local-first macOS speech-to-text, live captions, subtitle [maddylaneeee/ShengJi](https://github.com/maddylaneeee/ShengJi) ☆`31`
-- MacOS | Ultra-fast native in-place translator for macOS [linrol/swapr-trans](https://github.com/linrol/swapr-trans) ☆`21`
-- A(i)-text-select-translate - a tiny menu-bar translator for macOS [itaober/atst](https://github.com/itaober/atst) ☆`18`
+- Looks up words and translates selected text [tisfeng/Easydict](https://github.com/tisfeng/Easydict) ☆`15,529`
+- Translates and polishes text in any app [Xuanwo/cida](https://github.com/Xuanwo/cida) ☆`190`
+- Translates a selected area of the screen, on the device [hcmhcs/screenTranslate](https://github.com/hcmhcs/screenTranslate) ☆`91`
+- Translates live audio and speaks the translation [umutcetinkaya/live-translator](https://github.com/umutcetinkaya/live-translator) ☆`50`
+- Translates the selection in place and can replace it [linrol/swapr-trans](https://github.com/linrol/swapr-trans) ☆`21`
+- Translates selected text from the menu bar [itaober/atst](https://github.com/itaober/atst) ☆`18`
 ## Reading & Writing
 
 
 <a id="reading--writing--ebooks"></a>
 **Ebooks**
 
-- MacOS comic viewer [MaddTheSane/Simple-Comic](https://github.com/MaddTheSane/Simple-Comic) ☆`344`
-- A lightweight, fully local-first PDF toolkit for macOS/iPhone/iPad [Brkgng/ZapPDF](https://github.com/Brkgng/ZapPDF) ☆`40`
+- Reads comics, with selectable text; upstream is abandoned [MaddTheSane/Simple-Comic](https://github.com/MaddTheSane/Simple-Comic) ☆`344`
 - Reads math PDFs, links references, and checks derivations [fus3r/lemma](https://github.com/fus3r/lemma) ☆`17`
 
 <a id="reading--writing--note-taking"></a>
 **Note-taking**
 
-- Lightweight Markdown editor [tw93/MiaoYan](https://github.com/tw93/MiaoYan) ☆`8,874`
-- Fast Markdown note-taking app for Mac and iPhone [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) ☆`7,627`
-- Just like TextEdit on Mac but dedicated to Markdown [MarkEdit-app/MarkEdit](https://github.com/MarkEdit-app/MarkEdit) ☆`6,071`
-- Notational Velocity: modeless, mouseless Mac OS X note-taking application [scrod/nv](https://github.com/scrod/nv) ☆`2,131`
-- Markdown editor for Mac, iOS and iPadOS [Shpigford/clearly](https://github.com/Shpigford/clearly) ☆`1,220`
-- MacOS app written in Swift that bulk exports Apple [kzaremski/apple-notes-exporter](https://github.com/kzaremski/apple-notes-exporter) ☆`794`
-- Sticky notes that live at the edge of your screen. Native macOS, SwiftUI [aimen08/noty](https://github.com/aimen08/noty) ☆`532`
-- Native editor for code and Markdown on Apple platforms [h3pdesign/Neon-Vision-Editor](https://github.com/h3pdesign/Neon-Vision-Editor) ☆`472`
-- Local-first macOS study app with FSRS review, decks, study [JuliusBrussee/revu-swift](https://github.com/JuliusBrussee/revu-swift) ☆`391`
-- A native macOS side-panel Markdown notes app. Always one edge away [Ender-Wang/EdgeMark](https://github.com/Ender-Wang/EdgeMark) ☆`298`
-- A native, lightweight macOS markdown editor with inline live preview [I7T5/Edmund](https://github.com/I7T5/Edmund) ☆`279`
-- Meeting notes for Mac, transcribed on device, with no bot [juinwei7/Shiyin](https://github.com/juinwei7/Shiyin) ☆`216`
+- Markdown notebook for Mac, iPhone, and iPad [tw93/MiaoYan](https://github.com/tw93/MiaoYan) ☆`8,874`
+- Takes Markdown notes on Mac and iPhone [glushchenko/fsnotes](https://github.com/glushchenko/fsnotes) ☆`7,627`
+- Edits Markdown the way TextEdit edits plain text [MarkEdit-app/MarkEdit](https://github.com/MarkEdit-app/MarkEdit) ☆`6,071`
+- Takes notes from the keyboard, with no modes [scrod/nv](https://github.com/scrod/nv) ☆`2,131`
+- Edits Markdown with highlighting and a preview [Shpigford/clearly](https://github.com/Shpigford/clearly) ☆`1,220`
+- Fans sticky notes out from the screen edge [aimen08/noty](https://github.com/aimen08/noty) ☆`532`
+- Edits notes, Markdown, and code, including on Vision Pro [h3pdesign/Neon-Vision-Editor](https://github.com/h3pdesign/Neon-Vision-Editor) ☆`472`
+- Reviews flashcards with FSRS, plus decks and exams [JuliusBrussee/revu-swift](https://github.com/JuliusBrussee/revu-swift) ☆`391`
+- Keeps Markdown notes in a side panel [Ender-Wang/EdgeMark](https://github.com/Ender-Wang/EdgeMark) ☆`298`
+- Edits Markdown with the preview in the same view [I7T5/Edmund](https://github.com/I7T5/Edmund) ☆`279`
+- Records Zoom, Meet, and Teams on the Mac and transcribes them there [juinwei7/Shiyin](https://github.com/juinwei7/Shiyin) ☆`216`
 - Markdown reader that follows saves and stores comments in the file [migsilva89/imark](https://github.com/migsilva89/imark) ☆`143`
 - Reads Markdown with a file tree and a rendered preview [davidhoo/MarkdownReader](https://github.com/davidhoo/MarkdownReader) ☆`141`
-- The free, open-source meeting-notes app for your Mac - offline [ariso-ai/oats](https://github.com/ariso-ai/oats) ☆`111`
-- Capture pages, notes, and images, then search them locally [jamiedavenport/capd](https://github.com/jamiedavenport/capd) ☆`92`
-- Zettel - Quick Notes for iOS/macOS [AlexW00/Zettel](https://github.com/AlexW00/Zettel) ☆`70`
-- Native macOS outliner for local notes and Markdown [alkalim/Knopo](https://github.com/alkalim/Knopo) ☆`53`
-- AI / /Zoom Local-first AI meeting notes for Mac: on-device [tancheng33/tingo](https://github.com/tancheng33/tingo) ☆`51`
+- Writes meeting notes from a transcript, on the Mac or in the cloud [ariso-ai/oats](https://github.com/ariso-ai/oats) ☆`111`
+- Captures pages, notes, and images, then searches them locally [jamiedavenport/capd](https://github.com/jamiedavenport/capd) ☆`92`
+- Edits one local Markdown note at a time, on iPhone and Mac [AlexW00/Zettel](https://github.com/AlexW00/Zettel) ☆`70`
+- Outlines notes locally and stores them as Markdown [alkalim/Knopo](https://github.com/alkalim/Knopo) ☆`53`
+- Writes meeting minutes on the device, each line linked to the audio [tancheng33/tingo](https://github.com/tancheng33/tingo) ☆`51`
 - Notes that ChatGPT, Claude, and Codex can read and edit [pinto-notes/pinto-notes](https://github.com/pinto-notes/pinto-notes) ☆`45`
 - Speed reader for EPUB, PDF, DOCX, and web articles [Zer0codestuff/Rapid-Reader](https://github.com/Zer0codestuff/Rapid-Reader) ☆`42`
 - MacOS Markdown 20 .md [gentpan/LiteMD](https://github.com/gentpan/LiteMD) ☆`29`
@@ -673,8 +672,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Close the lid, and your MacBook desktop folds away softly. Follows [ReffWu/softfold](https://github.com/ReffWu/softfold) ☆`114`
 - Menu-bar app to monitor and control Pi-hole [pedrovieira/Holeberry](https://github.com/pedrovieira/Holeberry) ☆`110`
 - MacOS menu bar widget showing Claude Code & Codex [dennykim123/claude-codex-battery](https://github.com/dennykim123/claude-codex-battery) ☆`104`
-- Menu-bar reminders and one-click updates for Homebrew [ihazgithub/TopOff](https://github.com/ihazgithub/TopOff) ☆`104`
 - A light-weight macOS system wide app for trackpad haptics [Mason363/Tactile](https://github.com/Mason363/Tactile) ☆`103`
+- Menu-bar reminders and one-click updates for Homebrew [ihazgithub/TopOff](https://github.com/ihazgithub/TopOff) ☆`104`
 - Free macOS menu-bar app for astrophotography: finds tonight's [rsutcliffe/nightwatch](https://github.com/rsutcliffe/nightwatch) ☆`99`
 - Menu bar volume mixer for macOS: per-app volume, one-click audio [pantafive/fader](https://github.com/pantafive/fader) ☆`95`
 - MacOS menu bar app to monitor your Claude AI usage in real-time [Lcharvol/Claude-God](https://github.com/Lcharvol/Claude-God) ☆`92`
@@ -709,9 +708,10 @@ macOS software and tools from the open-source community. This awesome list is au
 - Free menu-bar manager for macOS 26 and 27 [frostbar/frost](https://github.com/frostbar/frost) ☆`44`
 - AI usage limits shown in the Mac notch [stevemcqueenz/claude-notch-tracker](https://github.com/stevemcqueenz/claude-notch-tracker) ☆`42`
 - Replace the Wi-Fi icon with a status you choose [bornexplorer/OnlineIndicator](https://github.com/bornexplorer/OnlineIndicator) ☆`63`
-- A native macOS menu bar app that shows your Claude.ai [theDanButuc/Claude-Usage-Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) ☆`56`
 - Free 10-band system equalizer for macOS [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
+- A native macOS menu bar app that shows your Claude.ai [theDanButuc/Claude-Usage-Monitor](https://github.com/theDanButuc/Claude-Usage-Monitor) ☆`56`
 - Keeps your Mac awake while your AI agents work. Built-in detection [PerfectoWeb/Belay](https://github.com/PerfectoWeb/Belay) ☆`42`
+- Menu bar toolkit for capture, windows, and idle app rules [misswell/MacPilot](https://github.com/misswell/MacPilot) ☆`42`
 - A MacOS Menu Bar utility to display rich network informations [FI-153/QuickNetStats](https://github.com/FI-153/QuickNetStats) ☆`41`
 - Keep your Mac working with the lid closed [Vladimir-Podgornyi/LidAwake](https://github.com/Vladimir-Podgornyi/LidAwake) ☆`39`
 - Your personal AI, 100% in your control. Born in the Mac notch - now [cyrus-cai/notchi](https://github.com/cyrus-cai/notchi) ☆`40`
@@ -735,8 +735,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Notch indicator for Claude Code, in the style of Dynamic Island [eyadhammouda/pookify](https://github.com/eyadhammouda/pookify) ☆`40`
 - Drop a file on your Mac's menu bar, get a beautiful share page [dropper-devs/dropper](https://github.com/dropper-devs/dropper) ☆`39`
 - Mac menu-bar app: AirPods posture coaching and head-gesture [jaskirat1616/AirPoise](https://github.com/jaskirat1616/AirPoise) ☆`25`
-- Native macOS hosts switcher - flip /etc/hosts profiles from the menu [heronapp/hostflip](https://github.com/heronapp/hostflip) ☆`25`
 - One hotkey to ask any AI on Mac. Open-source menu bar assistant: press [shiquda/SpotAsk](https://github.com/shiquda/SpotAsk) ☆`25`
+- Native macOS hosts switcher - flip /etc/hosts profiles from the menu [heronapp/hostflip](https://github.com/heronapp/hostflip) ☆`25`
 - Menu-bar utilities: notch, volume, clipboard, and cleanup [BySergiMM/OmniMac](https://github.com/BySergiMM/OmniMac) ☆`25`
 - Blur, tint, and texture for the macOS Tahoe menu bar [alexiosus/WandelBar](https://github.com/alexiosus/WandelBar) ☆`24`
 - Free, open-source full-screen meeting reminder for macOS. Menu [theshiver/slapss-app](https://github.com/theshiver/slapss-app) ☆`22`
@@ -1141,7 +1141,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Automates the desktop with Lua [Hammerspoon/hammerspoon](https://github.com/Hammerspoon/hammerspoon) ☆`16,527`
 1. Automatic tiling window manager for macOS à la xmonad. [ianyh/Amethyst](https://github.com/ianyh/Amethyst) ☆`16,355`
 1. Ultra-light utility to hide menu bar icons [consolelabs/hidden](https://github.com/consolelabs/hidden) ☆`15,734`
-1. Dictionary and translator for macOS [tisfeng/Easydict](https://github.com/tisfeng/Easydict) ☆`15,529`
+1. Looks up words and translates selected text [tisfeng/Easydict](https://github.com/tisfeng/Easydict) ☆`15,529`
 1. Free and fair-code mac app cleaner [alienator88/Pearcleaner](https://github.com/alienator88/Pearcleaner) ☆`15,236`
 1. Shows keystrokes and clicks on the screen [keycastr/keycastr](https://github.com/keycastr/keycastr) ☆`15,223`
 1. LuLu is the free open-source macOS firewall [objective-see/LuLu](https://github.com/objective-see/LuLu) ☆`13,786`
