@@ -1016,25 +1016,25 @@ categories:
           - url: https://github.com/thousandflowers/Raccoon
             description: "Audits Macs, reports the system, and runs checks over SSH"
           - url: https://github.com/djadmin/fort
-            description: "Audit and fix your Mac's security in one command. No agent, no signup"
+            description: "Runs security checks, fixes what it can, and writes a report"
           - url: https://github.com/Lorenzo-Coslado/macos-faceid
             description: "Unlocks sudo with your face, on the device"
           - url: https://github.com/lukebuild/LuxShot
-            description: "Minimalist OCR for macOS, open source and on device"
+            description: "Captures the screen and reads the text, from the menu bar"
           - url: https://github.com/rodionovd/task_vaccine
             description: "Yet another code injection library for macOS"
           - url: https://github.com/craigjbass/clearancekit
-            description: "Block file access per process on macOS"
+            description: "Blocks file access for chosen processes"
           - url: https://github.com/openscanner/XGuardian
             description: "Security Scanner for OSX"
           - url: https://github.com/sonor-studio/Sonor
-            description: "Privacy-first, on-device voice intelligence for macOS"
+            description: "Turns speech into text on the device"
           - url: https://github.com/sane-apps/SaneClip
             description: "Local clipboard history, snippets, and smart paste"
           - url: https://github.com/olivierzol/fob
-            description: "SSH keys in the Secure Enclave, unlocked with one touch"
+            description: "Keeps SSH keys in the Secure Enclave and opens them with a touch"
           - url: https://github.com/shenxianpeng/keelhaven
-            description: "Privacy-first backups for your Mac, to storage you own"
+            description: "Encrypts folders and backs them up to storage you own"
           - url: https://github.com/wzz6423/zisla
             description: "macOS workspace for files, media, and local AI activity"
           - url: https://github.com/supergodak/tameo
@@ -1070,10 +1070,12 @@ categories:
           - url: https://github.com/rewhex/better-launchpad
             description: "Searchable, reorderable replacement for Launchpad"
           - url: https://github.com/rlxone/Equinox
+            description: "Builds a solar or time-based dynamic wallpaper"
           - url: https://github.com/mangerlahn/Latest
-            description: App update checker for macOS
+            description: "Shows which installed apps have an update"
           - url: https://github.com/kaunteya/MacCacheCleaner
           - url: https://github.com/sindresorhus/Plash
+            description: "Uses a website as the desktop wallpaper"
           - url: https://github.com/jasonjmcghee/rem
             description: Record and search everything you view on Mac
           - url: https://github.com/dteoh/SlowQuitApps
@@ -1082,25 +1084,32 @@ categories:
           - url: https://github.com/Swift-open-source/UltraTabSaver
           - url: https://github.com/gkpln3/CapsLockNoDelay
           - url: https://github.com/wflixu/RClick
+            description: "Adds custom actions to the Finder context menu"
           - url: https://github.com/sindresorhus/Actions
+            description: "Adds extra actions to the Shortcuts app"
           - url: https://github.com/alin23/Lunar
+            description: "Controls monitor brightness, volume, and input"
           - url: https://github.com/matthewrball/abendrot
-            description: Warms built-in and external Mac displays around local sunset.
+            description: "Warms the displays around local sunset"
           - url: https://github.com/thompsonate/Shifty
           - url: https://github.com/mopfaff/Safelight
             description: "Schedule red color filter, DDC brightness, and Light/Dark mode."
           - url: https://github.com/glinford/dns-easy-switcher
+            description: "Switches DNS providers from the menu bar"
           - url: https://github.com/johnste/finicky
+            description: "Opens each link in the browser a rule picks"
           - url: https://github.com/Silvertree2010/ApolloShell
-            description: macOS shell with a dock, launcher, dashboard and controls
+            description: "Desktop shell with its own dock, launcher, and dashboard"
           - url: https://github.com/yueseqaz/SakuraWallpaper
             description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/Yvsleyen00941/Frostline
             description: "Snow piles up on your windows, and a little red plow clears it"
           - url: https://github.com/felixhageloh/uebersicht
+            description: "Shows desktop widgets written in JavaScript"
           - url: https://github.com/mczachurski/wallpapper
-            description: "Builds dynamic wallpapers for macOS"
+            description: "Builds a dynamic wallpaper from the command line"
           - url: https://github.com/quicksilver/Quicksilver
+            description: "Launches apps and runs commands from the keyboard"
           - url: https://github.com/MMFoundation/WallpaperMachine
             description: "Plays Wallpaper Engine scenes and video on the desktop"
           - url: https://github.com/smresponsibilities/diypets
@@ -1119,34 +1128,41 @@ categories:
             description: "Unified daily productivity heads-up display for macOS"
           - url: https://github.com/Mortennn/Dozer
           - url: https://github.com/dwarvesf/hidden
-            description: Ultra-light utility to hide menu bar icons
+            description: "Hides menu bar icons; the App Store build fails on macOS 27"
           - url: https://github.com/macmade/Hot
             description: CPU thermal throttling monitor in menu bar
           - url: https://github.com/jordanbaird/Ice
+            description: "Hides menu bar icons and shows them again"
           - url: https://github.com/sfsam/itsycal
-            description: Itsycal is a tiny calendar for menu bar
+            description: "Shows a tiny calendar in the menu bar"
           - url: https://github.com/leits/MeetingBar
+            description: "Shows upcoming meetings in the menu bar"
           - url: https://github.com/jacklandrin/OnlySwitch
-            description: All-in-one menu bar utility for Mac
+            description: "Puts dark mode, stay-awake, and other switches in one menu"
           - url: https://github.com/Celve/Peninsula
             description: Dynamic Peninsula for window switching
           - url: https://github.com/emgeorrk/pulse
             description: Menu bar CPU, memory, temperature, network, disk, and battery
           - url: https://github.com/DamascenoRafael/reminders-menubar
-            description: View Apple Reminders in menu bar
+            description: "Shows Apple Reminders in the menu bar"
           - url: https://github.com/FelixKratz/SketchyBar
+            description: "Replaces the status bar with one drawn by shell scripts"
           - url: https://github.com/jazzyalex/stargazer-bar
             description: "Tracks GitHub stars and release downloads in the menu bar."
           - url: https://github.com/swiftbar/SwiftBar
+            description: "Runs BitBar scripts and shows them in the menu bar"
           - url: https://github.com/Yvsleyen00941/Tape
             description: "Stock ticker in the empty corner beside the Dock"
           - url: https://github.com/ivoronin/TomatoBar
+            description: "Pomodoro timer in the menu bar"
           - url: https://github.com/lihaoyun6/Logoer
             description: Change the style of the Apple logo in macOS menu bar
           - url: https://github.com/lihaoyun6/AirBattery
-            description: Show battery of all devices in Dock
+            description: "Shows nearby Apple device batteries in the Dock or menu bar"
           - url: https://github.com/pakerwreah/Calendr
+            description: "Shows a calendar in the menu bar"
           - url: https://github.com/kmikiy/SpotMenu
+            description: "Controls Spotify and Apple Music from the menu bar"
           - url: https://github.com/aqua5230/usage
             description: Claude Code and Codex quota with burn-rate in the menu bar
           - url: https://github.com/18565882223-beep/fieldhop-macos
@@ -1154,41 +1170,41 @@ categories:
           - url: https://github.com/ateymoori/lyricglow
             description: Menu bar lyrics for Spotify and Apple Music, with translation
           - url: https://github.com/vorssaint/vorssaint-utils
-            description: "Free and open-source macOS menu bar toolkit"
+            description: "One menu bar icon for volume, monitoring, and clipboard"
           - url: https://github.com/matryer/xbar
             description: "Put the output from any script or program into your macOS Menu Bar"
           - url: https://github.com/thaw-app/Thaw
-            description: "The open source menu bar manager"
+            description: "Hides menu bar icons and finds one from the keyboard"
           - url: https://github.com/ronitsingh10/FineTune
-            description: "FineTune, a macOS menu bar app for per-app volume control"
+            description: "Sets per-app volume, the output device, and a 10-band EQ"
           - url: https://github.com/darrylmorley/whatcable
-            description: "macOS menu bar app that tells you, in plain English, what"
+            description: "Says what a plugged-in USB-C cable can do"
           - url: https://github.com/tonsky/AnyBar
             description: "OS X menubar status indicator"
           - url: https://github.com/Ebullioscopic/Atoll
-            description: "Dynamic Island for macOS"
+            description: "Puts media, timers, and system HUDs in the notch"
           - url: https://github.com/nguyenphutrong/quotio
-            description: "Stop juggling AI accounts. Quotio is a beautiful native macOS"
+            description: "Shows AI coding quota and the provider accounts"
           - url: https://github.com/hamed-elfayome/Claude-Usage-Tracker
-            description: "Native macOS menu bar app for tracking Claude"
+            description: "Shows Claude usage limits in the menu bar"
           - url: https://github.com/jomonkj/claude-accounts
             description: "Menu bar app to switch the Claude desktop app between accounts"
           - url: https://github.com/automazeio/vibeproxy
-            description: "Native macOS menu bar app to use your Claude Code & ChatGPT"
+            description: "Routes coding tools through a Claude or ChatGPT subscription"
           - url: https://github.com/vinzdg/codenotch
-            description: "Pin Claude Code, Cursor, and Codex limits to the screen edge"
+            description: "Pins Claude Code, Cursor, and Codex limits to the screen edge"
           - url: https://github.com/wxtsky/CodeIsland
-            description: "Real-time AI coding agent status panel in your MacBook notch"
+            description: "Shows live coding-agent status in the notch"
           - url: https://github.com/iglance/iGlance
             description: "Free system monitor for OSX and macOS. See all system information"
           - url: https://github.com/didriksg/Crisp
-            description: "Every display control macOS hides, in one menu bar app: sharp"
+            description: "Adjusts sharpness, brightness, and volume that the system hides"
           - url: https://github.com/steipete/RepoBar
-            description: "Show status of GitHub Repos right in your menu bar and terminal"
+            description: "Shows GitHub CI, issues, and pull requests in the menu bar"
           - url: https://github.com/archagon/sensible-side-buttons
             description: "A macOS menu bar app that enables system-wide"
           - url: https://github.com/Jarvis322/macos-sysdata
-            description: "See what is really inside macOS System Data and delete it"
+            description: "Shows what System Data contains and can delete each item"
           - url: https://github.com/Planetable/Planet
             description: "Build and host decentralized blogs and websites on your Mac"
           - url: https://github.com/alyssaxuu/later
@@ -1698,10 +1714,11 @@ categories:
           - url: https://github.com/DenisVisualStudio/SpaceGlance
             description: "Free space of every disk in menu bar and desktop widgets"
           - url: https://github.com/TheBoredTeam/boring.notch
+            description: "Puts music, a calendar, and a file shelf in the notch"
           - url: https://github.com/yujitach/MenuMeters
-            description: "CPU, memory, disk, and network meters in the menu bar"
+            description: "Shows CPU, memory, disk, and network; fork through Big Sur"
           - url: https://github.com/Toxblh/MTMR
-            description: "Custom Touch Bar layout for MacBook Pro"
+            description: "Builds a custom Touch Bar layout"
       - name: Package Managers
         repos:
           - url: https://github.com/milanvarady/Applite
