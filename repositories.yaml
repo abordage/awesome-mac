@@ -54,6 +54,8 @@ categories:
             description: "Organizes audio samples from a folder"
       - name: Utilities
         repos:
+          - url: https://github.com/denzam/SystemEQ-for-Mac
+            description: "System-wide equalizer for macOS, with AutoEQ profiles"
           - url: https://github.com/ExistentialAudio/BlackHole
             description: "Passes audio between apps with no added latency"
           - url: https://github.com/bitgapp/eqMac
@@ -297,8 +299,6 @@ categories:
             description: "Native database client for Mac, Linux, iPhone, and iPad"
           - url: https://github.com/jpadilla/redisapp
             description: "The easiest way to get started with Redis on the Mac"
-          - url: https://github.com/midagedev/gadak
-            description: "Mirrors Jira and Confluence into a local SQLite file"
           - url: https://github.com/berry-apps/berrydb-desktop
             description: "Database client for SQL, Redis, MongoDB, and search engines"
           - url: https://github.com/alpcanaydin/tusk
@@ -321,6 +321,8 @@ categories:
             description: "Designs and builds custom disk images"
           - url: https://github.com/metedata/Remarc
             description: "Sends on-screen comments to a coding agent"
+          - url: https://github.com/midagedev/gadak
+            description: "Mirrors Jira and Confluence into a local SQLite file"
           - url: https://github.com/nuanu-ai/agent-payment-node
             description: "Lets an agent pay in USDC after the owner approves"
           - url: https://github.com/Ducksss/codex-profiles
@@ -332,6 +334,8 @@ categories:
           - url: https://github.com/onmyway133/FinderGo
           - url: https://github.com/HexFiend/HexFiend
             description: "Edits files in hexadecimal"
+          - url: https://github.com/pungme/superagent-desktop
+            description: "Runs Claude Code, Codex, and Antigravity beside a browser"
           - url: https://github.com/qiwei66/sesame
             description: "Finds files and answers that Claude Code and Codex made"
           - url: https://github.com/sindresorhus/create-dmg
@@ -370,8 +374,6 @@ categories:
             description: "Injects Swift changes into a running iOS app"
           - url: https://github.com/mmattozzi/cocoa-rest-client
             description: "A free, native Apple macOS app for testing HTTP/REST"
-          - url: https://github.com/muxy-app/muxy
-            description: "Multiplexes terminal sessions, with splits and remote sessions"
           - url: https://github.com/waylybaye/XcodeCleaner-SwiftUI
             description: "Deletes leftover Xcode files to free disk space"
           - url: https://github.com/jeffhodnett/Unused
@@ -380,6 +382,8 @@ categories:
             description: "Deploys iOS builds from Dropbox"
           - url: https://github.com/AgentiLoop/Agent
             description: "Mac AI agent that drives apps through Accessibility"
+          - url: https://github.com/yefga/Switzy
+            description: "Switches Git identities and SSH keys"
           - url: https://github.com/zqqf16/SYM
             description: "A crash log symbolicating Mac app |"
           - url: https://github.com/saihgupr/DMGMaker
@@ -398,20 +402,14 @@ categories:
             description: "an Xcode extension to use nef features easily"
           - url: https://github.com/liamrosenfeld/Iconology
             description: "Import, edit, and export icons, including for Xcode"
-          - url: https://github.com/AlexTkDev/MacOSCleaner
-            description: "Finds large files, duplicates, and developer caches"
           - url: https://github.com/e7711bbear/Localizations
             description: "macOS app that manages localizations of Xcode projects"
           - url: https://github.com/macmade/Notarize
             description: "Notarization status monitoring tool for macOS, supporting multiple"
           - url: https://github.com/britchie4/Loupe
             description: "Sends a note about the control under the pointer to an agent"
-          - url: https://github.com/denzam/SystemEQ-for-Mac
-            description: "System-wide equalizer for macOS, with AutoEQ profiles"
           - url: https://github.com/e7711bbear/Assets
             description: "Manage project assets for Xcode and the web"
-          - url: https://github.com/DreamOfXM/diskwise
-            description: "Moves caches and unused files to the Trash"
           - url: https://github.com/apoorvdarshan/coincide
             description: "Native macOS (AppKit) app for Claude Code, Codex, Cursor, Grok"
           - url: https://github.com/makalin/OpenAnyway
@@ -427,8 +425,6 @@ categories:
             description: "Git client with a commit graph"
           - url: https://github.com/maoyama/Changes
             description: "Git client that drafts commit messages with Apple Intelligence"
-          - url: https://github.com/jamieweavis/streaker
-            description: "Tracks the GitHub contribution streak from the menu bar"
           - url: https://github.com/pieter/gitx
             description: "A gitk clone for OS X"
           - url: https://github.com/ptsochantaris/trailer
@@ -437,8 +433,6 @@ categories:
             description: "Git client rewritten from GitX"
           - url: https://github.com/gitx/gitx
             description: "Community-maintained native Git client"
-          - url: https://github.com/yefga/Switzy
-            description: "Switches Git identities and SSH keys"
           - url: https://github.com/Commit-Plus/commit-plus
             description: "Compares revisions and applies selected hunks"
           - url: https://github.com/dufu1991/foldgit
@@ -449,8 +443,6 @@ categories:
             description: "GitHub contribution graph for iOS, watchOS, and macOS"
           - url: https://github.com/marcinreliga/TeamStatus-for-GitHub
             description: "A macOS application for tracking code review process"
-          - url: https://github.com/pungme/superagent-desktop
-            description: "Runs Claude Code, Codex, and Antigravity beside a browser"
           - url: https://github.com/maoyama/GitBlamePR
             description: "Show the pull request that last changed each line"
           - url: https://github.com/klein-t/teebe
@@ -1119,6 +1111,8 @@ categories:
         repos:
           - url: https://github.com/chattymin/PokeTokenBar
             description: "Menu bar tracker that turns AI token spend into Pokemon"
+          - url: https://github.com/jamieweavis/streaker
+            description: "Tracks the GitHub contribution streak from the menu bar"
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Unified daily productivity heads-up display for macOS"
           - url: https://github.com/Mortennn/Dozer
@@ -1786,8 +1780,12 @@ categories:
           - url: https://github.com/ealeksandrov/ProvisionQL
       - name: System Utilities
         repos:
+          - url: https://github.com/AlexTkDev/MacOSCleaner
+            description: "Finds large files, duplicates, and developer caches"
           - url: https://github.com/autopkg/autopkg
             description: "Automates packaging and software distribution"
+          - url: https://github.com/DreamOfXM/diskwise
+            description: "Moves caches and unused files to the Trash"
           - url: https://github.com/lindegroup/autopkgr
             description: "Installs and configures AutoPkg"
           - url: https://github.com/Macjutsu/super
@@ -2496,6 +2494,8 @@ categories:
             description: "Ghostty terminal with vertical tabs and agent notifications"
           - url: https://github.com/Ji4n1ng/OpenInTerminal
             description: "Finder Toolbar app for macOS to open the current directory"
+          - url: https://github.com/muxy-app/muxy
+            description: "Multiplexes terminal sessions, with splits and remote sessions"
           - url: https://github.com/yuuichieguchi/Calyx
             description: "Ghostty-based terminal for running coding agents"
           - url: https://github.com/amanfromsolan/enso
