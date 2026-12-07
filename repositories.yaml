@@ -66,6 +66,8 @@ categories:
             description: System-wide audio equalizer and mixer
           - url: https://github.com/maddylaneeee/ShengJi
             description: "Transcribes mic, media, and system audio and burns subtitles"
+          - url: https://github.com/marswaveai/TypeNo
+            description: "Dictates into the focused app, on the device"
           - url: https://github.com/scaccogatto/nastro
             description: "Records a call from the mic and system audio, then transcribes it"
           - url: https://github.com/writingmate/aidictation
@@ -163,6 +165,8 @@ categories:
             description: "Search local photos and short videos by text or image."
           - url: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui
             description: Run Stable Diffusion on M1 Mac
+          - url: https://github.com/mkbula/HideMyData
+            description: "Removes personal data from images, on the device"
           - url: https://github.com/MochiDiffusion/MochiDiffusion
             description: "Runs Stable Diffusion natively"
           - url: https://github.com/netdcy/FlowVision
@@ -321,10 +325,14 @@ categories:
         repos:
           - url: https://github.com/awizemann/scarf
             description: "Multi-window Mac and iOS client for the Hermes agent"
+          - url: https://github.com/bahattinkoc/ipaverse
+            description: "Downloads App Store packages, then re-signs and installs them"
           - url: https://github.com/benord-labs/frink
             description: Desktop app for parallel agents and triggered multi-step workflows
           - url: https://github.com/BetaYao/seahelm
             description: "Runs coding agents, one Git worktree to a pane"
+          - url: https://github.com/cordwainersmith/Claudoscope
+            description: "Shows live Claude Code and Cowork sessions"
           - url: https://github.com/dotcomjack/grux
             description: "Local agent that snapshots files before a risky command"
           - url: https://github.com/Ender-Wang/Swifka
@@ -339,8 +347,12 @@ categories:
             description: "Edits shell, Git, and other config files"
           - url: https://github.com/insidegui/AssetCatalogTinkerer
             description: "Opens asset catalogs and extracts their images"
+          - url: https://github.com/jedijashwa/pullmark
+            description: "Reviews rendered Markdown diffs in GitHub pull requests"
           - url: https://github.com/kageroumado/rilmazafone
             description: "Designs and builds custom disk images"
+          - url: https://github.com/LaurieWired/Malimite
+            description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/metedata/Remarc
             description: "Sends on-screen comments to a coding agent"
           - url: https://github.com/midagedev/gadak
@@ -654,6 +666,8 @@ categories:
         repos:
           - url: https://github.com/apoorvdarshan/hash-harbor
             description: Local torrent streamer and downloader with a native engine and browser interface
+          - url: https://github.com/epaxpax/transmission-remote-gui
+            description: "Controls a remote Transmission daemon"
           - url: https://github.com/ninxsoft/Mist
             description: "Downloads macOS installers and firmware"
           - url: https://github.com/pixel-point/media-downloader
@@ -686,6 +700,8 @@ categories:
             description: Native, local-first network intelligence for macOS
       - name: Proxy & VPN
         repos:
+          - url: https://github.com/ClashX-Pro/ClashX
+            description: "Clash proxy client; the project says to move to ClashFX"
           - url: https://github.com/GeiserX/VPN-Bypass
             description: "Routes chosen domains around a VPN or through it"
           - url: https://github.com/shadowsocks/ShadowsocksX-NG
@@ -698,6 +714,8 @@ categories:
         repos:
           - url: https://github.com/lx2026/RelayBar
             description: "Forwards SSH ports and previews remote files from the menu bar"
+          - url: https://github.com/pkhorenyan/termstead
+            description: "SSH client with jump hosts, SFTP, RDP, and VNC"
           - url: https://github.com/Saffsanity/sill
             description: "Shows a Mac window live on iPhone or iPad"
   - name: Productivity
@@ -738,10 +756,14 @@ categories:
           - url: https://github.com/khrykin/StrategrDesktop
       - name: Clipboard
         repos:
+          - url: https://github.com/Dhahd/ClipPocket
+            description: "Clipboard history with search, pins, and local storage"
           - url: https://github.com/IvanMathy/Boop
           - url: https://github.com/naotaka/ClipMenu
           - url: https://github.com/Clipy/Clipy
             description: "Keeps clipboard history and saved snippets"
+          - url: https://github.com/samirpatil2000/Buffer
+            description: "Searches clipboard history from a hotkey"
           - url: https://github.com/TermiT/Flycut
           - url: https://github.com/p0deje/Maccy
           - url: https://github.com/mattDavo/Yippy
@@ -797,8 +819,12 @@ categories:
             description: "Encrypted local clipboard history with sensitive-data protection."
           - url: https://github.com/One-Clip/OneClip
             description: "Clipboard history for macOS, with screenshots and local sync"
+          - url: https://github.com/yuzeguitarist/Deck
+            description: "Clipboard history that stays on the Mac"
       - name: Translation
         repos:
+          - url: https://github.com/cosZone/MoePeek
+            description: "Translates selected text on the device"
           - url: https://github.com/tisfeng/Easydict
             description: "Looks up words and translates selected text"
           - url: https://github.com/igorkulman/iOSLocalizationEditor
@@ -832,6 +858,8 @@ categories:
             description: "Minimalist macOS PDF reader with frosted-ice distraction-free focus"
           - url: https://github.com/PatpateePhangern/ZenTime
             description: "A calm, minimal macOS exam timer with per-question time"
+          - url: https://github.com/Zer0codestuff/Rapid-Reader
+            description: "Reads EPUB, PDF, DOCX, and web pages one word at a time"
       - name: Note-taking
         repos:
           - url: https://github.com/glushchenko/fsnotes
@@ -871,8 +899,6 @@ categories:
             description: "Edits one local Markdown note at a time, on iPhone and Mac"
           - url: https://github.com/alkalim/Knopo
             description: "Outlines notes locally and stores them as Markdown"
-          - url: https://github.com/Zer0codestuff/Rapid-Reader
-            description: "Reads EPUB, PDF, DOCX, and web pages one word at a time"
           - url: https://github.com/pinto-notes/pinto-notes
             description: "Notes that ChatGPT, Claude, and Codex can read and edit"
           - url: https://github.com/gentpan/LiteMD
@@ -883,8 +909,6 @@ categories:
             description: "Records lectures, meetings and calls and writes structured notes"
           - url: https://github.com/Digisensus/digisensus-recorder
             description: "Records Zoom, Meet, and Teams calls, then names speakers"
-          - url: https://github.com/jedijashwa/pullmark
-            description: "Reviews rendered Markdown diffs in GitHub pull requests"
           - url: https://github.com/maxmilian/markout
             description: "Native Markdown editor for Apple Silicon"
           - url: https://github.com/Thesimpleex/steno
@@ -915,8 +939,6 @@ categories:
           - url: https://github.com/dyerc/Doughnut
           - url: https://github.com/ViennaRSS/vienna-rss
             description: "Reads RSS, Atom, and JSON feeds"
-          - url: https://github.com/epaxpax/transmission-remote-gui
-            description: "Controls a remote Transmission daemon"
   - name: Security
     subcategories:
       - name: Encryption
@@ -929,18 +951,16 @@ categories:
             description: "Opens KeePass and Password Safe databases"
           - url: https://github.com/MacPass/MacPass
             description: "Opens KeePass databases"
-          - url: https://github.com/dweep-desai/FaceGate-Mac
-            description: "Unlocks chosen apps with your face or Touch ID"
-          - url: https://github.com/iharshitmaurya/HeyMac
-            description: "Unlocks the lock screen and chosen apps with your face"
-          - url: https://github.com/pkhorenyan/termstead
-            description: "SSH client with jump hosts, SFTP, RDP, and VNC"
           - url: https://github.com/dalirnet/mactokio
             description: "Your smartphone authenticator app, now on your Mac"
           - url: https://github.com/sinhong2011/triwarden
             description: "Fills Vaultwarden and Bitwarden logins, including passkeys"
       - name: System Security
         repos:
+          - url: https://github.com/dweep-desai/FaceGate-Mac
+            description: "Unlocks chosen apps with your face or Touch ID"
+          - url: https://github.com/iharshitmaurya/HeyMac
+            description: "Unlocks the lock screen and chosen apps with your face"
           - url: https://github.com/objective-see/BlockBlock
             description: "Watches the locations programs use to persist"
           - url: https://github.com/objective-see/DylibHijackScanner
@@ -967,60 +987,30 @@ categories:
             description: "Shows a file's code signature from Finder"
           - url: https://github.com/seemoo-lab/openhaystack
             description: Build your own AirTags via Find My network
-          - url: https://github.com/LaurieWired/Malimite
-            description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/jipegit/OSXAuditor
             description: "OS X Auditor is a free Mac OS X computer forensics tool"
           - url: https://github.com/usnistgov/macos_security
             description: "Builds profiles and scripts for Apple security rules"
-          - url: https://github.com/iliyami/MacSai
-            description: "Cleans the Mac and scans it for malware"
           - url: https://github.com/jonnyoo/glance
             description: "Unlocks the Mac with your face"
-          - url: https://github.com/yuzeguitarist/Deck
-            description: "Clipboard history that stays on the Mac"
-          - url: https://github.com/macadmins/nudge
-            description: "Asks the user to install macOS updates, and can install them"
           - url: https://github.com/alichtman/stronghold
             description: "Easily configure macOS security settings from the terminal"
           - url: https://github.com/ydkhatri/mac_apt
             description: "Extracts forensic artifacts from Mac and iPhone disk images"
-          - url: https://github.com/marswaveai/TypeNo
-            description: "Dictates into the focused app, on the device"
           - url: https://github.com/jamf/PPPC-Utility
             description: "Builds a profile that sets privacy permissions"
-          - url: https://github.com/cosZone/MoePeek
-            description: "Translates selected text on the device"
           - url: https://github.com/northpolesec/santa
             description: "Blocks programs and file access from a local rules database"
           - url: https://github.com/rentzsch/mach_inject
             description: "interprocess code injection for Mac OS X"
-          - url: https://github.com/ClashX-Pro/ClashX
-            description: "Clash proxy client; the project says to move to ClashFX"
-          - url: https://github.com/bahattinkoc/ipaverse
-            description: "Downloads App Store packages, then re-signs and installs them"
-          - url: https://github.com/samirpatil2000/Buffer
-            description: "Searches clipboard history from a hotkey"
-          - url: https://github.com/acrogenesis/macchanger
-            description: "Sets or randomizes the network address on Apple silicon"
           - url: https://github.com/Lakr233/Sentry
             description: "Records video if the lid, power, or network changes while you are away"
-          - url: https://github.com/shilch/macchanger
-            description: "Spoofs the network address from the command line"
-          - url: https://github.com/cordwainersmith/Claudoscope
-            description: "Shows live Claude Code and Cowork sessions"
           - url: https://github.com/sametsazak/mergen
             description: "Checks the Mac against the CIS benchmark and can fix failures"
           - url: https://github.com/SilverMoonSecurity/PassiveFuzzFrameworkOSX
             description: "This framework is for fuzzing OSX kernel"
-          - url: https://github.com/Dhahd/ClipPocket
-            description: "Clipboard history with search, pins, and local storage"
           - url: https://github.com/momenbasel/puresnitch
             description: "Blocks each app's connections and shows them on a map"
-          - url: https://github.com/mkbula/HideMyData
-            description: "Removes personal data from images, on the device"
-          - url: https://github.com/sorkila/lockpaw
-            description: "Covers the screen while coding agents keep running"
           - url: https://github.com/dutkiewiczmaciej/MakLock
             description: "Locks apps with Touch ID, Apple Watch, or trusted Wi-Fi"
           - url: https://github.com/thousandflowers/Raccoon
@@ -1087,6 +1077,8 @@ categories:
           - url: https://github.com/jasonjmcghee/rem
             description: Record and search everything you view on Mac
           - url: https://github.com/dteoh/SlowQuitApps
+          - url: https://github.com/sorkila/lockpaw
+            description: "Covers the screen while coding agents keep running"
           - url: https://github.com/Swift-open-source/UltraTabSaver
           - url: https://github.com/gkpln3/CapsLockNoDelay
           - url: https://github.com/wflixu/RClick
@@ -1790,6 +1782,8 @@ categories:
           - url: https://github.com/ealeksandrov/ProvisionQL
       - name: System Utilities
         repos:
+          - url: https://github.com/acrogenesis/macchanger
+            description: "Sets or randomizes the network address on Apple silicon"
           - url: https://github.com/AlexSergey/fresher
             description: "Cleans developer files and marks how risky each group is"
           - url: https://github.com/AlexTkDev/MacOSCleaner
@@ -1806,12 +1800,16 @@ categories:
             description: "Removes an app and the files it leaves behind"
           - url: https://github.com/grahampugh/erase-install
             description: "Downloads a macOS installer, then erases or upgrades"
+          - url: https://github.com/iliyami/MacSai
+            description: "Cleans the Mac and scans it for malware"
           - url: https://github.com/jithin-sabu/purge-app
             description: "Moves caches and leftover junk to the Trash"
           - url: https://github.com/Lcharvol/MacSift
             description: "Groups files by app and moves them to the Trash"
           - url: https://github.com/lindegroup/autopkgr
             description: "Installs and configures AutoPkg"
+          - url: https://github.com/macadmins/nudge
+            description: "Asks the user to install macOS updates, and can install them"
           - url: https://github.com/Macjutsu/super
             description: "Prompts for macOS updates and can enforce a deadline"
           - url: https://github.com/munki/macadmin-scripts
@@ -1822,6 +1820,8 @@ categories:
             description: "Builds installer packages from scripts"
           - url: https://github.com/SecondSonConsulting/Baseline
             description: "Installs packages and scripts with no MDM required"
+          - url: https://github.com/shilch/macchanger
+            description: "Spoofs the network address from the command line"
           - url: https://github.com/swiftDialog/swiftDialog
             description: "Shows custom dialogs and collects user input"
           - url: https://github.com/tamia6/AppDuo
