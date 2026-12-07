@@ -84,34 +84,34 @@ macOS software and tools from the open-source community. This awesome list is au
 <a id="audio--video--players"></a>
 **Players**
 
-- The modern video player for macOS. [iina/iina](https://github.com/iina/iina) ☆`47,446`
-- The missing YouTube and YouTube Music macOS app [sozercan/kaset](https://github.com/sozercan/kaset) ☆`2,699`
-- An offline macOS music player [kushalpandya/Petrichor](https://github.com/kushalpandya/Petrichor) ☆`1,801`
-- A native music player for macOS and iOS, built with SwiftUI [missuo/kumone](https://github.com/missuo/kumone) ☆`1,467`
-- A free and open-source audio player for macOS and iOS [losnoco/Cog](https://github.com/losnoco/Cog) ☆`1,059`
-- Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon) ☆`737`
+- Video player based on mpv [iina/iina](https://github.com/iina/iina) ☆`47,446`
+- Native YouTube and YouTube Music app [sozercan/kaset](https://github.com/sozercan/kaset) ☆`2,699`
+- Offline music player [kushalpandya/Petrichor](https://github.com/kushalpandya/Petrichor) ☆`1,801`
+- Native music player that uses no third-party server [missuo/kumone](https://github.com/missuo/kumone) ☆`1,467`
+- Plays lossy, lossless, tracker, game, and MIDI audio [losnoco/Cog](https://github.com/losnoco/Cog) ☆`1,059`
+- Native TVBox player for Apple TV, iPhone, iPad, and Mac [jo32/tvbox-silicon](https://github.com/jo32/tvbox-silicon) ☆`737`
 - Native macOS audiophile player using BASS and TagLib [rvarunrathod/HiFidelity](https://github.com/rvarunrathod/HiFidelity) ☆`333`
 - Native IPTV player for Xtream Codes and M3U playlists [bilipp/Lume](https://github.com/bilipp/Lume) ☆`211`
-- Free open-source media player for macOS [ad-repo/nullplayer](https://github.com/ad-repo/nullplayer) ☆`187`
-- Native YouTube & YouTube Music player for Mac (macOS) [shirkeharsh/mooziac](https://github.com/shirkeharsh/mooziac) ☆`161`
-- A clean, lightweight music player for macOS. [samzong/MacMusicPlayer](https://github.com/samzong/MacMusicPlayer) ☆`107`
-- Free, open-source, surround bit-perfect music player for Mac [vespertineapp/Vespertine](https://github.com/vespertineapp/Vespertine) ☆`55`
-- Fmusic is a open source music player on SwiftUI [wandercn/fmusic](https://github.com/wandercn/fmusic) ☆`44`
-- A simple audio player for audiophiles [ShikiSuen/MadTunes](https://github.com/ShikiSuen/MadTunes) ☆`16`
+- Renders Winamp, WMP, and Sonique skins [ad-repo/nullplayer](https://github.com/ad-repo/nullplayer) ☆`187`
+- YouTube player with SponsorBlock, 4K, and synced lyrics [shirkeharsh/mooziac](https://github.com/shirkeharsh/mooziac) ☆`161`
+- Menu bar music player with no Dock icon [samzong/MacMusicPlayer](https://github.com/samzong/MacMusicPlayer) ☆`107`
+- Plays DSD, Atmos, TrueHD, and DTS bit-perfect [vespertineapp/Vespertine](https://github.com/vespertineapp/Vespertine) ☆`55`
+- Plays local FLAC, MP3, WAV, and M4A files [wandercn/fmusic](https://github.com/wandercn/fmusic) ☆`44`
+- Gapless player that leaves the audio untouched [ShikiSuen/MadTunes](https://github.com/ShikiSuen/MadTunes) ☆`16`
 
 <a id="audio--video--production"></a>
 **Production**
 
-- Pulp is an open source sample manager [vincehi/pulp](https://github.com/vincehi/pulp) ☆`115`
+- Organizes audio samples from a folder [vincehi/pulp](https://github.com/vincehi/pulp) ☆`115`
 
 <a id="audio--video--utilities"></a>
 **Utilities**
 
-- MacOS audio loopback driver for apps [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) ☆`20,168`
-- Convert videos to high-quality GIFs on your Mac [sindresorhus/Gifski](https://github.com/sindresorhus/Gifski) ☆`8,620`
+- Passes audio between apps with no added latency [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) ☆`20,168`
+- Converts videos to high-quality GIFs [sindresorhus/Gifski](https://github.com/sindresorhus/Gifski) ☆`8,620`
 - System-wide audio equalizer and mixer [bitgapp/eqMac](https://github.com/bitgapp/eqMac) ☆`6,845`
 - Switches sample rate for Apple Music Lossless playback [vincentneo/LosslessSwitcher](https://github.com/vincentneo/LosslessSwitcher) ☆`2,044`
-- A macOS GUI front-end for the YT-DLP video downloader [section83/MacYTDL](https://github.com/section83/MacYTDL) ☆`1,079`
+- GUI front end for yt-dlp [section83/MacYTDL](https://github.com/section83/MacYTDL) ☆`1,079`
 - Native voice-to-text with offline and cloud cleanup [writingmate/aidictation](https://github.com/writingmate/aidictation) ☆`139`
 - Marker extraction tool for Final Cut Pro [TheAcharya/MarkerData](https://github.com/TheAcharya/MarkerData) ☆`71`
 - Call recorder with on-device transcription and speaker labels [GeiserX/akou](https://github.com/GeiserX/akou) ☆`26`
@@ -121,28 +121,28 @@ macOS software and tools from the open-source community. This awesome list is au
 <a id="communication--email-clients"></a>
 **Email Clients**
 
-- Email client for macOS [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos) ☆`136`
+- Mail client for Mailflare, Gmail, Outlook, and iCloud [hieunc229/mailflare-macos](https://github.com/hieunc229/mailflare-macos) ☆`136`
 
 <a id="communication--collaboration"></a>
 **Collaboration**
 
-- Elegant Facebook Messenger desktop app [sindresorhus/caprine](https://github.com/sindresorhus/caprine) ☆`7,430`
+- Facebook Messenger desktop app [sindresorhus/caprine](https://github.com/sindresorhus/caprine) ☆`7,430`
 - On-device Apple Intelligence chat, with no API key [Arthur-Ficial/apfel](https://github.com/Arthur-Ficial/apfel) ☆`6,631`
 - Chat with a local model that can read files on your Mac [johnbean393/Sidekick](https://github.com/johnbean393/Sidekick) ☆`3,328`
-- AI Agent Obsidian macOS [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) ☆`2,662`
-- Textual is a native IRC client for macOS [blendbyte/Textual](https://github.com/blendbyte/Textual) ☆`1,928`
+- Forwards WeChat chats to an AI agent and Obsidian [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) ☆`2,662`
+- Native IRC client [blendbyte/Textual](https://github.com/blendbyte/Textual) ☆`1,928`
 - Multi-window Mac and iOS client for the Hermes agent [awizemann/scarf](https://github.com/awizemann/scarf) ☆`930`
-- Use your tokens to raise, evolve, and collect Pok mon! [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) ☆`582`
-- Adium is an open source and free instant messaging application for macOS [adium/adium](https://github.com/adium/adium) ☆`400`
-- Warden - A Fully Native AI Chat App For macOS [SidhuK/WardenApp](https://github.com/SidhuK/WardenApp) ☆`348`
+- Menu bar tracker that turns AI token spend into Pokemon [chattymin/PokeTokenBar](https://github.com/chattymin/PokeTokenBar) ☆`582`
+- Chat client for XMPP, IRC, and other networks [adium/adium](https://github.com/adium/adium) ☆`400`
+- Native AI chat client for your own API keys [SidhuK/WardenApp](https://github.com/SidhuK/WardenApp) ☆`348`
 - XMPP client for macOS based on TigaseSwift XMPP library [tigase/beagle-im](https://github.com/tigase/beagle-im) ☆`210`
-- Off Grid AI Desktop: local chat, images, file search and voice [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`193`
-- A native macOS Discord client written in Swift and SwiftUI. [SakuraCordApp/SakuraCord](https://github.com/SakuraCordApp/SakuraCord) ☆`182`
-- Browse and search your Messages history [glaurent/MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) ☆`103`
-- Native Apple client for the AI you choose, on iPhone, iPad, and Mac [GigaDuckAI/conduck](https://github.com/GigaDuckAI/conduck) ☆`40`
-- Agentic AI chat client for macOS, iOS, and watchOS, built with SwiftUI [sozercan/ayna](https://github.com/sozercan/ayna) ☆`35`
+- Runs local models for chat, images, voice, and files [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) ☆`193`
+- Native Discord client [SakuraCordApp/SakuraCord](https://github.com/SakuraCordApp/SakuraCord) ☆`182`
+- Browses and searches the Messages history [glaurent/MessagesHistoryBrowser](https://github.com/glaurent/MessagesHistoryBrowser) ☆`103`
+- Chat client for your own model, server, or OpenRouter [GigaDuckAI/conduck](https://github.com/GigaDuckAI/conduck) ☆`40`
+- Chat client with MCP tools and memory on Mac, iPhone, and Watch [sozercan/ayna](https://github.com/sozercan/ayna) ☆`35`
 - Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS [taikun114/Mocolamma](https://github.com/taikun114/Mocolamma) ☆`30`
-- Desk display for Claude, ChatGPT, Gemini, Copilot, Cursor [tobymarks/esp32-ai-monitor](https://github.com/tobymarks/esp32-ai-monitor) ☆`27`
+- ESP32 desk display of AI assistant usage limits [tobymarks/esp32-ai-monitor](https://github.com/tobymarks/esp32-ai-monitor) ☆`27`
 - Desktop coding agent for local models or your own keys [stoyan-stoyanov/wavefunction](https://github.com/stoyan-stoyanov/wavefunction) ☆`23`
 ## Design & Graphics
 
@@ -150,16 +150,16 @@ macOS software and tools from the open-source community. This awesome list is au
 <a id="design--graphics--design-tools"></a>
 **Design Tools**
 
-- The macOS color picker as an app with more features [sindresorhus/System-Color-Picker](https://github.com/sindresorhus/System-Color-Picker) ☆`1,419`
+- Standalone app for the system color picker [sindresorhus/System-Color-Picker](https://github.com/sindresorhus/System-Color-Picker) ☆`1,419`
 
 <a id="design--graphics--image-tools"></a>
 **Image Tools**
 
 - GUI image optimizer for Mac [ImageOptim/ImageOptim](https://github.com/ImageOptim/ImageOptim) ☆`10,053`
-- Run Stable Diffusion natively on Mac [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion) ☆`7,976`
-- Native client of TinyPNG on macOS [kyleduo/TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) ☆`4,005`
-- An open-source colour picker app for macOS [superhighfives/pika](https://github.com/superhighfives/pika) ☆`2,634`
-- Scripts of possible interest to macOS admins [munki/macadmin-scripts](https://github.com/munki/macadmin-scripts) ☆`2,456`
+- Runs Stable Diffusion natively [MochiDiffusion/MochiDiffusion](https://github.com/MochiDiffusion/MochiDiffusion) ☆`7,976`
+- Native TinyPNG client [kyleduo/TinyPNG4Mac](https://github.com/kyleduo/TinyPNG4Mac) ☆`4,005`
+- Picks on-screen colours and checks their contrast [superhighfives/pika](https://github.com/superhighfives/pika) ☆`2,634`
+- Mac admin scripts, some of them for Munki [munki/macadmin-scripts](https://github.com/munki/macadmin-scripts) ☆`2,456`
 - Excalidraw app for mac. Powered by pure SwiftUI [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) ☆`2,033`
 - Automating packaging and software distribution on macOS [autopkg/autopkg](https://github.com/autopkg/autopkg) ☆`1,492`
 - MacOS app to create standard or customized [ProfileCreator/ProfileCreator](https://github.com/ProfileCreator/ProfileCreator) ☆`1,522`
@@ -1109,7 +1109,7 @@ macOS software and tools from the open-source community. This awesome list is au
 
 1. Cleans junk from a Mac or PC [tw93/Mole](https://github.com/tw93/Mole) ☆`77,329`
 1. The Package Manager for Everywhere [Homebrew/brew](https://github.com/Homebrew/brew) ☆`50,524`
-1. The modern video player for macOS. [iina/iina](https://github.com/iina/iina) ☆`47,446`
+1. Video player based on mpv [iina/iina](https://github.com/iina/iina) ☆`47,446`
 1. MacOS system monitor in your menu bar [exelban/stats](https://github.com/exelban/stats) ☆`43,862`
 1. Free and open-source macOS menu bar toolkit [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) ☆`37,635`
 1. Virtual machines for iOS and macOS [utmapp/UTM](https://github.com/utmapp/UTM) ☆`37,193`
@@ -1127,7 +1127,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Linux virtual machines, with a focus on running containers [lima-vm/lima](https://github.com/lima-vm/lima) ☆`22,580`
 1. Smooth scrolling and scroll direction for mouse [Caldis/Mos](https://github.com/Caldis/Mos) ☆`22,080`
 1. Apple TV Aerial Screensaver for Mac [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) ☆`21,334`
-1. MacOS audio loopback driver for apps [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) ☆`20,168`
+1. Passes audio between apps with no added latency [ExistentialAudio/BlackHole](https://github.com/ExistentialAudio/BlackHole) ☆`20,168`
 1. Per-app volume and auto-pause music [kyleneideck/BackgroundMusic](https://github.com/kyleneideck/BackgroundMusic) ☆`19,415`
 1. The Photoshop alternative for Mac [robbietilton/Compositor](https://github.com/robbietilton/Compositor) ☆`19,045`
 1. List of useful Quick Look plugins for developers [sindresorhus/quick-look-plugins](https://github.com/sindresorhus/quick-look-plugins) ☆`18,825`
