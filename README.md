@@ -151,6 +151,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Applies a 10-band equalizer to all system audio [snap-sites/SoundMax](https://github.com/snap-sites/SoundMax) ☆`62`
 - Dictates at the cursor with Parakeet, and nothing is uploaded [rcourtman/presspeech](https://github.com/rcourtman/presspeech) ☆`35`
 - Records a call from the mic and system audio, then transcribes it [scaccogatto/nastro](https://github.com/scaccogatto/nastro) ☆`35`
+- Plays 7.1 through any headphones, and follows your head [dortanes/openspatial](https://github.com/dortanes/openspatial) ☆`34`
 - Dictates into the focused app and transcribes media [Berliner187/Golosok](https://github.com/Berliner187/Golosok) ☆`32`
 - Transcribes mic, media, and system audio and burns subtitles [maddylaneeee/ShengJi](https://github.com/maddylaneeee/ShengJi) ☆`31`
 - Dictates into any app, with speech and cleanup on the Mac [ryleighnewman/YapToText](https://github.com/ryleighnewman/YapToText) ☆`30`
@@ -158,8 +159,8 @@ macOS software and tools from the open-source community. This awesome list is au
 - Dictates at the cursor with an on-device model [conrader/plainsay](https://github.com/conrader/plainsay) ☆`27`
 - Call recorder with on-device transcription and speaker labels [GeiserX/akou](https://github.com/GeiserX/akou) ☆`26`
 - Dictates at the cursor and can rewrite the words [shimoverse/openvoiceflow](https://github.com/shimoverse/openvoiceflow) ☆`23`
-- Turns speech into text on the device [sonor-studio/Sonor](https://github.com/sonor-studio/Sonor) ☆`35`
 - Transcribes an app on the device and tells the voices apart [Bouliw/earshot](https://github.com/Bouliw/earshot) ☆`21`
+- Turns speech into text on the device [sonor-studio/Sonor](https://github.com/sonor-studio/Sonor) ☆`35`
 - Dictates with your Gemini key, or with Whisper on the Mac [larshurrelb/quicktalk-app](https://github.com/larshurrelb/quicktalk-app) ☆`21`
 - Dictates on the device, then applies your own rewrite rules [znat/parrotflow](https://github.com/znat/parrotflow) ☆`17`
 - Records system audio, one app, or the mic as a WAV [melissa-pereira-deel/home-rec](https://github.com/melissa-pereira-deel/home-rec) ☆`17`
@@ -1106,7 +1107,6 @@ macOS software and tools from the open-source community. This awesome list is au
 - One window for web apps, with a separate session per account [nicojan/Chorus](https://github.com/nicojan/Chorus) ☆`43`
 - Browses with sidebar tabs, spaces, and a split view [notnaki/vane](https://github.com/notnaki/vane) ☆`42`
 - Switches Chrome tabs by recent use, and searches them [lifedever/TabFlick](https://github.com/lifedever/TabFlick) ☆`39`
-- Spatial audio for any headphones on Mac: 7.1 surround with head [dortanes/openspatial](https://github.com/dortanes/openspatial) ☆`34`
 
 
 ---
@@ -1174,55 +1174,55 @@ macOS software and tools from the open-source community. This awesome list is au
 > Updated in the last two months, and still under the star threshold. Newest first.
 
 1. Meeting recorder with no bot: mic and system audio, local Whisper [halinskiy/Corder](https://github.com/halinskiy/Corder) ☆`8`
-1. Declarative VM and network labs from one YAML file [rayanparsa/vz](https://github.com/rayanparsa/vz) ☆`5`
-1. Auto-group and sort every Finder window [DenisVisualStudio/Finder-Grouping-Assistant](https://github.com/DenisVisualStudio/Finder-Grouping-Assistant) ☆`4`
+1. Starts virtual machines, switches, and cables from one file [rayanparsa/vz](https://github.com/rayanparsa/vz) ☆`5`
+1. Groups and sorts every Finder window [DenisVisualStudio/Finder-Grouping-Assistant](https://github.com/DenisVisualStudio/Finder-Grouping-Assistant) ☆`4`
 1. Encrypted API keys for coding agents, with approval on each use [sudoHG/AskKey](https://github.com/sudoHG/AskKey) ☆`11`
-1. MacOS workspace for files, media, and local AI activity [wzz6423/zisla](https://github.com/wzz6423/zisla) ☆`14`
-1. NotchMuse v0.8.0: synced macOS lyrics for Spotify, Apple Music [Xiye88/NotchMuse](https://github.com/Xiye88/NotchMuse) ☆`12`
-1. Local, offline AI for your Machine. Punk intelligence - no data [Round-Tower/M1K3](https://github.com/Round-Tower/M1K3) ☆`7`
-1. Native macOS code editor with Git, terminal, and coding-agent chat. [cresohq/cresoedit](https://github.com/cresohq/cresoedit) ☆`8`
-1. Never let AirPods hijack your Mac's microphone: pins the default [marks-zyz/NoMicSwitch](https://github.com/marks-zyz/NoMicSwitch) ☆`15`
-1. MacOS network diagnostics CLI with an interactive monitor [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) ☆`8`
-1. Desktop pet with a built-in MCP server for coding agents. [smresponsibilities/diypets](https://github.com/smresponsibilities/diypets) ☆`7`
-1. Menu-bar clipboard manager with local search [saihgupr/SmartClipboard](https://github.com/saihgupr/SmartClipboard) ☆`12`
-1. Hide, list and open macOS 27 menu bar items - a Hidden Bar [roypadina/SmartHiddenBar](https://github.com/roypadina/SmartHiddenBar) ☆`9`
-1. Transcribe meetings locally, with speaker names [teconomix/local-transcriber](https://github.com/teconomix/local-transcriber) ☆`12`
-1. Export Apple Freeform selections to editable Excalidraw files [royalpinto007/boardeject](https://github.com/royalpinto007/boardeject) ☆`2`
-1. Unofficial open-source Telegram client for Mac [FinchGram/FinchGram](https://github.com/FinchGram/FinchGram) ☆`15`
-1. Talk about your screen and get spoken step-by-step guidance [UmarSiddiqui/heymate](https://github.com/UmarSiddiqui/heymate) ☆`10`
-1. Cycle apps by group, instantly [xcv58/ShortcutCycle](https://github.com/xcv58/ShortcutCycle) ☆`11`
+1. Opens a panel at the top for media, files, and AI work [wzz6423/zisla](https://github.com/wzz6423/zisla) ☆`14`
+1. Shows synced lyrics for many music players [Xiye88/NotchMuse](https://github.com/Xiye88/NotchMuse) ☆`12`
+1. Runs chat, voice, and a knowledge graph on the Mac [Round-Tower/M1K3](https://github.com/Round-Tower/M1K3) ☆`7`
+1. Edits code on the GPU, with Git and several agents [cresohq/cresoedit](https://github.com/cresohq/cresoedit) ☆`8`
+1. Keeps the microphone on the built-in mic when AirPods connect [marks-zyz/NoMicSwitch](https://github.com/marks-zyz/NoMicSwitch) ☆`15`
+1. Diagnoses Wi-Fi, DNS, and which apps use the network [seifip/kilobat-cli](https://github.com/seifip/kilobat-cli) ☆`8`
+1. Shows desktop pets, and an agent can drive them [smresponsibilities/diypets](https://github.com/smresponsibilities/diypets) ☆`7`
+1. Searches the clipboard by meaning and pastes several items [saihgupr/SmartClipboard](https://github.com/saihgupr/SmartClipboard) ☆`12`
+1. Hides menu bar icons and opens one without showing the rest [roypadina/SmartHiddenBar](https://github.com/roypadina/SmartHiddenBar) ☆`9`
+1. Records a meeting on the Mac and names who spoke [teconomix/local-transcriber](https://github.com/teconomix/local-transcriber) ☆`12`
+1. Exports a Freeform selection to an editable Excalidraw file [royalpinto007/boardeject](https://github.com/royalpinto007/boardeject) ☆`2`
+1. Chats on Telegram, and is not an official client [FinchGram/FinchGram](https://github.com/FinchGram/FinchGram) ☆`15`
+1. Talks you through the screen, and can draw the answer [UmarSiddiqui/heymate](https://github.com/UmarSiddiqui/heymate) ☆`10`
+1. Cycles a group of apps with one shortcut [xcv58/ShortcutCycle](https://github.com/xcv58/ShortcutCycle) ☆`11`
 1. Mac cleaner that only moves files to the Trash [HaiTrung-Workspace/tidymint](https://github.com/HaiTrung-Workspace/tidymint) ☆`9`
-1. Limit MacBook charging from the menu bar to extend battery lifespan [askuksov/kombucha](https://github.com/askuksov/kombucha) ☆`9`
-1. Voice dictation for macOS, powered by Telnyx AI. Hold Right Option [a692570/bolo](https://github.com/a692570/bolo) ☆`9`
-1. Free, open-source battery care for Apple Silicon [berkinefeavci/healthy-battery](https://github.com/berkinefeavci/healthy-battery) ☆`9`
-1. Detect a wrong keyboard layout and convert what you typed [alfital2/FlicKey](https://github.com/alfital2/FlicKey) ☆`10`
+1. Limits the charge from the menu bar to spare the battery [askuksov/kombucha](https://github.com/askuksov/kombucha) ☆`9`
+1. Dictates into any app through your Telnyx key [a692570/bolo](https://github.com/a692570/bolo) ☆`9`
+1. Sets a charge limit and shows live power flow [berkinefeavci/healthy-battery](https://github.com/berkinefeavci/healthy-battery) ☆`9`
+1. Fixes text typed in the wrong keyboard layout [alfital2/FlicKey](https://github.com/alfital2/FlicKey) ☆`10`
 1. Snow piles up on your windows, and a little red plow clears it [Yvsleyen00941/Frostline](https://github.com/Yvsleyen00941/Frostline) ☆`6`
-1. Make the Mac sound like a mechanical keyboard and mouse [yestoall/tics](https://github.com/yestoall/tics) ☆`9`
-1. Menu-bar memory monitor for several macOS users [sown-oss/MemStats](https://github.com/sown-oss/MemStats) ☆`11`
-1. Tracks GitHub stars and release downloads in the menu bar. [jazzyalex/stargazer-bar](https://github.com/jazzyalex/stargazer-bar) ☆`7`
-1. Free, open-source Codex usage tracker for the macOS menu bar: monitor [RoketrP/QuotaBar](https://github.com/RoketrP/QuotaBar) ☆`5`
-1. Free space of every disk in menu bar and desktop widgets [DenisVisualStudio/SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) ☆`2`
-1. What was promised, by whom, and what you walk into next - a local-first [Stari-am/griasa](https://github.com/Stari-am/griasa) ☆`7`
-1. Hold a key and paste local dictation at the cursor [vitaly-kashtalyan/vocula](https://github.com/vitaly-kashtalyan/vocula) ☆`6`
-1. MacOS menu bar app: copy and paste, present and annotate, record [taimansulimani/topkit](https://github.com/taimansulimani/topkit) ☆`13`
-1. Free, open-source photo viewer and sorter for Mac [murlexander/louppe-media-culler](https://github.com/murlexander/louppe-media-culler) ☆`14`
-1. Free, open-source, keyboard-first scratchpad for macOS [Anubhavdxt/scrap](https://github.com/Anubhavdxt/scrap) ☆`6`
-1. Offline keyboard-first vault for passwords and shell commands. [ownkeep-app/ownkeep](https://github.com/ownkeep-app/ownkeep) ☆`3`
-1. Open or hide a group of apps from a Dock popup [ercanatay/cybokron-dock-groups](https://github.com/ercanatay/cybokron-dock-groups) ☆`13`
+1. Plays a mechanical keyboard sound as you type and click [yestoall/tics](https://github.com/yestoall/tics) ☆`9`
+1. Shows which users and apps are using memory [sown-oss/MemStats](https://github.com/sown-oss/MemStats) ☆`11`
+1. Tracks GitHub stars, and what a private repo needs from you [jazzyalex/stargazer-bar](https://github.com/jazzyalex/stargazer-bar) ☆`7`
+1. Shows the Codex quota left in the 5-hour and weekly windows [RoketrP/QuotaBar](https://github.com/RoketrP/QuotaBar) ☆`5`
+1. Shows free space on every disk in the menu bar and widgets [DenisVisualStudio/SpaceGlance](https://github.com/DenisVisualStudio/SpaceGlance) ☆`2`
+1. Pulls promises out of a meeting recorded on the Mac [Stari-am/griasa](https://github.com/Stari-am/griasa) ☆`7`
+1. Holds a key to dictate, and the words stay on the Mac [vitaly-kashtalyan/vocula](https://github.com/vitaly-kashtalyan/vocula) ☆`6`
+1. Copies, annotates the screen, and records a window [taimansulimani/topkit](https://github.com/taimansulimani/topkit) ☆`13`
+1. Browses a folder and copies the photos you keep [murlexander/louppe-media-culler](https://github.com/murlexander/louppe-media-culler) ☆`14`
+1. Keeps a few Markdown pads in the menu bar [Anubhavdxt/scrap](https://github.com/Anubhavdxt/scrap) ☆`6`
+1. Keeps passwords, IDs, and notes in an offline vault [ownkeep-app/ownkeep](https://github.com/ownkeep-app/ownkeep) ☆`3`
+1. Opens or hides a group of apps from a Dock popup [ercanatay/cybokron-dock-groups](https://github.com/ercanatay/cybokron-dock-groups) ☆`13`
 1. Freezes the whole screen except the one or two apps in use [Yvsleyen00941/Veil](https://github.com/Yvsleyen00941/Veil) ☆`9`
-1. Unified daily productivity heads-up display for macOS [Yvsleyen00941/Cockpit](https://github.com/Yvsleyen00941/Cockpit) ☆`15`
-1. Now Playing album cover and title in the corner beside the Dock [Yvsleyen00941/Needle](https://github.com/Yvsleyen00941/Needle) ☆`5`
+1. Turns an iPad into a control surface for the Mac [Yvsleyen00941/Cockpit](https://github.com/Yvsleyen00941/Cockpit) ☆`15`
+1. Shows the album cover and title beside the Dock [Yvsleyen00941/Needle](https://github.com/Yvsleyen00941/Needle) ☆`5`
 1. Stock ticker in the empty corner beside the Dock [Yvsleyen00941/Tape](https://github.com/Yvsleyen00941/Tape) ☆`7`
-1. Minimalist macOS PDF reader with frosted-ice distraction-free focus [Yvsleyen00941/Rime](https://github.com/Yvsleyen00941/Rime) ☆`4`
-1. A native macOS app for tuning system audio. Powered by CamillaDSP [Shuail135/CamiTune](https://github.com/Shuail135/CamiTune) ☆`6`
-1. Give any Mac app the name and icon you already know. The app [gshipman223/IconCraft](https://github.com/gshipman223/IconCraft) ☆`15`
+1. Reads a PDF and frosts everything except the page [Yvsleyen00941/Rime](https://github.com/Yvsleyen00941/Rime) ☆`4`
+1. Equalizes all audio and sets the volume of each app [Shuail135/CamiTune](https://github.com/Shuail135/CamiTune) ☆`6`
+1. Gives an app a different name and icon, and can undo it [gshipman223/IconCraft](https://github.com/gshipman223/IconCraft) ☆`15`
 1. Quick Look for Amiga disk images, IFF pictures and 8SVX sounds [gfazioli/floppeek](https://github.com/gfazioli/floppeek) ☆`5`
-1. Turn videos into storyboard images with smart frame selection [ixiehao/ShotMap](https://github.com/ixiehao/ShotMap) ☆`11`
-1. AI meeting notes on your Mac, with no bot and no cloud [MaquinaTech/Vauta](https://github.com/MaquinaTech/Vauta) ☆`10`
-1. Read like a Kindle on your Mac. Open-source EPUB, MOBI and AZW3 reader [chengffei/leaf](https://github.com/chengffei/leaf) ☆`8`
-1. Free, open-source macOS menu bar dictation that never leaves your Mac [tobymarks/inlaut](https://github.com/tobymarks/inlaut) ☆`7`
+1. Turns a video into a grid of frames you can adjust [ixiehao/ShotMap](https://github.com/ixiehao/ShotMap) ☆`11`
+1. Transcribes a call on the Mac and writes the minutes [MaquinaTech/Vauta](https://github.com/MaquinaTech/Vauta) ☆`10`
+1. Opens a book in its own window, with no library [chengffei/leaf](https://github.com/chengffei/leaf) ☆`8`
+1. Dictates German and English on the Mac, with no rewrite [tobymarks/inlaut](https://github.com/tobymarks/inlaut) ☆`7`
 1. Mac app and web UI for Apache, PHP, and database containers [KeepCoolCH/DockAMP](https://github.com/KeepCoolCH/DockAMP) ☆`8`
-1. A free, open-source drag-and-drop shelf for macOS [maxthegray/Perch](https://github.com/maxthegray/Perch) ☆`5`
+1. Holds files you drop, so you can drag them out again [maxthegray/Perch](https://github.com/maxthegray/Perch) ☆`5`
 
 
 
