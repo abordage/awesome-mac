@@ -1057,6 +1057,8 @@ categories:
             description: "Smooth mouse-wheel scrolling with adjustable speed"
           - url: https://github.com/asmvik/skhd
             description: "Runs hotkeys from a config file"
+          - url: https://github.com/founden-bot/alfred-slashtype
+            description: "Searches and pastes cloud snippets from Alfred"
           - url: https://github.com/khrykin/StrategrDesktop
       - name: Clipboard
         repos:
