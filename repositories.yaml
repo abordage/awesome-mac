@@ -127,7 +127,7 @@ categories:
           - url: https://github.com/opennookorg/betterwispr
             description: "Dictates into the focused app with an on-device model"
           - url: https://github.com/pantafive/stenografista
-            description: "Records a call, transcribes it, labels speakers, summarizes it"
+            description: "Records calls, transcribes and summarizes them on your Mac"
           - url: https://github.com/pasrom/meeting-transcriber
             description: "Records Teams, Zoom, or Webex and transcribes it locally"
           - url: https://github.com/rcourtman/presspeech
