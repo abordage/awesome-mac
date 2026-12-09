@@ -1009,6 +1009,8 @@ categories:
             description: "A free, native menu-bar-only to-do app for macOS - Now, Nxt, Ltr"
           - url: https://github.com/WINBIGFOX/TimeScribe
             description: "Tracks work hours, with no account"
+          - url: https://github.com/Yvsleyen00941/Hup
+            description: "Smashes the TikTok or Instagram tab shut while you study"
       - name: Automation
         repos:
           - url: https://github.com/alphaArgon/ScrollToZoom
