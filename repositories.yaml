@@ -986,6 +986,8 @@ categories:
         repos:
           - url: https://github.com/0fuz/ssh-tunnel-manager
             description: "Opens SSH port forwards, including a SOCKS proxy"
+          - url: https://github.com/az-13/mirrorcord
+            description: "Shows a USB-connected iPhone on the Mac and controls it"
           - url: https://github.com/lx2026/RelayBar
             description: "Forwards SSH ports and previews remote files from the menu bar"
           - url: https://github.com/pkhorenyan/termstead
