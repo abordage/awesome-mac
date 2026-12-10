@@ -1044,7 +1044,7 @@ categories:
           - url: https://github.com/reg2005/langSwitcher
             description: "Converts selected text into the right keyboard layout"
           - url: https://github.com/smresponsibilities/clickless
-            description: "Controls the pointer using keyboard grids (experimental macOS)."
+            description: "Keyboard-driven pointer grids (experimental macOS)."
           - url: https://github.com/ryleighnewman/InputConfig
             description: "Maps a game controller or MIDI device to keys and the mouse"
           - url: https://github.com/sindresorhus/Actions
