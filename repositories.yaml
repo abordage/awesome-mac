@@ -210,6 +210,8 @@ categories:
         description: "Chats through your own API key, in the app or any text field"
       - url: https://github.com/off-grid-ai/OGAD
         description: "Runs local models for chat, images, voice, and files"
+      - url: https://github.com/Orkas-AI/Orkas
+        description: "Local-first AI workspace for documents and project tasks."
       - url: https://github.com/osaurus-ai/osaurus
         description: "Runs local or cloud agents and keeps their memory on the Mac"
       - url: https://github.com/Round-Tower/M1K3
