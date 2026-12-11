@@ -1559,6 +1559,8 @@ categories:
             description: "Builds a dynamic wallpaper from the command line"
           - url: https://github.com/MMFoundation/WallpaperMachine
             description: "Plays Wallpaper Engine scenes and video on the desktop"
+          - url: https://github.com/aonetimeusername/velvane
+            description: "Plays a live wallpaper and adds desktop clocks and pictures"
       - name: Input
         repos:
           - url: https://github.com/alfital2/FlicKey
