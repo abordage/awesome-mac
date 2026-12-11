@@ -2094,8 +2094,8 @@ categories:
             description: "Docks Safari and Chrome Picture in Picture into the MacBook notch."
           - url: https://github.com/TheBoredTeam/boring.notch
             description: "Puts music, a calendar, and a file shelf in the notch"
-      - url: https://github.com/cyrus-cai/notchi
-        description: "Asks your own model from the notch and keeps the thread"
+          - url: https://github.com/cyrus-cai/notchi
+            description: "Asks your own model from the notch and keeps the thread"
       - name: Package Managers
         repos:
           - url: https://github.com/ihazgithub/TopOff
