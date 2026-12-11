@@ -816,6 +816,8 @@ categories:
             description: "Adds custom actions to the Finder context menu"
           - url: https://github.com/DenisVisualStudio/Finder-Grouping-Assistant
             description: "Groups and sorts every Finder window"
+          - url: https://github.com/Ji4n1ng/OpenInTerminal
+            description: "Opens the Finder selection in a terminal or an editor"
       - name: File Sharing
         repos:
           - url: https://github.com/dropper-devs/dropper
@@ -2020,6 +2022,8 @@ categories:
             description: "Shows CPU, memory, disk, and network; fork through Big Sur"
           - url: https://github.com/Toxblh/MTMR
             description: "Builds a custom Touch Bar layout"
+          - url: https://github.com/lihaoyun6/xHistory
+            description: "Shows command history from your shells in the menu bar"
       - name: Notch
         repos:
           - url: https://github.com/shobhit99/SuperIsland
@@ -2502,6 +2506,8 @@ categories:
             description: "Runs packages and scripts at boot, login, or on demand"
           - url: https://github.com/leaperone/smctl
             description: "Sets fan curves, charge limits, and power policy"
+          - url: https://github.com/rgcr/m-cli
+            description: "Changes Wi-Fi, the Dock, battery, and other settings from the terminal"
       - name: Cleanup
         repos:
           - url: https://github.com/AlexSergey/fresher
@@ -2582,14 +2588,6 @@ categories:
             description: "Connection Manager and Input Enhancer for macOS Terminal"
           - url: https://github.com/novadeck-org/novadeck
             description: "Runs Claude, Codex, OpenCode, and Pi in real terminals"
-      - name: Shell Utilities
-        repos:
-          - url: https://github.com/Ji4n1ng/OpenInTerminal
-            description: "Opens the Finder selection in a terminal or an editor"
-          - url: https://github.com/lihaoyun6/xHistory
-            description: "Shows command history from your shells in the menu bar"
-          - url: https://github.com/rgcr/m-cli
-            description: "Changes Wi-Fi, the Dock, battery, and other settings from the terminal"
   - name: Window Management
     repos:
       - url: https://github.com/Celve/Peninsula
