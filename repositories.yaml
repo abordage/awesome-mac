@@ -226,6 +226,8 @@ categories:
             description: "Organizes audio samples from a folder"
           - url: https://github.com/htsecurity/sbtfix
             description: "Native macOS menu-bar app for Sony headphones. Switch Noise"
+          - url: https://github.com/aonetimeusername/timbre
+            description: "Tunes all audio output for the speakers or headphones in use"
   - name: AI Chat
     repos:
       - url: https://github.com/alexrozanski/LlamaChat
