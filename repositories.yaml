@@ -846,8 +846,6 @@ categories:
             description: "Syncs folders with Syncthing from a menu-bar app"
       - name: File Utilities
         repos:
-          - url: https://github.com/aonez/Keka
-            description: "Packs and unpacks archives, including encrypted ones"
           - url: https://github.com/appledragon/everythingByMdfind
             description: "Searches files with Spotlight, and can preview them"
           - url: https://github.com/BitmatchApp/Bitmatch
@@ -858,10 +856,6 @@ categories:
             description: "Converts a dropped file, or prepares an image for the web"
           - url: https://github.com/FuzzyIdeas/Cling
             description: "Finds a file by a fuzzy name, from a bar over any app"
-          - url: https://github.com/idawnlight/ShichiZip
-            description: "Browses 7-Zip archives and can preview a file before extracting"
-          - url: https://github.com/kshah00/zipper
-            description: "Packs zip and 7z archives, and can encrypt them"
           - url: https://github.com/kzaremski/apple-notes-exporter
             description: "Exports Apple Notes, including iCloud, keeping folders"
           - url: https://github.com/nohajc/anylinuxfs
@@ -876,8 +870,6 @@ categories:
             description: "Hosts file manager for macOS"
           - url: https://github.com/rsyncOSX/RsyncUI
             description: "Runs saved rsync tasks from a window"
-          - url: https://github.com/sarensw/MacPacker
-            description: "Previews nested archives and extracts single files"
           - url: https://github.com/shenxianpeng/keelhaven
             description: "Encrypts folders and backs them up to storage you own"
           - url: https://github.com/shaojiankui/ProfilesManager
@@ -902,8 +894,6 @@ categories:
             description: "Disk-usage map for macOS, in the style of WinDirStat"
           - url: https://github.com/KeplSiv/FolderForge
             description: "Restyles folders and their subfolders from presets"
-          - url: https://github.com/gentpan/LiteZip
-            description: "Compresses to ZIP and 7z and opens RAR archives"
           - url: https://github.com/Himanshu-Sangshetti/twinfold
             description: "Turns identical files into clones that share disk space"
           - url: https://github.com/gahntpo/CSVEditor
@@ -929,6 +919,18 @@ categories:
           - url: https://github.com/deeplabua/deepocr
             description: "Make scanned PDFs and images searchable: adds an invisible text layer"
           - url: https://github.com/jbtule/cdto
+      - name: Archives
+        repos:
+          - url: https://github.com/aonez/Keka
+            description: "Packs and unpacks archives, including encrypted ones"
+          - url: https://github.com/idawnlight/ShichiZip
+            description: "Browses 7-Zip archives and can preview a file before extracting"
+          - url: https://github.com/kshah00/zipper
+            description: "Packs zip and 7z archives, and can encrypt them"
+          - url: https://github.com/sarensw/MacPacker
+            description: "Previews nested archives and extracts single files"
+          - url: https://github.com/gentpan/LiteZip
+            description: "Compresses to ZIP and 7z and opens RAR archives"
       - name: PDF
         repos:
           - url: https://github.com/Brkgng/ZapPDF
