@@ -132,6 +132,8 @@ categories:
             description: "Offline dictation and file transcription for the Mac"
           - url: https://github.com/TerrifiedBug/yap
             description: "On-device dictation and meeting transcription for macOS. Hold a key"
+          - url: https://github.com/lou1s19/Orbly
+            description: "Hold Fn, speak, and the text lands at the cursor"
       - name: Meetings
         repos:
           - url: https://github.com/Aayush9029/petal
@@ -222,6 +224,8 @@ categories:
             description: "Switches sample rate for Apple Music Lossless playback"
           - url: https://github.com/vincehi/pulp
             description: "Organizes audio samples from a folder"
+          - url: https://github.com/htsecurity/sbtfix
+            description: "Native macOS menu-bar app for Sony headphones. Switch Noise"
   - name: AI Chat
     repos:
       - url: https://github.com/alexrozanski/LlamaChat
@@ -1181,6 +1185,8 @@ categories:
             description: "Clipboard history for macOS, with screenshots and local sync"
           - url: https://github.com/yuzeguitarist/Deck
             description: "Clipboard history that stays on the Mac"
+          - url: https://github.com/supergodak/tameo
+            description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
       - name: Translation
         repos:
           - url: https://github.com/cosZone/MoePeek
@@ -1376,18 +1382,12 @@ categories:
             description: "Security Scanner for OSX"
           - url: https://github.com/olivierzol/fob
             description: "Keeps SSH keys in the Secure Enclave and opens them with a touch"
-          - url: https://github.com/supergodak/tameo
-            description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
-          - url: https://github.com/htsecurity/sbtfix
-            description: "Native macOS menu-bar app for Sony headphones. Switch Noise"
           - url: https://github.com/nejcar20/yowl
             description: "Yowl - a free, open-source MacBook theft alarm. Unplug it, close the lid"
           - url: https://github.com/jackofshadowz/envkeep
             description: "Secure, age-encrypted ENV-secret manager with a native macOS GUI"
           - url: https://github.com/jankesec/macharden
             description: "Enterprise-Grade macOS Security Hardening, Audit & Baseline Drift"
-          - url: https://github.com/lou1s19/Orbly
-            description: "Hold Fn, speak, and the text lands at the cursor"
           - url: https://github.com/arpitagarwal1301/wardlume
             description: "Lock your Mac keyboard & mouse, keep the screen visible"
           - url: https://github.com/sane-apps/SaneSales
