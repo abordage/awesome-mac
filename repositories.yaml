@@ -2276,8 +2276,8 @@ categories:
             description: "Apple Silicon monitor for the ANE, media engine, and bandwidth"
           - url: https://github.com/onmyway133/GifCapture
             description: "Gif capture app for macOS"
-          - url: https://github.com/awaseem/foqos
-            description: "Blocks iPhone apps and sites until an NFC tag or QR code is scanned"
+          - url: https://github.com/foqos-community/foqos
+            description: "Blocks apps and sites until an NFC tag or QR is scanned"
           - url: https://github.com/vinhnx/Clendar
             description: "Clendar - Minimal Calendar app. Written in SwiftUI"
           - url: https://github.com/br1sk/brisk
