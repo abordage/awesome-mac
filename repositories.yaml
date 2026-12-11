@@ -224,7 +224,6 @@ categories:
         description: "Chat client with MCP tools and memory on Mac, iPhone, and Watch"
   - name: Communication
     subcategories:
-
       - name: Collaboration
         repos:
           - url: https://github.com/FinchGram/FinchGram
