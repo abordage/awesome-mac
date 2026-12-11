@@ -2525,7 +2525,7 @@ categories:
           - url: https://github.com/bysiber/cleardisk
             description: "Shows and deletes developer caches"
           - url: https://github.com/bucabay/breathing-room-app
-            description: "Shows what fills your disk and proposes a cleanup plan."
+            description: "Shows what is using disk space and proposes a cleanup plan"
           - url: https://github.com/carloshpdoc/Harbofly
             description: "Finds developer caches and build folders and can delete them"
           - url: https://github.com/cypriennkeneng/depflush
