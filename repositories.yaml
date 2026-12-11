@@ -243,36 +243,34 @@ categories:
       - url: https://github.com/sozercan/ayna
         description: "Chat client with MCP tools and memory on Mac, iPhone, and Watch"
   - name: Communication
-    subcategories:
-      - name: Collaboration
-        repos:
-          - url: https://github.com/FinchGram/FinchGram
-            description: "Chats on Telegram, and is not an official client"
-          - url: https://github.com/mierau/hotline
-            description: "Chats, posts news, and shares files on a Hotline server"
-          - url: https://github.com/sindresorhus/caprine
-            description: "Facebook Messenger desktop app"
-          - url: https://github.com/overtake/TelegramSwift
-          - url: https://github.com/Codeux-Software/Textual
-            description: "Native IRC client"
-          - url: https://github.com/SwiftcordApp/Swiftcord
-            description: "A fully native Discord client for macOS built 100% in Swift!"
-          - url: https://github.com/freestylefly/WeChatBridge
-            description: "Forwards WeChat chats to an AI agent and Obsidian"
-          - url: https://github.com/stonesam92/ChitChat
-            description: "A native Mac app wrapper for WhatsApp Web"
-          - url: https://github.com/psychs/limechat
-            description: "IRC Client for Mac"
-          - url: https://github.com/adium/adium
-            description: "Chat client for XMPP, IRC, and other networks"
-          - url: https://github.com/tigase/beagle-im
-            description: "XMPP client for macOS based on TigaseSwift XMPP library"
-          - url: https://github.com/glaurent/MessagesHistoryBrowser
-            description: "Browses and searches the Messages history"
-          - url: https://github.com/SakuraCordApp/SakuraCord
-            description: "Native Discord client"
-          - url: https://github.com/hieunc229/mailflare-macos
-            description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
+    repos:
+      - url: https://github.com/FinchGram/FinchGram
+        description: "Chats on Telegram, and is not an official client"
+      - url: https://github.com/mierau/hotline
+        description: "Chats, posts news, and shares files on a Hotline server"
+      - url: https://github.com/sindresorhus/caprine
+        description: "Facebook Messenger desktop app"
+      - url: https://github.com/overtake/TelegramSwift
+      - url: https://github.com/Codeux-Software/Textual
+        description: "Native IRC client"
+      - url: https://github.com/SwiftcordApp/Swiftcord
+        description: "A fully native Discord client for macOS built 100% in Swift!"
+      - url: https://github.com/freestylefly/WeChatBridge
+        description: "Forwards WeChat chats to an AI agent and Obsidian"
+      - url: https://github.com/stonesam92/ChitChat
+        description: "A native Mac app wrapper for WhatsApp Web"
+      - url: https://github.com/psychs/limechat
+        description: "IRC Client for Mac"
+      - url: https://github.com/adium/adium
+        description: "Chat client for XMPP, IRC, and other networks"
+      - url: https://github.com/tigase/beagle-im
+        description: "XMPP client for macOS based on TigaseSwift XMPP library"
+      - url: https://github.com/glaurent/MessagesHistoryBrowser
+        description: "Browses and searches the Messages history"
+      - url: https://github.com/SakuraCordApp/SakuraCord
+        description: "Native Discord client"
+      - url: https://github.com/hieunc229/mailflare-macos
+        description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
