@@ -1110,6 +1110,8 @@ categories:
             description: "Smooths mouse-wheel scrolling and sets its direction"
           - url: https://github.com/AntonMazur/SmoothWheel
             description: "Smooth mouse-wheel scrolling with adjustable speed"
+          - url: https://github.com/aonetimeusername/thrum
+            description: "Adds haptic feedback to trackpad scrolls, pinches, and swipes"
       - name: Clipboard
         repos:
           - url: https://github.com/Dhahd/ClipPocket
