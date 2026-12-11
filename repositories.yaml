@@ -60,8 +60,6 @@ categories:
             description: "Offline music player for mac"
       - name: Production
         repos:
-          - url: https://github.com/vincehi/pulp
-            description: "Organizes audio samples from a folder"
       - name: Utilities
         repos:
           - url: https://github.com/a692570/bolo
@@ -188,6 +186,8 @@ categories:
             description: "Dictates on Mac, Windows, and iPhone"
           - url: https://github.com/znat/parrotflow
             description: "Dictates on the device, then applies your own rewrite rules"
+          - url: https://github.com/vincehi/pulp
+            description: "Organizes audio samples from a folder"
   - name: AI Chat
     repos:
       - url: https://github.com/alexrozanski/LlamaChat
@@ -229,8 +229,6 @@ categories:
 
       - name: Email Clients
         repos:
-          - url: https://github.com/hieunc229/mailflare-macos
-            description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
       - name: Collaboration
         repos:
           - url: https://github.com/FinchGram/FinchGram
@@ -258,6 +256,8 @@ categories:
             description: "Browses and searches the Messages history"
           - url: https://github.com/SakuraCordApp/SakuraCord
             description: "Native Discord client"
+          - url: https://github.com/hieunc229/mailflare-macos
+            description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
@@ -397,10 +397,6 @@ categories:
     subcategories:
       - name: API Tools
         repos:
-          - url: https://github.com/RockxyApp/Rockxy
-            description: Native macOS HTTP debugging proxy
-          - url: https://github.com/teologov/ReqRes
-            description: "Captures HTTP traffic and lets an agent read it"
       - name: Code Editors
         repos:
           - url: https://github.com/AuroraEditor/AuroraEditor
@@ -684,6 +680,10 @@ categories:
             description: "Minimal macOS utility for opening unsigned or quarantined"
           - url: https://github.com/deeplabua/deepdoc
             description: "Convert any document to clean Markdown in one command"
+          - url: https://github.com/RockxyApp/Rockxy
+            description: Native macOS HTTP debugging proxy
+          - url: https://github.com/teologov/ReqRes
+            description: "Captures HTTP traffic and lets an agent read it"
       - name: Version Control
         repos:
           - url: https://github.com/Shikkic/gitbar
@@ -904,6 +904,7 @@ categories:
           - url: https://github.com/jbtule/cdto
           - url: https://github.com/DenisVisualStudio/Finder-Grouping-Assistant
             description: "Groups and sorts every Finder window"
+          - url: https://github.com/vishaltelangre/bindPDF
   - name: Gaming
     repos:
       - url: https://github.com/frankea/Whisky
@@ -1269,7 +1270,6 @@ categories:
             description: "Reads Markdown with a file tree and a rendered preview"
       - name: Research
         repos:
-          - url: https://github.com/vishaltelangre/bindPDF
       - name: RSS
         repos:
           - url: https://github.com/Ranchero-Software/NetNewsWire
