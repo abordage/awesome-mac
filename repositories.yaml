@@ -1316,10 +1316,6 @@ categories:
             description: "Fills Vaultwarden and Bitwarden logins, including passkeys"
       - name: System Security
         repos:
-          - url: https://github.com/dweep-desai/FaceGate-Mac
-            description: "Unlocks chosen apps with your face or Touch ID"
-          - url: https://github.com/iharshitmaurya/HeyMac
-            description: "Unlocks the lock screen and chosen apps with your face"
           - url: https://github.com/objective-see/BlockBlock
             description: "Watches the locations programs use to persist"
           - url: https://github.com/objective-see/DylibHijackScanner
@@ -1350,8 +1346,6 @@ categories:
             description: "OS X Auditor is a free Mac OS X computer forensics tool"
           - url: https://github.com/usnistgov/macos_security
             description: "Builds profiles and scripts for Apple security rules"
-          - url: https://github.com/jonnyoo/glance
-            description: "Unlocks the Mac with your face"
           - url: https://github.com/alichtman/stronghold
             description: "Easily configure macOS security settings from the terminal"
           - url: https://github.com/ydkhatri/mac_apt
@@ -1370,14 +1364,10 @@ categories:
             description: "This framework is for fuzzing OSX kernel"
           - url: https://github.com/momenbasel/puresnitch
             description: "Blocks each app's connections and shows them on a map"
-          - url: https://github.com/dutkiewiczmaciej/MakLock
-            description: "Locks apps with Touch ID, Apple Watch, or trusted Wi-Fi"
           - url: https://github.com/thousandflowers/Raccoon
             description: "Audits Macs, reports the system, and runs checks over SSH"
           - url: https://github.com/djadmin/fort
             description: "Runs security checks, fixes what it can, and writes a report"
-          - url: https://github.com/Lorenzo-Coslado/macos-faceid
-            description: "Unlocks sudo with your face, on the device"
           - url: https://github.com/rodionovd/task_vaccine
             description: "Yet another code injection library for macOS"
           - url: https://github.com/craigjbass/clearancekit
@@ -1404,6 +1394,18 @@ categories:
             description: "On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe"
           - url: https://github.com/doug-leith/appFirewall
             description: "Shows and blocks network connections for each Mac app"
+      - name: Unlock
+        repos:
+          - url: https://github.com/dweep-desai/FaceGate-Mac
+            description: "Unlocks chosen apps with your face or Touch ID"
+          - url: https://github.com/iharshitmaurya/HeyMac
+            description: "Unlocks the lock screen and chosen apps with your face"
+          - url: https://github.com/jonnyoo/glance
+            description: "Unlocks the Mac with your face"
+          - url: https://github.com/dutkiewiczmaciej/MakLock
+            description: "Locks apps with Touch ID, Apple Watch, or trusted Wi-Fi"
+          - url: https://github.com/Lorenzo-Coslado/macos-faceid
+            description: "Unlocks sudo with your face, on the device"
   - name: System Tools
     subcategories:
       - name: Desktop & System
