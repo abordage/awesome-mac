@@ -2417,8 +2417,6 @@ categories:
             description: "Places SIP calls, with transfer, conference, and contacts"
           - url: https://github.com/cursorvoice/cursor-voice
             description: "Drives the Mac by voice through the OpenAI Realtime API"
-          - url: https://github.com/jlong/TrelloApp
-            description: "A simple unofficial wrapper application for Trello.com. No longer"
           - url: https://github.com/kaphacius/just-tags
             description: "Decodes EMV card tags from hex or base64"
           - url: https://github.com/Ryware/Headroom
