@@ -62,16 +62,12 @@ categories:
         repos:
           - url: https://github.com/a692570/bolo
             description: "Dictates into any app through your Telnyx key"
-          - url: https://github.com/Aayush9029/petal
-            description: "Transcribes audio on the device"
           - url: https://github.com/AssemblyAI/blurt
             description: "Dictates through your AssemblyAI key and pastes the text"
           - url: https://github.com/Beingpax/VoiceInk
             description: "Dictates on the device and can use the text on screen"
           - url: https://github.com/Berliner187/Golosok
             description: "Dictates into the focused app and transcribes media"
-          - url: https://github.com/Bouliw/earshot
-            description: "Transcribes an app on the device and tells the voices apart"
           - url: https://github.com/chayapats/oliv
             description: "Dictates Thai and English into the focused app, on the device"
           - url: https://github.com/conrader/plainsay
@@ -82,42 +78,28 @@ categories:
             description: "Pastes speech from Deepgram while Fn is held"
           - url: https://github.com/FrigadeHQ/yap
             description: "Dictates with Apple's speech framework, on the device"
-          - url: https://github.com/gsamat/amanu
-            description: "Records a call on its own and transcribes it on Mac or Windows"
-          - url: https://github.com/humanitas-labs/quill
-            description: "Records a call as two tracks and transcribes it on the device"
           - url: https://github.com/kdcokenny/OpenDictation
             description: "Dictates on the device and pastes the text"
           - url: https://github.com/larryxiao/openquack
             description: "Dictates at the cursor, and the audio stays on the Mac"
           - url: https://github.com/larshurrelb/quicktalk-app
             description: "Dictates with your Gemini key, or with Whisper on the Mac"
-          - url: https://github.com/maddylaneeee/ShengJi
-            description: "Transcribes mic, media, and system audio and burns subtitles"
           - url: https://github.com/marswaveai/TypeNo
             description: "Dictates into the focused app, on the device"
           - url: https://github.com/nickustinov/typester-macos
             description: "Dictates into any app through your Soniox or Deepgram key"
           - url: https://github.com/opennookorg/betterwispr
             description: "Dictates into the focused app with an on-device model"
-          - url: https://github.com/pantafive/stenografista
-            description: "Records calls, transcribes and summarizes them on your Mac"
-          - url: https://github.com/pasrom/meeting-transcriber
-            description: "Records Teams, Zoom, or Webex and transcribes it locally"
           - url: https://github.com/rcourtman/presspeech
             description: "Dictates at the cursor with Parakeet, and nothing is uploaded"
           - url: https://github.com/ryleighnewman/YapToText
             description: "Dictates into any app, with speech and cleanup on the Mac"
           - url: https://github.com/saurabhav88/EnviousWispr
             description: "Dictates on the device, and can transcribe a meeting"
-          - url: https://github.com/scaccogatto/nastro
-            description: "Records a call from the mic and system audio, then transcribes it"
           - url: https://github.com/shimoverse/openvoiceflow
             description: "Dictates at the cursor and can rewrite the words"
           - url: https://github.com/sonor-studio/Sonor
             description: "Turns speech into text on the device"
-          - url: https://github.com/teconomix/local-transcriber
-            description: "Records a meeting on the Mac and names who spoke"
           - url: https://github.com/tobymarks/inlaut
             description: "Dictates German and English on the Mac, with no rewrite"
           - url: https://github.com/TypeWhisper/typewhisper-mac
@@ -128,10 +110,6 @@ categories:
             description: "Transcribes a file or dictates, on the device, with Qwen"
           - url: https://github.com/writingmate/aidictation
             description: Native voice-to-text with offline and cloud cleanup
-          - url: https://github.com/GeiserX/akou
-            description: Call recorder with on-device transcription and speaker labels
-          - url: https://github.com/halinskiy/Corder
-            description: "Meeting recorder with no bot: mic and system audio, local Whisper"
           - url: https://github.com/xingbofeng/VoxFlow
             description: "Dictates on Mac, Windows, and iPhone"
           - url: https://github.com/znat/parrotflow
@@ -140,8 +118,6 @@ categories:
             description: "Free, open-source offline dictation and transcription for macOS"
           - url: https://github.com/Thesimpleex/steno
             description: "Hold a key and dictate locally into the cursor"
-          - url: https://github.com/Ljove02/AIT-AiTranscribe-MacOS
-            description: "Offline macOS menu bar app for speech-to-text"
           - url: https://github.com/sanvibyfish/OwlWhisper
             description: "Local voice input for macOS - hold a hotkey, speak, release"
           - url: https://github.com/Zer0codestuff/whisperdrop-2
@@ -156,6 +132,46 @@ categories:
             description: "Offline dictation and file transcription for the Mac"
           - url: https://github.com/TerrifiedBug/yap
             description: "On-device dictation and meeting transcription for macOS. Hold a key"
+      - name: Meetings
+        repos:
+          - url: https://github.com/Aayush9029/petal
+            description: "Transcribes audio on the device"
+          - url: https://github.com/Bouliw/earshot
+            description: "Transcribes an app on the device and tells the voices apart"
+          - url: https://github.com/gsamat/amanu
+            description: "Records a call on its own and transcribes it on Mac or Windows"
+          - url: https://github.com/humanitas-labs/quill
+            description: "Records a call as two tracks and transcribes it on the device"
+          - url: https://github.com/maddylaneeee/ShengJi
+            description: "Transcribes mic, media, and system audio and burns subtitles"
+          - url: https://github.com/pantafive/stenografista
+            description: "Records calls, transcribes and summarizes them on your Mac"
+          - url: https://github.com/pasrom/meeting-transcriber
+            description: "Records Teams, Zoom, or Webex and transcribes it locally"
+          - url: https://github.com/scaccogatto/nastro
+            description: "Records a call from the mic and system audio, then transcribes it"
+          - url: https://github.com/teconomix/local-transcriber
+            description: "Records a meeting on the Mac and names who spoke"
+          - url: https://github.com/GeiserX/akou
+            description: Call recorder with on-device transcription and speaker labels
+          - url: https://github.com/halinskiy/Corder
+            description: "Meeting recorder with no bot: mic and system audio, local Whisper"
+          - url: https://github.com/Ljove02/AIT-AiTranscribe-MacOS
+            description: "Offline macOS menu bar app for speech-to-text"
+          - url: https://github.com/juinwei7/Shiyin
+            description: "Records Zoom, Meet, and Teams on the Mac and transcribes them there"
+          - url: https://github.com/Digisensus/digisensus-recorder
+            description: "Records Zoom, Meet, and Teams calls, then names speakers"
+          - url: https://github.com/MaquinaTech/Vauta
+            description: "Transcribes a call on the Mac and writes the minutes"
+          - url: https://github.com/tancheng33/tingo
+            description: "Writes meeting minutes on the device, each line linked to the audio"
+          - url: https://github.com/louiskl/Earnote
+            description: "Records lectures, meetings and calls and writes structured notes"
+          - url: https://github.com/ariso-ai/oats
+            description: "Writes meeting notes from a transcript, on the Mac or in the cloud"
+          - url: https://github.com/scosman/Biscotti
+            description: "Records a meeting and labels the speakers, on the device"
       - name: Utilities
         repos:
           - url: https://github.com/andreypudov/core-eq
@@ -180,8 +196,6 @@ categories:
             description: "Sets each app's volume and pauses music for other audio"
           - url: https://github.com/melissa-pereira-deel/home-rec
             description: "Records system audio, one app, or the mic as a WAV"
-          - url: https://github.com/scosman/Biscotti
-            description: "Records a meeting and labels the speakers, on the device"
           - url: https://github.com/Shuail135/CamiTune
             description: "Equalizes all audio and sets the volume of each app"
           - url: https://github.com/snap-sites/SoundMax
@@ -1245,12 +1259,8 @@ categories:
             description: "Edits Markdown with the preview in the same view"
           - url: https://github.com/insidegui/NoteTaker
             description: "Notes for macOS and iOS, synced with Realm and CloudKit"
-          - url: https://github.com/juinwei7/Shiyin
-            description: "Records Zoom, Meet, and Teams on the Mac and transcribes them there"
           - url: https://github.com/migsilva89/imark
             description: "Markdown reader that follows saves and stores comments in the file"
-          - url: https://github.com/ariso-ai/oats
-            description: "Writes meeting notes from a transcript, on the Mac or in the cloud"
           - url: https://github.com/jamiedavenport/capd
             description: "Captures pages, notes, and images, then searches them locally"
           - url: https://github.com/AlexW00/Zettel
@@ -1261,12 +1271,6 @@ categories:
             description: "Notes that ChatGPT, Claude, and Codex can read and edit"
           - url: https://github.com/gentpan/LiteMD
             description: "Edits Markdown with a live preview, 20 themes, and format conversion"
-          - url: https://github.com/tancheng33/tingo
-            description: "Writes meeting minutes on the device, each line linked to the audio"
-          - url: https://github.com/louiskl/Earnote
-            description: "Records lectures, meetings and calls and writes structured notes"
-          - url: https://github.com/Digisensus/digisensus-recorder
-            description: "Records Zoom, Meet, and Teams calls, then names speakers"
           - url: https://github.com/maxmilian/markout
             description: "Native Markdown editor for Apple Silicon"
           - url: https://github.com/akopulko/notra
@@ -1279,8 +1283,6 @@ categories:
             description: "Native macOS manual for your own setup: one Markdown page"
           - url: https://github.com/mikagosz/NoteM
             description: "Native macOS notes app that stores every note as a plain folder on disk"
-          - url: https://github.com/MaquinaTech/Vauta
-            description: "Transcribes a call on the Mac and writes the minutes"
           - url: https://github.com/timurverevkin/Vasa
             description: "Infinite canvas for notes, images, links, and audio"
           - url: https://github.com/davidhoo/MarkdownReader
