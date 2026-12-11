@@ -58,8 +58,6 @@ categories:
             description: "Plays DSD, Atmos, TrueHD, and DTS bit-perfect"
           - url: https://github.com/YashvardhanATRgithub/Sangeet
             description: "Offline music player for mac"
-      - name: Production
-        repos:
       - name: Utilities
         repos:
           - url: https://github.com/a692570/bolo
@@ -227,8 +225,6 @@ categories:
   - name: Communication
     subcategories:
 
-      - name: Email Clients
-        repos:
       - name: Collaboration
         repos:
           - url: https://github.com/FinchGram/FinchGram
@@ -395,8 +391,6 @@ categories:
             description: "Records the screen and camera"
   - name: Developer Tools
     subcategories:
-      - name: API Tools
-        repos:
       - name: Code Editors
         repos:
           - url: https://github.com/AuroraEditor/AuroraEditor
@@ -1268,8 +1262,6 @@ categories:
             description: "Infinite canvas for notes, images, links, and audio"
           - url: https://github.com/davidhoo/MarkdownReader
             description: "Reads Markdown with a file tree and a rendered preview"
-      - name: Research
-        repos:
       - name: RSS
         repos:
           - url: https://github.com/Ranchero-Software/NetNewsWire
