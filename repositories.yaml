@@ -945,7 +945,7 @@ categories:
   - name: Gaming
     repos:
       - url: https://github.com/frankea/Whisky
-        description: "Runs Windows apps and games with Wine; a fork of the archived project"
+        description: "Runs Windows apps and games with Wine"
       - url: https://github.com/OpenEmu/OpenEmu
         description: "Plays retro game ROMs"
       - url: https://github.com/PlayCover/PlayCover
@@ -1219,7 +1219,7 @@ categories:
             description: "Reads math PDFs, links references, and checks derivations"
           - url: https://github.com/NSGod/ichm
           - url: https://github.com/MaddTheSane/Simple-Comic
-            description: "Reads comics, with selectable text; upstream is abandoned"
+            description: "Reads comics, with selectable text"
           - url: https://github.com/tuxu/nbviewer-app
             description: "A Jupyter notebook viewer for macOS"
           - url: https://github.com/ssamadgh/WWDCsrt
