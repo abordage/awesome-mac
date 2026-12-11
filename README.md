@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-mac?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-859-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-mac?color=blue)](https://github.com/abordage/awesome-mac/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-1,974,231-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-1,974,233-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-mac)](LICENSE)
 
 
@@ -886,7 +886,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Reminds you to move after you have been sitting [lifedever/health-tick-release](https://github.com/lifedever/health-tick-release) ☆`470`
 - Shows Claude and Codex limits, including 5-hour and weekly windows [f-is-h/Usage4Claude](https://github.com/f-is-h/Usage4Claude) ☆`425`
 - Shows Pi-hole statistics [Bunn/PiStats](https://github.com/Bunn/PiStats) ☆`411`
-- Shows Claude Code, Codex, and Grok CLI quota and the reset time [aqua5230/usage](https://github.com/aqua5230/usage) ☆`397`
+- Shows Claude Code, Codex, and Grok CLI quota and the reset time [aqua5230/usage](https://github.com/aqua5230/usage) ☆`398`
 - Battery, network, and volume in one macOS menu-bar icon [Mikeli7666/DuoBar](https://github.com/Mikeli7666/DuoBar) ☆`403`
 - Replaces the menu bar with themes and widgets, without scripts [stablebox/StableBar](https://github.com/stablebox/StableBar) ☆`389`
 - Shows Claude.ai usage in the menu bar [Artzainnn/ClaudeUsageBar](https://github.com/Artzainnn/ClaudeUsageBar) ☆`355`
@@ -1087,7 +1087,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Uninstall Mac apps with every file they leave behind, and see why [TuguiDragos/Peel](https://github.com/TuguiDragos/Peel) ☆`789`
 - Shows and deletes developer caches [bysiber/cleardisk](https://github.com/bysiber/cleardisk) ☆`773`
 - Removes an app and the files it leaves behind [gostonx/uninstally](https://github.com/gostonx/uninstally) ☆`769`
-- Cleans developer files and marks how risky each group is [AlexSergey/fresher](https://github.com/AlexSergey/fresher) ☆`512`
+- Cleans developer files and marks how risky each group is [AlexSergey/fresher](https://github.com/AlexSergey/fresher) ☆`513`
 - Groups files by app and moves them to the Trash [Lcharvol/MacSift](https://github.com/Lcharvol/MacSift) ☆`274`
 - Cleans caches, clones an app, and can sideload an IPA [iosrxwy/MacAssistant](https://github.com/iosrxwy/MacAssistant) ☆`266`
 - Finds large files, duplicates, and developer caches [AlexTkDev/MacOSCleaner](https://github.com/AlexTkDev/MacOSCleaner) ☆`170`
@@ -1224,6 +1224,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Encrypted API keys for coding agents, with approval on each use [sudoHG/AskKey](https://github.com/sudoHG/AskKey) ☆`11`
 1. Edits code on the GPU, with Git and several agents [cresohq/cresoedit](https://github.com/cresohq/cresoedit) ☆`13`
 1. Opens a panel at the top for media, files, and AI work [wzz6423/zisla](https://github.com/wzz6423/zisla) ☆`14`
+1. Quick Look for Amiga disk images, IFF pictures and 8SVX sounds [gfazioli/floppeek](https://github.com/gfazioli/floppeek) ☆`9`
 1. Lock your Mac keyboard & mouse, keep the screen visible [arpitagarwal1301/wardlume](https://github.com/arpitagarwal1301/wardlume) ☆`7`
 1. Shows which users and apps are using memory [sown-oss/MemStats](https://github.com/sown-oss/MemStats) ☆`13`
 1. Runs chat, voice, and a knowledge graph on the Mac [Round-Tower/M1K3](https://github.com/Round-Tower/M1K3) ☆`7`
@@ -1270,9 +1271,12 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Starts virtual machines, switches, and cables from one file [rayanparsa/vz](https://github.com/rayanparsa/vz) ☆`8`
 1. Offline macOS menu bar app for speech-to-text [Ljove02/AIT-AiTranscribe-MacOS](https://github.com/Ljove02/AIT-AiTranscribe-MacOS) ☆`14`
 1. Opens or hides a group of apps from a Dock popup [ercanatay/cybokron-dock-groups](https://github.com/ercanatay/cybokron-dock-groups) ☆`13`
-1. Menu-bar limits for several Claude and Codex accounts [jettoai/tally](https://github.com/jettoai/tally) ☆`9`
 
 
+
+## Related
+
+- [awesome-mcp](https://github.com/abordage/awesome-mcp) - MCP servers, clients, and frameworks worth wiring up
 
 ## Contributing
 
