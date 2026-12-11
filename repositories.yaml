@@ -2598,6 +2598,8 @@ categories:
             description: "Connection Manager and Input Enhancer for macOS Terminal"
           - url: https://github.com/novadeck-org/novadeck
             description: "Runs Claude, Codex, OpenCode, and Pi in real terminals"
+          - url: https://github.com/halinskiy/qeepl
+            description: "Lays out terminals, coding agents and their notes on a canvas"
   - name: Window Management
     repos:
       - url: https://github.com/Celve/Peninsula
