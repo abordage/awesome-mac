@@ -1440,18 +1440,6 @@ categories:
             description: "Replaces Launchpad with a fullscreen grid or a window"
           - url: https://github.com/HasBrain/MacOS-DPIManager
             description: "Turns on HiDPI scaling for an external display"
-          - url: https://github.com/jaywcjlove/vidwall
-            description: "Sets a video or a page as the wallpaper; the app is closed source"
-          - url: https://github.com/jaywcjlove/vidwall-hub
-            description: "Sets a video as the lock-screen wallpaper; the app is closed"
-          - url: https://github.com/jedbrnth-eng/lucid-live-wallpaper
-            description: "Plays 4K loops and Apple Aerials as the wallpaper"
-          - url: https://github.com/jipika/WaifuX
-            description: "Sets still or moving wallpapers and can replace app icons"
-          - url: https://github.com/JohnCoates/Aerial
-            description: "Apple TV aerial screensaver; this repo is the old .saver build"
-          - url: https://github.com/kageroumado/phosphene
-            description: "Plays your videos or Wallpaper Engine scenes on the desktop"
           - url: https://github.com/Kelvanic/deckle
             description: "Lays a paper-grain texture over the screen"
           - url: https://github.com/keycastr/keycastr
@@ -1484,8 +1472,6 @@ categories:
             description: "Folds the desktop away as the lid closes"
           - url: https://github.com/rewhex/better-launchpad
             description: "Searchable, reorderable replacement for Launchpad"
-          - url: https://github.com/rlxone/Equinox
-            description: "Builds a solar or time-based dynamic wallpaper"
           - url: https://github.com/mangerlahn/Latest
             description: "Shows which installed apps have an update"
           - url: https://github.com/kaunteya/MacCacheCleaner
@@ -1493,8 +1479,6 @@ categories:
             description: "Replaces Launchpad on macOS 26, and is based on LaunchNow"
           - url: https://github.com/Rydersel/Candela
             description: "Tracks OLED wear and sets brightness on external monitors"
-          - url: https://github.com/sindresorhus/Plash
-            description: "Uses a website as the desktop wallpaper"
           - url: https://github.com/jasonjmcghee/rem
             description: Record and search everything you view on Mac
           - url: https://github.com/dteoh/SlowQuitApps
@@ -1535,20 +1519,38 @@ categories:
             description: "Inserts an emoji, a symbol, or a GIF from a shortcode"
           - url: https://github.com/writronic/MaCursor
             description: "Applies a cursor theme, with shots, translation, and gestures"
-          - url: https://github.com/yueseqaz/SakuraWallpaper
-            description: "Plays a video as the desktop wallpaper"
           - url: https://github.com/Yvsleyen00941/Frostline
             description: "Snow piles up on your windows, and a little red plow clears it"
           - url: https://github.com/felixhageloh/uebersicht
             description: "Shows desktop widgets written in JavaScript"
-          - url: https://github.com/mczachurski/wallpapper
-            description: "Builds a dynamic wallpaper from the command line"
           - url: https://github.com/quicksilver/Quicksilver
             description: "Launches apps and runs commands from the keyboard"
-          - url: https://github.com/MMFoundation/WallpaperMachine
-            description: "Plays Wallpaper Engine scenes and video on the desktop"
           - url: https://github.com/smresponsibilities/diypets
             description: "Shows desktop pets, and an agent can drive them"
+      - name: Wallpaper
+        repos:
+          - url: https://github.com/jaywcjlove/vidwall
+            description: "Sets a video or a page as the wallpaper; the app is closed source"
+          - url: https://github.com/jaywcjlove/vidwall-hub
+            description: "Sets a video as the lock-screen wallpaper; the app is closed"
+          - url: https://github.com/jedbrnth-eng/lucid-live-wallpaper
+            description: "Plays 4K loops and Apple Aerials as the wallpaper"
+          - url: https://github.com/jipika/WaifuX
+            description: "Sets still or moving wallpapers and can replace app icons"
+          - url: https://github.com/JohnCoates/Aerial
+            description: "Apple TV aerial screensaver; this repo is the old .saver build"
+          - url: https://github.com/kageroumado/phosphene
+            description: "Plays your videos or Wallpaper Engine scenes on the desktop"
+          - url: https://github.com/rlxone/Equinox
+            description: "Builds a solar or time-based dynamic wallpaper"
+          - url: https://github.com/sindresorhus/Plash
+            description: "Uses a website as the desktop wallpaper"
+          - url: https://github.com/yueseqaz/SakuraWallpaper
+            description: "Plays a video as the desktop wallpaper"
+          - url: https://github.com/mczachurski/wallpapper
+            description: "Builds a dynamic wallpaper from the command line"
+          - url: https://github.com/MMFoundation/WallpaperMachine
+            description: "Plays Wallpaper Engine scenes and video on the desktop"
       - name: Input
         repos:
           - url: https://github.com/alfital2/FlicKey
