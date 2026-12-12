@@ -2170,6 +2170,8 @@ categories:
             description: "Shows mobile apps and provisioning profiles in Quick Look"
       - name: System Utilities
         repos:
+          - url: https://github.com/AI-Labz-AI/atlas-care-core
+            description: "Reads CPU, memory, swap, and storage without changing the Mac"
           - url: https://github.com/acrogenesis/macchanger
             description: "Sets or randomizes the network address on Apple silicon"
           - url: https://github.com/autopkg/autopkg
