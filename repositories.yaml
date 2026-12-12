@@ -226,6 +226,8 @@ categories:
             description: "Organizes audio samples from a folder"
           - url: https://github.com/htsecurity/sbtfix
             description: "Native macOS menu-bar app for Sony headphones. Switch Noise"
+          - url: https://github.com/aonetimeusername/timbre
+            description: "Tunes all audio output for the speakers or headphones in use"
   - name: AI Chat
     repos:
       - url: https://github.com/alexrozanski/LlamaChat
@@ -1110,6 +1112,8 @@ categories:
             description: "Smooths mouse-wheel scrolling and sets its direction"
           - url: https://github.com/AntonMazur/SmoothWheel
             description: "Smooth mouse-wheel scrolling with adjustable speed"
+          - url: https://github.com/aonetimeusername/thrum
+            description: "Adds haptic feedback to trackpad scrolls, pinches, and swipes"
       - name: Clipboard
         repos:
           - url: https://github.com/Dhahd/ClipPocket
@@ -1555,6 +1559,8 @@ categories:
             description: "Builds a dynamic wallpaper from the command line"
           - url: https://github.com/MMFoundation/WallpaperMachine
             description: "Plays Wallpaper Engine scenes and video on the desktop"
+          - url: https://github.com/aonetimeusername/velvane
+            description: "Plays a live wallpaper and adds desktop clocks and pictures"
       - name: Input
         repos:
           - url: https://github.com/alfital2/FlicKey
