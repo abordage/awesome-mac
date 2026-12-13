@@ -457,6 +457,8 @@ categories:
             description: "Runs coding agents in isolated copies of the repo"
           - url: https://github.com/cresohq/cresoedit
             description: "Edits code on the GPU, with Git and several agents"
+          - url: https://github.com/nks-hub/textida
+            description: "Edits files larger than RAM, with text, hex, and Markdown views"
       - name: Databases
         repos:
           - url: https://github.com/bdash-app/bdash
