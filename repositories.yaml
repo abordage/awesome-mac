@@ -54,7 +54,7 @@ categories:
             description: "Plays local FLAC, MP3, WAV, and M4A files"
           - url: https://github.com/ShikiSuen/MadTunes
             description: "Gapless player that leaves the audio untouched"
-          - url: https://github.com/szeremeta1/Vespertine
+          - url: https://github.com/vespertineapp/Vespertine
             description: "Plays DSD, Atmos, TrueHD, and DTS bit-perfect"
           - url: https://github.com/YashvardhanATRgithub/Sangeet
             description: "Offline music player for mac"
@@ -270,8 +270,7 @@ categories:
         description: "Chats, posts news, and shares files on a Hotline server"
       - url: https://github.com/sindresorhus/caprine
         description: "Facebook Messenger desktop app"
-      - url: https://github.com/overtake/TelegramSwift
-      - url: https://github.com/Codeux-Software/Textual
+      - url: https://github.com/blendbyte/Textual
         description: "Native IRC client"
       - url: https://github.com/SwiftcordApp/Swiftcord
         description: "A fully native Discord client for macOS built 100% in Swift!"
@@ -390,8 +389,6 @@ categories:
             description: Lightweight macOS screen recorder
           - url: https://github.com/apoorvdarshan/TetherShot
             description: Pixel-perfect iPhone screen capture over USB or Wi-Fi
-          - url: https://github.com/ahkohd/Notate.app
-            description: Annotate frozen screen states and animation frames
           - url: https://github.com/duongductrong/Snapzy
             description: "Takes screenshots and records the screen"
           - url: https://github.com/fayazara/Screendrop
@@ -486,8 +483,6 @@ categories:
         repos:
           - url: https://github.com/mmattozzi/cocoa-rest-client
             description: "A free, native Apple macOS app for testing HTTP/REST"
-          - url: https://github.com/RockxyApp/Rockxy
-            description: Native macOS HTTP debugging proxy
           - url: https://github.com/teologov/ReqRes
             description: "Captures HTTP traffic and lets an agent read it"
       - name: Developer Utilities
@@ -636,7 +631,7 @@ categories:
             description: "Desktop coding agent for local models or your own keys"
           - url: https://github.com/sudoHG/AskKey
             description: "Encrypted API keys for coding agents, with approval on each use"
-          - url: https://github.com/suobset/hexa
+          - url: https://github.com/improvim/hexa
             description: "Converts hex, decimal, octal, and binary in the menu bar"
           - url: https://github.com/sveinbjornt/Platypus
             description: "Wraps a script as a Mac app, with a window, droplet, or menu"
@@ -796,8 +791,6 @@ categories:
         repos:
           - url: https://github.com/andronasef/shark
             description: "File manager with tabs, split panes, and a terminal"
-          - url: https://github.com/benny-cz/FileCat
-            description: "Multi-panel file manager (macOS 26+ on Apple silicon, preview)."
           - url: https://github.com/cristipufu/strata-files
             description: "Browses files from the keyboard, with two panes"
           - url: https://github.com/raguay/ModalFileManager
@@ -870,7 +863,7 @@ categories:
             description: "Shows disk, server, and cloud usage as a sunburst"
           - url: https://github.com/RobinNaumann/disko
             description: "Shows how much space each folder and file uses"
-          - url: https://github.com/NeoPanic/Glim
+          - url: https://github.com/glimapp/glim
             description: "Views Markdown, JSON, PDF, images, and source together"
           - url: https://github.com/2ndalpha/gasmask
             description: "Hosts file manager for macOS"
@@ -933,7 +926,7 @@ categories:
             description: "Browses 7-Zip archives and can preview a file before extracting"
           - url: https://github.com/kshah00/zipper
             description: "Packs zip and 7z archives, and can encrypt them"
-          - url: https://github.com/sarensw/MacPacker
+          - url: https://github.com/MacPacker/MacPacker
             description: "Previews nested archives and extracts single files"
           - url: https://github.com/gentpan/LiteZip
             description: "Compresses to ZIP and 7z and opens RAR archives"
@@ -1004,10 +997,8 @@ categories:
             description: "Native macOS SwiftUI GUI and wrapper for yt-dlp and FFmpeg"
       - name: Network Analysis
         repos:
-          - url: https://github.com/seifip/kilobat-cli
+          - url: https://github.com/72-Hands/kilobat-cli
             description: "Diagnoses Wi-Fi, DNS, and which apps use the network"
-          - url: https://github.com/RockxyApp/Tracexy
-            description: Native, local-first network intelligence for macOS
           - url: https://github.com/ShiinaLabs/wifi-lens
             description: "Checks the connection path and nearby Wi-Fi channels"
           - url: https://github.com/tracebar-app/tracebar
@@ -1159,7 +1150,7 @@ categories:
             description: "Opens text and image clipboard history from one hotkey"
           - url: https://github.com/wavever/Clipth
             description: "Clipboard history with OCR, tags, and optional encrypted sync"
-          - url: https://github.com/The-PatientZero/yank
+          - url: https://github.com/koksalmehmet/yank
             description: "Searches clipboard history on Mac and iPhone, with OCR and tags"
           - url: https://github.com/jolleyDesign/clipfield
             description: "Clipboard history with pins, folders, and optional encryption"
@@ -1336,8 +1327,6 @@ categories:
           - url: https://github.com/halo/LinkLiar
           - url: https://github.com/objective-see/LuLu
             description: "Application firewall"
-          - url: https://github.com/RockxyApp/Shieldxy
-            description: Auditable application firewall and connection monitor for macOS
           - url: https://github.com/objective-see/OverSight
             description: Monitor mic and webcam access on Mac
           - url: https://github.com/ParetoSecurity/pareto-mac
@@ -1372,7 +1361,7 @@ categories:
             description: "Checks the Mac against the CIS benchmark and can fix failures"
           - url: https://github.com/SilverMoonSecurity/PassiveFuzzFrameworkOSX
             description: "This framework is for fuzzing OSX kernel"
-          - url: https://github.com/momenbasel/puresnitch
+          - url: https://github.com/momenbasel/purefence
             description: "Blocks each app's connections and shows them on a map"
           - url: https://github.com/thousandflowers/Raccoon
             description: "Audits Macs, reports the system, and runs checks over SSH"
@@ -1444,7 +1433,7 @@ categories:
             description: "Opens a chosen app as soon as its shortcut is pressed"
           - url: https://github.com/Geckos-Ink/MakeItHome
             description: "Opens an area past the screen edge for apps and widgets"
-          - url: https://github.com/ggkevinnnn/LaunchNow
+          - url: https://github.com/AndreaKevinGuo/LaunchNow
             description: "Replaces Launchpad with a fullscreen grid or a window"
           - url: https://github.com/HasBrain/MacOS-DPIManager
             description: "Turns on HiDPI scaling for an external display"
@@ -1661,7 +1650,7 @@ categories:
             description: "Shows remaining quota for Claude, Codex, Cursor, and other coding tools"
           - url: https://github.com/ramazanberkozbek/kaskas
             description: "Reminds you to take a break and tracks how long you focus"
-          - url: https://github.com/Seb-GRAF/StableBar
+          - url: https://github.com/stablebox/StableBar
             description: "Replaces the menu bar with themes and widgets, without scripts"
           - url: https://github.com/shanggqm/codexU
             description: "Shows Codex and Claude Code quota in the menu bar"
@@ -1676,7 +1665,7 @@ categories:
           - url: https://github.com/Yvsleyen00941/Cockpit
             description: "Turns an iPad into a control surface for the Mac"
           - url: https://github.com/Mortennn/Dozer
-          - url: https://github.com/dwarvesf/hidden
+          - url: https://github.com/consolelabs/hidden
             description: "Hides menu bar icons; the App Store build fails on macOS 27"
           - url: https://github.com/macmade/Hot
             description: CPU thermal throttling monitor in menu bar
@@ -1862,8 +1851,6 @@ categories:
             description: "Shows A-share, Hong Kong, and US stock prices"
           - url: https://github.com/bornexplorer/OnlineIndicator
             description: "Replaces the Wi-Fi icon with a live internet status"
-          - url: https://github.com/junior-rj/menubar-hide
-            description: "Hide menu-bar icons and show them in a panel below"
           - url: https://github.com/nsriram/KubeSwitch
             description: "MacOS Status Bar App to switch between kubernetes contexts"
           - url: https://github.com/validatedev/Clamper
@@ -1934,7 +1921,7 @@ categories:
             description: "A macOS menu bar utility that automatically prevents screen"
           - url: https://github.com/taimansulimani/topkit
             description: "Copies, annotates the screen, and records a window"
-          - url: https://github.com/christofilojohn/MacVisionTools
+          - url: https://github.com/christofilojohn/MacPercept
             description: "A Mac OS menu bar utility that runs on-device Computer"
           - url: https://github.com/CrashSystemZ/ChargeMonitor
             description: "A lightweight macOS menu bar utility that surfaces"
@@ -2160,7 +2147,7 @@ categories:
             description: "A fast, native Markdown viewer and editor for macOS, with Quick Look"
           - url: https://github.com/kageroumado/coluracetam
             description: "Markdown reader that renders when you press Space"
-          - url: https://github.com/magicelk235/Spyglass
+          - url: https://github.com/Wodiom/Spyglass
             description: "Real Quick Look previews for Google Workspace files on macOS"
           - url: https://github.com/gfazioli/floppeek
             description: "Quick Look for Amiga disk images, IFF pictures and 8SVX sounds"
@@ -2229,7 +2216,7 @@ categories:
             description: macOS status monitoring app in SwiftUI
           - url: https://github.com/sveinbjornt/Sloth
             description: "Shows each process's open files, sockets, and pipes"
-          - url: https://github.com/probablykasper/time-machine-inspector
+          - url: https://github.com/kasper9n/time-machine-inspector
             description: "Shows what is using space in a Time Machine backup"
           - url: https://github.com/KrauseFx/overkill-for-mac
           - url: https://github.com/zlopixatel/bzz
@@ -2536,7 +2523,7 @@ categories:
             description: "Shows what is using disk space and proposes a cleanup plan"
           - url: https://github.com/carloshpdoc/Harbofly
             description: "Finds developer caches and build folders and can delete them"
-          - url: https://github.com/cypriennkeneng/depflush
+          - url: https://github.com/cypgoat/depflush
             description: "Finds leftover Docker data, node_modules, and old IDE files"
           - url: https://github.com/DreamOfXM/diskwise
             description: "Moves caches and unused files to the Trash"
@@ -2592,7 +2579,7 @@ categories:
             description: "Runs coding agents side by side, on this Mac or over SSH"
           - url: https://github.com/yuuichieguchi/Calyx
             description: "Runs coding agents side by side and collects their approvals"
-          - url: https://github.com/amanfromsolan/enso
+          - url: https://github.com/enso-hq/enso
             description: "Names each terminal tab by the process running in it"
           - url: https://github.com/AwalTerminal/Awal-terminal
             description: "Runs coding agents in a terminal, with voice and a panel"
