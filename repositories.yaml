@@ -2582,6 +2582,8 @@ categories:
             description: "Launchpad-style app grid and an uninstaller"
           - url: https://github.com/tw93/Mole
             description: "Cleans, uninstalls, and shows disk use on Mac, Windows, and Linux"
+          - url: https://github.com/YORDINDIA/tidybyte
+            description: "Cleans junk, removes apps with leftovers, and monitors the system"
   - name: Terminal
     subcategories:
       - name: Emulators
