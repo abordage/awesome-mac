@@ -2199,6 +2199,8 @@ categories:
             description: "Monitors CPU, thermals, and fans on Apple silicon"
           - url: https://github.com/ProfileCreator/ProfileCreator
             description: "Creates standard and custom configuration profiles"
+          - url: https://github.com/rodrigomcps/mac-tune
+            description: "Diagnoses battery drain during sleep and what fills System Data"
           - url: https://github.com/SAP/script-to-package-tool-for-macos
             description: "Builds installer packages from scripts"
           - url: https://github.com/SecondSonConsulting/Baseline
