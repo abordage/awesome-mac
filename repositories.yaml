@@ -1089,6 +1089,8 @@ categories:
             description: "Runs hotkeys from a config file"
           - url: https://github.com/founden-bot/alfred-slashtype
             description: "Searches and pastes cloud snippets from Alfred"
+          - url: https://github.com/founden-bot/snapapp-alfred
+            description: "Snips an area, or the latest screenshot, into SnapApp's editor from Alfred"
           - url: https://github.com/khrykin/StrategrDesktop
       - name: Mouse
         repos:
