@@ -32,6 +32,8 @@ categories:
             description: "Menu bar music player with no Dock icon"
           - url: https://github.com/sozercan/kaset
             description: "Native YouTube and YouTube Music app"
+          - url: https://github.com/listenjar/app
+            description: "Podcast app that also plays YouTube channels and videos"
           - url: https://github.com/kushalpandya/Petrichor
             description: "Offline music player"
           - url: https://github.com/missuo/kumone
