@@ -753,6 +753,8 @@ categories:
             description: "Catalogs and clones the repositories you use"
           - url: https://github.com/erik/github-notify
             description: "Simple MacOS app to alert you when you have unread GitHub"
+          - url: https://github.com/mikelgarciaurbina/adar
+            description: "Reviews Git changes across worktrees and recovers lost commits"
       - name: Virtualization
         repos:
           - url: https://github.com/henrywang/Berthly
