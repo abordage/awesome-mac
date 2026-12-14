@@ -1791,6 +1791,8 @@ categories:
             description: "Battery, network, and volume in one macOS menu-bar icon"
           - url: https://github.com/Artzainnn/ClaudeUsageBar
             description: "Shows Claude.ai usage in the menu bar"
+          - url: https://github.com/betoxf/Usagebar
+            description: "Shows AI coding tool usage limits and reset times in the menu bar"
           - url: https://github.com/amiantos/pibar
             description: "Enables and disables Pi-hole from the menu bar"
           - url: https://github.com/sane-apps/SaneBar
