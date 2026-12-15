@@ -1148,6 +1148,8 @@ categories:
             description: "Saves what you copy and pastes it into terminals or as files"
           - url: https://github.com/saumsy/Macboard
             description: "Searches clipboard history, including images and links"
+          - url: https://github.com/depthsky2016/zapthen
+            description: "Shows a selection bar, clipboard history and a launcher panel"
           - url: https://github.com/Bunn/macGist
             description: "Simple app to send pasteboard items to GitHub's Gist"
           - url: https://github.com/matthewpick/pesto-clipboard
