@@ -198,6 +198,8 @@ categories:
             description: "Shows live bilingual subtitles for any app, on the device"
           - url: https://github.com/kyleneideck/BackgroundMusic
             description: "Sets each app's volume and pauses music for other audio"
+          - url: https://github.com/xyzizm/spotroute-core
+            description: "Routes each app to a separate audio output with its own EQ"
           - url: https://github.com/melissa-pereira-deel/home-rec
             description: "Records system audio, one app, or the mic as a WAV"
           - url: https://github.com/Shuail135/CamiTune
