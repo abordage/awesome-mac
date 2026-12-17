@@ -136,6 +136,8 @@ categories:
             description: "On-device dictation and meeting transcription for macOS. Hold a key"
           - url: https://github.com/lou1s19/Orbly
             description: "Hold Fn, speak, and the text lands at the cursor"
+          - url: https://github.com/0561joni/murmela-app
+            description: "Dictates and translates on the device, and transcribes long files"
       - name: Meetings
         repos:
           - url: https://github.com/Aayush9029/petal
