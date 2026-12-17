@@ -297,7 +297,7 @@ categories:
       - url: https://github.com/hieunc229/mailflare-macos
         description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
       - url: https://github.com/nks-hub/nks-nextcloud-talk
-        description: "Chats and calls on Nextcloud Talk, with accounts on several servers"
+        description: "Chats and calls on Nextcloud Talk with several accounts"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
