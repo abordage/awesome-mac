@@ -296,6 +296,8 @@ categories:
         description: "Native Discord client"
       - url: https://github.com/hieunc229/mailflare-macos
         description: "Mail client for Mailflare, Gmail, Outlook, and iCloud"
+      - url: https://github.com/nks-hub/nks-nextcloud-talk
+        description: "Chats and calls on Nextcloud Talk, with accounts on several servers"
   - name: Design & Graphics
     subcategories:
       - name: Design Tools
@@ -1306,6 +1308,8 @@ categories:
             description: "Infinite canvas for notes, images, links, and audio"
           - url: https://github.com/davidhoo/MarkdownReader
             description: "Reads Markdown with a file tree and a rendered preview"
+          - url: https://github.com/nks-hub/ownnotes
+            description: "Edits Nextcloud notes offline and syncs them as Markdown files"
       - name: RSS
         repos:
           - url: https://github.com/Ranchero-Software/NetNewsWire
