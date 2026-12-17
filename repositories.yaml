@@ -724,6 +724,8 @@ categories:
             description: "Minimal macOS utility for opening unsigned or quarantined"
           - url: https://github.com/deeplabua/deepdoc
             description: "Convert any document to clean Markdown in one command"
+          - url: https://github.com/nks-hub/webdev-console
+            description: "Runs Apache, PHP, MySQL, SSL and .test domains for local sites"
       - name: Version Control
         repos:
           - url: https://github.com/Shikkic/gitbar
