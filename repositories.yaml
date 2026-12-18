@@ -1441,6 +1441,8 @@ categories:
             description: "Changes an app or folder icon and can restore it later"
           - url: https://github.com/BigBerny/magicquit
             description: "Quits an idle app, or quits it when the last window closes"
+          - url: https://github.com/celve/uvim
+            description: "Adds Vim modes, motions, and operators to text fields system-wide"
           - url: https://github.com/chentao1006/BrowSync
             description: "Routes each link to a browser and syncs bookmarks locally"
           - url: https://github.com/chentao1006/Quitty
