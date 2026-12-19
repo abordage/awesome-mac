@@ -305,6 +305,7 @@ categories:
           - url: https://github.com/chocoford/ExcalidrawZ
             description: "Unofficial native Excalidraw client"
           - url: https://github.com/dsward2/macSVG
+            description: "Designs HTML5 SVG art and animation with a WebKit view"
           - url: https://github.com/duyquoc/ScreenToLayers
           - url: https://github.com/abynim/UserFlows
           - url: https://github.com/SAP/macOS-icon-generator
