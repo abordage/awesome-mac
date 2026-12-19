@@ -892,6 +892,8 @@ categories:
             description: "Runs saved rsync tasks from a window"
           - url: https://github.com/shenxianpeng/keelhaven
             description: "Encrypts folders and backs them up to storage you own"
+          - url: https://github.com/uttam-gelot/nodh
+            description: "Backs up folders as plain files and indexes unplugged drives"
           - url: https://github.com/shaojiankui/ProfilesManager
             description: "Apple iOS/macOS Provisioning Profiles"
           - url: https://github.com/heyderekj/dinky
