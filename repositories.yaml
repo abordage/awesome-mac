@@ -876,6 +876,8 @@ categories:
             description: "Finds a file by a fuzzy name, from a bar over any app"
           - url: https://github.com/kzaremski/apple-notes-exporter
             description: "Exports Apple Notes, including iCloud, keeping folders"
+          - url: https://github.com/leecdiang/Apple-Health-Pro
+            description: "Extracts an Apple Health export into CSV files"
           - url: https://github.com/nohajc/anylinuxfs
             description: "Mounts Linux filesystems read-write through a small VM"
           - url: https://github.com/adileo/squirreldisk
