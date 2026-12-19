@@ -2706,6 +2706,8 @@ categories:
         description: "Browses with WebKit, Chrome extensions, and a terminal tab"
       - url: https://github.com/notnaki/vane
         description: "Browses with sidebar tabs, spaces, and a split view"
+      - url: https://github.com/rounded-corners/pane
+        description: "Isolates each profile with its own encrypted session"
       - url: https://github.com/ZigaoWang/zigzag
         description: "Browses with WebKit, and keeps tabs in sidebar spaces"
       - url: https://github.com/antiwork/chromeless
