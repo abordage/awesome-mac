@@ -2218,6 +2218,8 @@ categories:
             description: "Shows drive health, temperature, and read and write speed"
           - url: https://github.com/munki/macadmin-scripts
             description: "Mac admin scripts, some of them for Munki"
+          - url: https://github.com/notoriouslab/health-workbench
+            description: "Builds a local family record from Health downloads"
           - url: https://github.com/ntfstool/ntfstool
             description: "Mounts NTFS drives for read and write through Apple's FSKit"
           - url: https://github.com/offyotto/Core-Monitor
