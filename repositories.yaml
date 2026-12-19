@@ -516,6 +516,8 @@ categories:
             description: "Runs coding agents, one Git worktree to a pane"
           - url: https://github.com/blitzdotdev/blitz-mac
             description: "Submits iOS apps to App Store Connect, including from an agent"
+          - url: https://github.com/BRO3886/healthsync
+            description: "Parses Health exports into local SQLite"
           - url: https://github.com/bryanmanio/ballast
             description: "Lists Docker containers on a Synology NAS and opens one"
           - url: https://github.com/butterlatte-zhang/vigil
@@ -874,6 +876,8 @@ categories:
             description: "Finds a file by a fuzzy name, from a bar over any app"
           - url: https://github.com/kzaremski/apple-notes-exporter
             description: "Exports Apple Notes, including iCloud, keeping folders"
+          - url: https://github.com/leecdiang/Apple-Health-Pro
+            description: "Extracts an Apple Health export into CSV files"
           - url: https://github.com/nohajc/anylinuxfs
             description: "Mounts Linux filesystems read-write through a small VM"
           - url: https://github.com/adileo/squirreldisk
@@ -2214,6 +2218,8 @@ categories:
             description: "Shows drive health, temperature, and read and write speed"
           - url: https://github.com/munki/macadmin-scripts
             description: "Mac admin scripts, some of them for Munki"
+          - url: https://github.com/notoriouslab/health-workbench
+            description: "Builds a local family record from Health downloads"
           - url: https://github.com/ntfstool/ntfstool
             description: "Mounts NTFS drives for read and write through Apple's FSKit"
           - url: https://github.com/offyotto/Core-Monitor
