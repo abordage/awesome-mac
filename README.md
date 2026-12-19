@@ -217,7 +217,7 @@ macOS software and tools from the open-source community. This awesome list is au
 - Picks on-screen colours and checks their contrast [superhighfives/pika](https://github.com/superhighfives/pika) ☆`2,644`
 - Unofficial native Excalidraw client [chocoford/ExcalidrawZ](https://github.com/chocoford/ExcalidrawZ) ☆`2,051`
 - Standalone app for the system color picker [sindresorhus/System-Color-Picker](https://github.com/sindresorhus/System-Color-Picker) ☆`1,419`
-- MacSVG - An open-source macOS app for designing HTML5 SVG (Scalable Vector Graphics) art and animation with a WebKit web view ➤➤➤ [dsward2/macSVG](https://github.com/dsward2/macSVG) ☆`1,300`
+- Designs HTML5 SVG art and animation with a WebKit view [dsward2/macSVG](https://github.com/dsward2/macSVG) ☆`1,300`
 - Builds an app icon set, with banners, from a dropped image [SAP/macOS-icon-generator](https://github.com/SAP/macOS-icon-generator) ☆`645`
 - Calculates column widths for a page layout [Slllava/gridfy](https://github.com/Slllava/gridfy) ☆`37`
 
