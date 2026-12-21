@@ -2614,7 +2614,7 @@ categories:
         repos:
           - url: https://github.com/gnachman/iTerm2
             description: "Terminal with splits, tmux windows, and shell integration"
-            - url: https://github.com/ghostty-org/ghostty
+        - url: https://github.com/ghostty-org/ghostty
             description: "Fast, feature-rich terminal emulator with native macOS UI"
           - url: https://github.com/manaflow-ai/cmux
             description: "Ghostty terminal with vertical tabs and agent notifications"
