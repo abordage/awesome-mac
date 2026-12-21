@@ -2124,6 +2124,8 @@ categories:
             description: "Asks your own model from the notch and keeps the thread"
           - url: https://github.com/aashrithchittamuru/MacNotch
             description: "Shows music, timers, AirPods battery and live activities"
+          - url: https://github.com/heyimteee/glance
+            description: "Notch utility with an ultra-low memory footprint for media and files"
       - name: Package Managers
         repos:
           - url: https://github.com/ihazgithub/TopOff
