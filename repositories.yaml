@@ -804,6 +804,8 @@ categories:
             description: "Runs Docker, Kubernetes, and Linux virtual machines on Apple Silicon"
           - url: https://github.com/wouterdebie/davit
             description: "Manages Apple's containers and a shell without calling the CLI"
+          - url: https://github.com/Kernel-Hunter/mudroom
+            description: "Runs coding agents in a local VM so you can review their changes"
   - name: File Management
     subcategories:
       - name: File Managers
