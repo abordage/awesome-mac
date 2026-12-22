@@ -1502,6 +1502,8 @@ categories:
             description: "Searchable, reorderable replacement for Launchpad"
           - url: https://github.com/mangerlahn/Latest
             description: "Shows which installed apps have an update"
+          - url: https://github.com/depthsky2016/freshen
+            description: "Updates, installs and uninstalls apps, with a three-day rollback"
           - url: https://github.com/kaunteya/MacCacheCleaner
           - url: https://github.com/RoversX/LaunchNext
             description: "Replaces Launchpad on macOS 26, and is based on LaunchNow"
