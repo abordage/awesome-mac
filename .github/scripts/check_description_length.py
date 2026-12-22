@@ -3,14 +3,14 @@
 
 Category line, with the URL hidden:
 
-    - owner/repo — description ☆1,234
+    - description owner/repo ☆1,234
 
-visible = 7 + len(link text) + len(description) + len(formatted stars)
+visible = 5 + len(description) + len(link text) + len(formatted stars)
 
 The limit is 95 characters. A length of 95 fits; 96 does not. A character is
-one Unicode code point, so the fixed 7 matches "- ", " — ", and " ☆". Link
-text is the yaml name, or the canonical owner/repo from GitHub. Stars use a
-thousands separator.
+one Unicode code point, so the fixed 5 matches "- ", the space before the
+name, and " ☆". Link text is the yaml name, or the canonical owner/repo from
+GitHub. Stars use a thousands separator.
 
 A description must not contain a link. A link is a URL with a scheme
 (http://, https://, mailto:, and the like), a www. address, or a Markdown
@@ -35,7 +35,7 @@ from collections import Counter
 from typing import Any
 
 LIMIT = 95
-OVERHEAD = 7
+OVERHEAD = 5
 URL_RE = re.compile(r"^https://github\.com/([\w.-]+)/([\w.-]+)/?$", re.IGNORECASE)
 HIEROGLYPHS_RE = re.compile(
     "["
@@ -101,9 +101,9 @@ def self_test() -> None:
     assert nchars(description) == 120
     assert nchars("café") == 4
     assert nchars("↔") == 1
-    assert visible_length(link, description, "0") == 170
-    assert visible_length("ab", "↔", "0") == 11
-    assert max_description(link, "0") == 45
+    assert visible_length(link, description, "0") == 168
+    assert visible_length("ab", "↔", "0") == 9
+    assert max_description(link, "0") == 47
     assert contains_link("https://actnow.dev")
     assert contains_link("Local-first studio (https://actnow.dev/audiosmith)")
     assert contains_link("see HTTP://example.com/a")
@@ -123,8 +123,8 @@ def self_test() -> None:
         "Etsy search results by keyword, marketplace and category plus "
         "daily sales counts and growth for any Etsy shop"
     )
-    assert visible_length(etsy, etsy_description, "3") == 146
-    assert max_description(etsy, "3") == 58
+    assert visible_length(etsy, etsy_description, "3") == 144
+    assert max_description(etsy, "3") == 60
 
 
 def iter_repos(node: dict[str, Any]) -> list[dict[str, Any]]:
@@ -308,8 +308,8 @@ def check(path: str, base_path: str, token: str, report_path: str | None = None)
     base = load_yaml(base_path)
     selected = changed_repos(head, base)
     print("Visible README line limit: 95 characters")
-    print("visible = 7 + len(link text) + len(description) + len(formatted stars)")
-    print("max description = 88 - len(link text) - len(formatted stars)")
+    print("visible = 5 + len(description) + len(link text) + len(formatted stars)")
+    print("max description = 90 - len(link text) - len(formatted stars)")
     print("Lengths are characters. Stars use a thousands separator.")
     print("Descriptions must not contain links.")
     print(f"Changed descriptions: {len(selected)}")
