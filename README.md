@@ -1237,6 +1237,7 @@ macOS software and tools from the open-source community. This awesome list is au
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Runs Apache, PHP, MySQL, SSL and .test domains for local sites [nks-hub/webdev-console](https://github.com/nks-hub/webdev-console) ☆`4`
 1. Opens a panel at the top for media, files, and AI work [wzz6423/zisla](https://github.com/wzz6423/zisla) ☆`14`
 1. A free, open-source Dynamic Island for the MacBook notch: music [JoshuaT1105/FunNotch](https://github.com/JoshuaT1105/FunNotch) ☆`12`
 1. Menu-bar panel for local LLM engines on macOS: run Splash or llama.cpp [kotuke/syntha](https://github.com/kotuke/syntha) ☆`12`
@@ -1258,7 +1259,6 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Every AI coding session on one board, each with its own progress [leeleelee3264/spyhop](https://github.com/leeleelee3264/spyhop) ☆`14`
 1. Talks you through the screen, and can draw the answer [UmarSiddiqui/heymate](https://github.com/UmarSiddiqui/heymate) ☆`13`
 1. Diagnoses battery drain during sleep and what fills System Data [rodrigomcps/mac-tune](https://github.com/rodrigomcps/mac-tune) ☆`4`
-1. Runs Apache, PHP, MySQL, SSL and .test domains for local sites [nks-hub/webdev-console](https://github.com/nks-hub/webdev-console) ☆`4`
 1. Searches and pastes cloud snippets from Alfred [founden-bot/alfred-slashtype](https://github.com/founden-bot/alfred-slashtype) ☆`2`
 1. Keyboard-driven pointer grids (experimental macOS). [smresponsibilities/clickless](https://github.com/smresponsibilities/clickless) ☆`3`
 1. Plays a mechanical keyboard sound as you type and click [yestoall/tics](https://github.com/yestoall/tics) ☆`9`
@@ -1283,7 +1283,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Pulls promises out of a meeting recorded on the Mac [Stari-am/griasa](https://github.com/Stari-am/griasa) ☆`7`
 1. Lets an agent pay in USDC after the owner approves [nuanu-ai/agent-payment-node](https://github.com/nuanu-ai/agent-payment-node) ☆`14`
 1. Hides menu bar icons and opens one without showing the rest [roypadina/SmartHiddenBar](https://github.com/roypadina/SmartHiddenBar) ☆`9`
-1. Chats and calls on Nextcloud Talk with several accounts [nks-hub/nks-nextcloud-talk](https://github.com/nks-hub/nks-nextcloud-talk) ☆`2`
+1. Chats and calls on Nextcloud Talk with several accounts [nks-hub/nks-nextcloud-talk](https://github.com/nks-hub/nks-nextcloud-talk) ☆`3`
 1. Runs chat, voice, and a knowledge graph on the Mac [Round-Tower/M1K3](https://github.com/Round-Tower/M1K3) ☆`7`
 1. Turns a video into a grid of frames you can adjust [ixiehao/ShotMap](https://github.com/ixiehao/ShotMap) ☆`12`
 1. Mac app and web UI for Apache, PHP, and database containers [KeepCoolCH/DockAMP](https://github.com/KeepCoolCH/DockAMP) ☆`8`
