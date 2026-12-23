@@ -1563,6 +1563,8 @@ categories:
             description: "Shows desktop pets, and an agent can drive them"
       - name: Wallpaper
         repos:
+          - url: https://github.com/CoachSteff/dayshade
+            description: "Draws a wallpaper that follows the sun and hides desktop icons"
           - url: https://github.com/jaywcjlove/vidwall
             description: "Sets a video or a page as the wallpaper; the app is closed source"
           - url: https://github.com/jaywcjlove/vidwall-hub
