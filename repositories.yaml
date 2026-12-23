@@ -524,6 +524,8 @@ categories:
             description: "Runs Claude, Codex, and OpenCode as a tree of workers"
           - url: https://github.com/Clipy/KeyHolder
             description: "Swift view that records a keyboard shortcut inside an app"
+          - url: https://github.com/CoachSteff/agentshade
+            description: "Shows your running AI agent sessions as a map when you step away"
           - url: https://github.com/cordwainersmith/Claudoscope
             description: "Shows live Claude Code and Cowork sessions"
           - url: https://github.com/Dimillian/CodexSkillManager
