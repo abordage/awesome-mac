@@ -2620,6 +2620,8 @@ categories:
     subcategories:
       - name: Emulators
         repos:
+          - url: https://github.com/defai-digital/akitty
+            description: "Reattaches to live local and SSH terminal sessions"
           - url: https://github.com/gnachman/iTerm2
             description: "Terminal with splits, tmux windows, and shell integration"
           - url: https://github.com/ghostty-org/ghostty
