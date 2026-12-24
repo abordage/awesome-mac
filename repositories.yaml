@@ -72,6 +72,8 @@ categories:
             description: "Dictates into the focused app and transcribes media"
           - url: https://github.com/chayapats/oliv
             description: "Dictates Thai and English into the focused app, on the device"
+          - url: https://github.com/CodesWhat/mouthtype
+            description: "Dictates on the device while Fn is held and pastes at release"
           - url: https://github.com/conrader/plainsay
             description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/DragonKingIO/Cadenza-voice
