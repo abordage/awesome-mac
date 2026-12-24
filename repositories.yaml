@@ -1631,6 +1631,8 @@ categories:
         repos:
           - url: https://github.com/Aboudjem/Sleepless
             description: "Keeps the Mac awake with the lid closed, even on battery"
+          - url: https://github.com/CodesWhat/dilated
+            description: "Keeps the Mac awake on timers, triggers, or a CLI command"
           - url: https://github.com/kageroumado/adrafinil
             description: "Keeps a closed-lid Mac awake while coding agents are working"
           - url: https://github.com/LZhenHong/Americano
