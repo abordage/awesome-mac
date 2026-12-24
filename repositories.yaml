@@ -432,6 +432,8 @@ categories:
             description: "Takes screenshots, records the screen, and edits video"
           - url: https://github.com/michaelshimeles/rec-rs
             description: "Records the screen and camera"
+          - url: https://github.com/depthsky2016/shotbox
+            description: "Finds an old screenshot from one word you remember in it"
   - name: Developer Tools
     subcategories:
       - name: Code Editors
