@@ -2296,6 +2296,8 @@ categories:
             description: "A simple shortcut menu for macOS"
           - url: https://github.com/SelfControlApp/selfcontrol
             description: "Blocks sites until the timer ends, even after a restart"
+          - url: https://github.com/NikOneZ1/seawall
+            description: "Blocks distracting sites and apps from the menu bar until a set time"
           - url: https://github.com/f/textream
             description: "Teleprompter that highlights the script as you speak"
           - url: https://github.com/Dimillian/RedditOS
