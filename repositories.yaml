@@ -72,6 +72,8 @@ categories:
             description: "Dictates into the focused app and transcribes media"
           - url: https://github.com/chayapats/oliv
             description: "Dictates Thai and English into the focused app, on the device"
+          - url: https://github.com/CodesWhat/mouthtype
+            description: "Dictates on the device while Fn is held and pastes at release"
           - url: https://github.com/conrader/plainsay
             description: "Dictates at the cursor with an on-device model"
           - url: https://github.com/DragonKingIO/Cadenza-voice
@@ -1462,6 +1464,8 @@ categories:
             description: "Routes each link to a browser and syncs bookmarks locally"
           - url: https://github.com/chentao1006/Quitty
             description: "Quits an app when its last window closes"
+          - url: https://github.com/CodesWhat/idlescreen
+            description: "Screensaver that draws scenes or a camera feed as characters"
           - url: https://github.com/daniyalmaster693/SuperCorners
             description: "Runs an action when the pointer hits a screen edge"
           - url: https://github.com/defcc/kidox.app
@@ -1629,6 +1633,8 @@ categories:
         repos:
           - url: https://github.com/Aboudjem/Sleepless
             description: "Keeps the Mac awake with the lid closed, even on battery"
+          - url: https://github.com/CodesWhat/dilated
+            description: "Keeps the Mac awake on timers, triggers, or a CLI command"
           - url: https://github.com/kageroumado/adrafinil
             description: "Keeps a closed-lid Mac awake while coding agents are working"
           - url: https://github.com/LZhenHong/Americano
