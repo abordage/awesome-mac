@@ -436,6 +436,8 @@ categories:
             description: "Records the screen and camera"
           - url: https://github.com/depthsky2016/shotbox
             description: "Finds an old screenshot from one word you remember in it"
+          - url: https://github.com/MMFoundation/OhMyShot
+            description: "Searches text in screenshots and exports them as searchable PDFs"
   - name: Developer Tools
     subcategories:
       - name: Code Editors
