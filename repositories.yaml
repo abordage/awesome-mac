@@ -1221,6 +1221,8 @@ categories:
             description: "Clipboard history that stays on the Mac"
           - url: https://github.com/supergodak/tameo
             description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
+          - url: https://github.com/kiku-jw/ClipStash
+            description: "Exports selected clipboard entries to Markdown or plain text"
       - name: Translation
         repos:
           - url: https://github.com/cosZone/MoePeek
