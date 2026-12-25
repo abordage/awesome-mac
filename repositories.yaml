@@ -2070,6 +2070,8 @@ categories:
             description: "Builds a custom Touch Bar layout"
           - url: https://github.com/lihaoyun6/xHistory
             description: "Shows command history from your shells in the menu bar"
+          - url: https://github.com/EvanProgramming/OverflowBar
+            description: "Moves icons to a second row and opens their original menus"
       - name: Notch
         repos:
           - url: https://github.com/shobhit99/SuperIsland
