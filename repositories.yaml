@@ -1222,7 +1222,7 @@ categories:
           - url: https://github.com/supergodak/tameo
             description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
           - url: https://github.com/kiku-jw/ClipStash
-            description: "Exports selected clipboard entries to Markdown or plain text"
+            description: "Exports selected clipboard entries to a Markdown file"
       - name: Translation
         repos:
           - url: https://github.com/cosZone/MoePeek
