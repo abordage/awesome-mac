@@ -2738,6 +2738,8 @@ categories:
         description: "Tiles windows, and keeps the layout responsive"
       - url: https://github.com/karinushka/paneru
         description: "Tiles windows on a strip that scrolls, without resizing the rest"
+      - url: https://github.com/qeude/Defi
+        description: "Lines windows up as columns on a strip that scrolls, like Niri"
       - url: https://github.com/ModaInnovation/modatile
         description: "Snaps windows by drag or shortcut, with custom layouts"
 
