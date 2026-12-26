@@ -2737,7 +2737,7 @@ categories:
       - url: https://github.com/karinushka/paneru
         description: "Tiles windows on a strip that scrolls, without resizing the rest"
       - url: https://github.com/ModaInnovation/modatile
-        description: "Snaps windows by dragging or shortcuts, with custom layouts and display groups"
+        description: "Snaps windows by drag or shortcut, with custom layouts"
 
   - name: Browsers
     repos:
