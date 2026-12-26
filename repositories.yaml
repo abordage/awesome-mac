@@ -2158,6 +2158,8 @@ categories:
             description: "Shows music, timers, AirPods battery and live activities"
           - url: https://github.com/heyimteee/glance
             description: "Notch utility with an ultra-low memory footprint for media and files"
+          - url: https://github.com/Leeevai/barrette
+            description: "Puts music, clipboard history, files, and system stats in the notch"
       - name: Package Managers
         repos:
           - url: https://github.com/ihazgithub/TopOff
