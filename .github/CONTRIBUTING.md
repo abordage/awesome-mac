@@ -170,12 +170,20 @@ When several repositories move, keep the summary short and list them in the body
 
 The daily README regeneration is committed as `chore: update README`.
 
+## Publication
+
+A merged entry stays in `repositories.yaml`. The daily README shows it on its category shelf when the repository meets the star threshold and the daily ranking still lists it.
+
+A repository under the star threshold can appear in Rising when it was updated in the last two months.
+
+A hidden entry stays in the catalog and returns to the README when the ranking lists it again.
+
 ## What Happens Next?
 
 1. Your pull request will be reviewed
 2. If approved, the changes will be merged
 3. The README.md will be automatically regenerated
-4. Your contribution will appear in the updated list
+4. The entry is added to the catalog. The next daily README run shows it on the category shelf or in Rising when the publication rules are met.
 
 ---
 
