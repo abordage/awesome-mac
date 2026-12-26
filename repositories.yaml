@@ -2640,6 +2640,8 @@ categories:
             description: "Cleans, uninstalls, and shows disk use on Mac, Windows, and Linux"
           - url: https://github.com/YORDINDIA/tidybyte
             description: "Cleans junk, removes apps with leftovers, and monitors the system"
+          - url: https://github.com/ModaInnovation/modaclean
+            description: "Cleans AI agent worktrees, caches, and app leftovers with backup before removal"
   - name: Terminal
     subcategories:
       - name: Emulators
