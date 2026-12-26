@@ -438,6 +438,8 @@ categories:
             description: "Finds an old screenshot from one word you remember in it"
           - url: https://github.com/MMFoundation/OhMyShot
             description: "Searches text in screenshots and exports them as searchable PDFs"
+          - url: https://github.com/ModaInnovation/modashot
+            description: "Takes screenshots and scrolling captures, and records the screen"
   - name: Developer Tools
     subcategories:
       - name: Code Editors
