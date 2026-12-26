@@ -1227,6 +1227,8 @@ categories:
             description: "Privacy-first, Apple-Silicon-native clipboard manager for macOS"
           - url: https://github.com/kiku-jw/ClipStash
             description: "Exports selected clipboard entries to a Markdown file"
+          - url: https://github.com/ModaInnovation/modapaste
+            description: "Keeps local clipboard history with search, pins, and Paste Stack"
       - name: Translation
         repos:
           - url: https://github.com/cosZone/MoePeek
