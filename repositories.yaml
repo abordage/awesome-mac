@@ -2641,7 +2641,7 @@ categories:
           - url: https://github.com/YORDINDIA/tidybyte
             description: "Cleans junk, removes apps with leftovers, and monitors the system"
           - url: https://github.com/ModaInnovation/modaclean
-            description: "Cleans AI agent worktrees, caches, and app leftovers with backup before removal"
+            description: "Cleans AI agent worktrees, caches, and app leftovers with backup"
   - name: Terminal
     subcategories:
       - name: Emulators
