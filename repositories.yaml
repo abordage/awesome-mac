@@ -2290,6 +2290,8 @@ categories:
           - url: https://github.com/kasper9n/time-machine-inspector
             description: "Shows what is using space in a Time Machine backup"
           - url: https://github.com/KrauseFx/overkill-for-mac
+          - url: https://github.com/ModaInnovation/modanitor
+            description: "Explains why a Mac is slow, won't sleep, or lacks power"
           - url: https://github.com/zlopixatel/bzz
             description: Automatic keyboard layout switcher (RU↔EN), open-source replacement for Punto Switcher
           - url: https://github.com/tombonez/noTunes
