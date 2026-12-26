@@ -2086,6 +2086,8 @@ categories:
             description: "Shows command history from your shells in the menu bar"
           - url: https://github.com/EvanProgramming/OverflowBar
             description: "Moves icons to a second row and opens their original menus"
+          - url: https://github.com/ModaInnovation/modabar
+            description: "Hides, searches, and organizes menu bar icons"
       - name: Notch
         repos:
           - url: https://github.com/shobhit99/SuperIsland
