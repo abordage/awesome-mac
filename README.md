@@ -11,6 +11,8 @@
 
 macOS software and tools from the open-source community. This awesome list is automatically maintained with daily GitHub API updates. Projects are re-ranked daily based on current activity metrics.
 
+The list selects live projects by topic and activity. Repository code, dependencies, and behavior are not checked for security or vulnerabilities. Evaluate a project yourself before installing or connecting it.
+
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
 <details>
@@ -1275,7 +1277,7 @@ macOS software and tools from the open-source community. This awesome list is au
 1. Searches and pastes cloud snippets from Alfred [founden-bot/alfred-slashtype](https://github.com/founden-bot/alfred-slashtype) ☆`2`
 1. Keep a MacBook running AI agents with the lid closed [apoorvdarshan/macbook-24x7-agents](https://github.com/apoorvdarshan/macbook-24x7-agents) ☆`3`
 1. Turns a video into a grid of frames you can adjust [ixiehao/ShotMap](https://github.com/ixiehao/ShotMap) ☆`12`
-1. Notch utility with an ultra-low memory footprint for media and files [heyimteee/glance](https://github.com/heyimteee/glance) ☆`0`
+1. Notch utility with an ultra-low memory footprint for media and files [heyimteee/glance](https://github.com/heyimteee/glance) ☆`1`
 1. Finds an old screenshot from one word you remember in it [depthsky2016/shotbox](https://github.com/depthsky2016/shotbox) ☆`10`
 1. Shows your running AI agent sessions as a map when you step away [CoachSteff/agentshade](https://github.com/CoachSteff/agentshade) ☆`2`
 1. Draws a wallpaper that follows the sun and hides desktop icons [CoachSteff/dayshade](https://github.com/CoachSteff/dayshade) ☆`1`
