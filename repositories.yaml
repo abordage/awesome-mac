@@ -1228,7 +1228,7 @@ categories:
           - url: https://github.com/kiku-jw/ClipStash
             description: "Exports selected clipboard entries to a Markdown file"
           - url: https://github.com/ModaInnovation/modapaste
-            description: "Local-first clipboard history with instant search, pins, and Paste Stack"
+            description: "Keeps local clipboard history with search, pins, and Paste Stack"
       - name: Translation
         repos:
           - url: https://github.com/cosZone/MoePeek
