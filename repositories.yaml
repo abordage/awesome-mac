@@ -820,6 +820,8 @@ categories:
     subcategories:
       - name: File Managers
         repos:
+          - url: https://github.com/benny-cz/FileCat
+            description: "Multi-panel file manager for disks, archives, and servers"
           - url: https://github.com/andronasef/shark
             description: "File manager with tabs, split panes, and a terminal"
           - url: https://github.com/cristipufu/strata-files
