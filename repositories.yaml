@@ -2740,6 +2740,8 @@ categories:
         description: "Tiles windows on a strip that scrolls, without resizing the rest"
       - url: https://github.com/ModaInnovation/modatile
         description: "Snaps windows by drag or shortcut, with custom layouts"
+      - url: https://github.com/dorukyksl/riffle
+        description: "Finds any window on any desktop, with live previews and search"
 
   - name: Browsers
     repos:
