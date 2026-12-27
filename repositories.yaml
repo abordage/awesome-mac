@@ -60,6 +60,8 @@ categories:
             description: "Plays DSD, Atmos, TrueHD, and DTS bit-perfect"
           - url: https://github.com/YashvardhanATRgithub/Sangeet
             description: "Offline music player for mac"
+          - url: https://github.com/TuguiDragos/Petunia
+            description: "Unofficial YouTube Music player with synced lyrics and video"
       - name: Dictation
         repos:
           - url: https://github.com/a692570/bolo
