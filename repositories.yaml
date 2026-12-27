@@ -1146,6 +1146,8 @@ categories:
             description: "Smooth mouse-wheel scrolling with adjustable speed"
           - url: https://github.com/aonetimeusername/thrum
             description: "Adds haptic feedback to trackpad scrolls, pinches, and swipes"
+          - url: https://github.com/Yvsleyen00941/Selkie
+            description: "Turns the trackpad's edges into volume and brightness sliders"
       - name: Clipboard
         repos:
           - url: https://github.com/Dhahd/ClipPocket
