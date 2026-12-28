@@ -1729,6 +1729,8 @@ categories:
             description: "Shows Codex and Claude Code quota in the menu bar"
           - url: https://github.com/srimanachanta/Stasis
             description: "Limits the charge and shows battery detail from the menu bar"
+          - url: https://github.com/stepn1k/CapyBar
+            description: "Hides other apps' menu bar icons and opens them from a panel"
           - url: https://github.com/Stari-am/griasa
             description: "Pulls promises out of a meeting recorded on the Mac"
           - url: https://github.com/tldev/dorso
