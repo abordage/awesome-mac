@@ -586,6 +586,8 @@ categories:
             description: "Decompiles Mac and iPhone apps"
           - url: https://github.com/lexrus/RegExPlus
             description: "Tests a regular expression and previews the replacement"
+          - url: https://github.com/logicplanes/kaeso
+            description: "Switches between self-hosted AI gateway consoles in a native window"
           - url: https://github.com/lynnswap/NeoSimulator
             description: "Controls Xcode simulators for iPhone, Watch, TV, and Vision"
           - url: https://github.com/megootronic/Blink
