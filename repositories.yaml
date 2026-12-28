@@ -974,7 +974,7 @@ categories:
           - url: https://github.com/gentpan/LiteZip
             description: "Compresses to ZIP and 7z and opens RAR archives"
           - url: https://github.com/ModaInnovation/modazip
-            description: "Previews and extracts ZIP, 7z, and RAR archives and edits ZIPs in place"
+            description: "Previews ZIP, 7z, and RAR archives and edits ZIPs in place"
       - name: PDF
         repos:
           - url: https://github.com/Brkgng/ZapPDF
