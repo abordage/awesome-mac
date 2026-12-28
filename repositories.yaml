@@ -666,6 +666,8 @@ categories:
             description: "Converts hex, decimal, octal, and binary in the menu bar"
           - url: https://github.com/sveinbjornt/Platypus
             description: "Wraps a script as a Mac app, with a window, droplet, or menu"
+          - url: https://github.com/swswordholy-tech/AgentsChat
+            description: "Connects coding agents across apps in shared MCP rooms"
           - url: https://github.com/taikun114/Mocolamma
             description: "Unofficial Ollama manager for macOS, iOS, iPadOS, and visionOS"
           - url: https://github.com/tddworks/SkillsManager
