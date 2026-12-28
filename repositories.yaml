@@ -2762,6 +2762,8 @@ categories:
         description: "Snaps windows by drag or shortcut, with custom layouts"
       - url: https://github.com/dorukyksl/riffle
         description: "Finds any window on any desktop, with live previews and search"
+      - url: https://github.com/yuxino/Fuwa
+        description: "Pins a live view of a window or screen region above other apps"
 
   - name: Browsers
     repos:
