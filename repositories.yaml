@@ -378,6 +378,8 @@ categories:
             description: "Native macOS board for arranging local images on a canvas"
           - url: https://github.com/murlexander/louppe-media-culler
             description: "Browses a folder and copies the photos you keep"
+          - url: https://github.com/dashaansinghvi/sift
+            description: "Shows photo bursts side by side; one key keeps the best frame"
           - url: https://github.com/anneheartrecord/dsh-desk-pet
             description: "macOS desk pet for DeepSeek Harness: a real always-on-top"
           - url: https://github.com/aansonsa/swamp-converter
