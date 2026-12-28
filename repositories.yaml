@@ -2663,7 +2663,7 @@ categories:
           - url: https://github.com/ModaInnovation/modaclean
             description: "Cleans AI agent worktrees, caches, and app leftovers with backup"
           - url: https://github.com/SSStingg/Papack
-            description: "Moves apps and their data to an external drive, cleans junk, and clears WeChat and QQ caches"
+            description: "Moves apps and data to an external drive and cleans junk"
   - name: Terminal
     subcategories:
       - name: Emulators
