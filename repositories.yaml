@@ -2668,6 +2668,8 @@ categories:
             description: "Cleans junk, removes apps with leftovers, and monitors the system"
           - url: https://github.com/ModaInnovation/modaclean
             description: "Cleans AI agent worktrees, caches, and app leftovers with backup"
+          - url: https://github.com/SSStingg/Papack
+            description: "Moves apps and data to an external drive and cleans junk"
   - name: Terminal
     subcategories:
       - name: Emulators
