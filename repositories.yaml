@@ -1012,6 +1012,8 @@ categories:
         description: "Builds your Switch dumps into native Mac apps"
       - url: https://github.com/AppleBlox/appleblox
         description: "Launches Roblox, with Discord status and fast flags"
+      - url: https://github.com/SSStingg/SWizardNeo
+        description: "Transfers Switch files and installs games over USB and FTP"
   - name: Networking
     subcategories:
       - name: Download Tools
