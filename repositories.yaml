@@ -1454,6 +1454,8 @@ categories:
             description: "On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe"
           - url: https://github.com/doug-leith/appFirewall
             description: "Shows and blocks network connections for each Mac app"
+          - url: https://github.com/whereisdw/ward
+            description: "Audits Claude Code and Codex session logs for secrets and risky commands"
       - name: Unlock
         repos:
           - url: https://github.com/dweep-desai/FaceGate-Mac
