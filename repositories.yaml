@@ -1011,7 +1011,7 @@ categories:
       - url: https://github.com/AppleBlox/appleblox
         description: "Launches Roblox, with Discord status and fast flags"
       - url: https://github.com/SSStingg/SWizardNeo
-        description: "Transfers files and installs games on a Nintendo Switch over MTP, DBIbackend, FTP, and Hekate USB"
+        description: "Transfers Switch files and installs games over USB and FTP"
   - name: Networking
     subcategories:
       - name: Download Tools
