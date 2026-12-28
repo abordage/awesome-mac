@@ -62,6 +62,8 @@ categories:
             description: "Offline music player for mac"
           - url: https://github.com/TuguiDragos/Petunia
             description: "Unofficial YouTube Music player with synced lyrics and video"
+          - url: https://github.com/qupe/Glidify
+            description: "Spotify client with translated lyrics, 6-band EQ, and local files"
       - name: Dictation
         repos:
           - url: https://github.com/a692570/bolo
