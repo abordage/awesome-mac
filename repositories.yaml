@@ -971,6 +971,8 @@ categories:
           - url: https://github.com/deeplabua/deepocr
             description: "Make scanned PDFs and images searchable: adds an invisible text layer"
           - url: https://github.com/jbtule/cdto
+          - url: https://github.com/VishnuSrivatsava/SocketSweep
+            description: "Analyzes Android storage and transfers files over ADB"
       - name: Archives
         repos:
           - url: https://github.com/aonez/Keka
