@@ -930,6 +930,8 @@ categories:
             description: "An app for macOS that can (re)sign apps and bundle them into ipa"
           - url: https://github.com/heyderekj/binky
             description: "Sorts a folder into typed folders and can watch it"
+          - url: https://github.com/depthsky2016/filewise
+            description: "Reads each file and proposes a name, applied when you tick it"
           - url: https://github.com/shgodoroja/APNGb
             description: "macOS app which assembles and disassembles animated png files"
           - url: https://github.com/alptugan/icns-creator
