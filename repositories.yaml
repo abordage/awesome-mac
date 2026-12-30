@@ -1713,6 +1713,8 @@ categories:
             description: "Menu bar tracker that turns AI token spend into Pokemon"
           - url: https://github.com/DanielStormApps/Fanny
             description: "Shows fan speed and temperature, and never changes the fans"
+          - url: https://github.com/David-Cohen974/usage-beacon
+            description: "Shows Claude, Codex and Cursor usage budgets in the menu bar"
           - url: https://github.com/DeepanshuMishraa/nootch
             description: "Shows coding-tool quota and agent activity in an overlay"
           - url: https://github.com/glinford/dns-easy-switcher
