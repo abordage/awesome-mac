@@ -753,8 +753,6 @@ categories:
             description: "Runs Apache, PHP, MySQL, SSL and .test domains for local sites"
           - url: https://github.com/alookai/alook
             description: "Connects teammates and local coding agents in shared channels"
-          - url: https://github.com/David-Cohen974/usage-beacon
-            description: "Shows Claude, Codex and Cursor usage budgets in the menu bar"
       - name: Version Control
         repos:
           - url: https://github.com/Shikkic/gitbar
@@ -1715,6 +1713,8 @@ categories:
             description: "Menu bar tracker that turns AI token spend into Pokemon"
           - url: https://github.com/DanielStormApps/Fanny
             description: "Shows fan speed and temperature, and never changes the fans"
+          - url: https://github.com/David-Cohen974/usage-beacon
+            description: "Shows Claude, Codex and Cursor usage budgets in the menu bar"
           - url: https://github.com/DeepanshuMishraa/nootch
             description: "Shows coding-tool quota and agent activity in an overlay"
           - url: https://github.com/glinford/dns-easy-switcher
