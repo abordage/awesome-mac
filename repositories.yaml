@@ -754,7 +754,7 @@ categories:
           - url: https://github.com/alookai/alook
             description: "Connects teammates and local coding agents in shared channels"
           - url: https://github.com/David-Cohen974/usage-beacon
-            description: "Menu bar app showing Claude, Codex and Cursor usage budgets, reset windows and alerts"
+            description: "Shows Claude, Codex and Cursor usage budgets in the menu bar"
       - name: Version Control
         repos:
           - url: https://github.com/Shikkic/gitbar
