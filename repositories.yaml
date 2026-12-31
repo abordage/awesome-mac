@@ -1105,6 +1105,8 @@ categories:
             description: "Tracks work hours, with no account"
           - url: https://github.com/Yvsleyen00941/Hup
             description: "Smashes the TikTok or Instagram tab shut while you study"
+          - url: https://github.com/ModaInnovation/modatodo
+            description: "Captures menu bar tasks and keeps one task on a floating strip"
       - name: Automation
         repos:
           - url: https://github.com/deseven/iCanHazShortcut
