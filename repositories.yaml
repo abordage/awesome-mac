@@ -2058,6 +2058,8 @@ categories:
             description: "Free & open-source alternative to SoundSource for macOS"
           - url: https://github.com/sown-oss/MemStats
             description: "Shows which users and apps are using memory"
+          - url: https://github.com/Yvsleyen00941/Ember
+            description: "Lights up the window of the app that heats the Mac or fills memory"
           - url: https://github.com/Xiye88/NotchMuse
             description: "Shows synced lyrics for many music players"
           - url: https://github.com/brentc22/stash
