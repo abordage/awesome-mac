@@ -228,7 +228,7 @@ categories:
             description: Marker extraction tool for Final Cut Pro
           - url: https://github.com/wulkano/Plug
           - url: https://github.com/sonoramac/Sonora
-          - url: https://github.com/ixiehao/ShotMap
+          - url: https://github.com/ixiehao/ClipArray
             description: "Turns a video into a grid of frames you can adjust"
           - url: https://github.com/deeplabua/deepshrink
             description: "Compress video or audio to a size limit in one command"
