@@ -1308,6 +1308,8 @@ categories:
             description: "Edits Markdown and previews it in Quick Look"
           - url: https://github.com/madebyzan/knovum
             description: "Notes workspace with on-device transcription, OCR and cited answers"
+          - url: https://github.com/shiyue1250/nuttle
+            description: "Saves the posts, chats and videos you open into a searchable library"
           - url: https://github.com/glushchenko/fsnotes
             description: "Takes Markdown notes on Mac and iPhone"
           - url: https://github.com/MacDownApp/macdown
