@@ -532,6 +532,8 @@ categories:
             description: "Runs coding agents, one Git worktree to a pane"
           - url: https://github.com/blitzdotdev/blitz-mac
             description: "Submits iOS apps to App Store Connect, including from an agent"
+          - url: https://github.com/bottomless/agent-duel
+            description: "Compares two hidden coding models on one task in your own repo"
           - url: https://github.com/BRO3886/healthsync
             description: "Parses Health exports into local SQLite"
           - url: https://github.com/bryanmanio/ballast
