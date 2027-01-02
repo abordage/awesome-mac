@@ -514,6 +514,8 @@ categories:
             description: "Captures HTTP traffic and lets an agent read it"
       - name: Developer Utilities
         repos:
+          - url: https://github.com/coderpan/ScrollCadence
+            description: "Compares AppKit scroll-event timestamps against handler timing"
           - url: https://github.com/QuoteMem/QuoteMem
             description: "Reviews coding agent memories alongside their source quotes"
           - url: https://github.com/achiya-automation/safari-mcp
